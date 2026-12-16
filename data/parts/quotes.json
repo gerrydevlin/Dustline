@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "qt-001",
+  "type": "quote",
+  "prompt": "\"That man seems to me to be equal to the gods, who is sitting opposite you and hears you nearby speaking sweetly and laughing delightfully.\"",
+  "attribution": "— Sappho",
+  "showAttribution": false,
+  "year": -600,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Fragment 31 of the lyric poet Sappho of Lesbos (c. 630–570 BCE); the year is approximate. The poem survives because the later treatise On the Sublime quoted it as a model of emotional intensity.",
+  "source": {
+   "name": "Wikipedia — Sappho 31",
+   "url": "https://en.wikipedia.org/wiki/Sappho_31"
+  }
+ },
+ {
+  "id": "qt-002",
+  "type": "quote",
+  "prompt": "\"All warfare is based on deception.\"",
+  "attribution": "— Sun Tzu",
+  "showAttribution": true,
+  "year": -500,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Opening chapter of The Art of War, the Chinese military treatise traditionally attributed to Sun Tzu and dated to roughly the 5th century BCE; the year is approximate.",
+  "source": {
+   "name": "Wisdom demos — verified quotations",
+   "url": "https://johnnycstechdevstudios.pages.dev/demos/wisdom/"
+  }
+ },
+ {
+  "id": "qt-003",
+  "type": "quote",
+  "prompt": "\"Is it not pleasant to learn with a constant perseverance and application?\"",
+  "attribution": "— Confucius",
+  "showAttribution": true,
+  "year": -475,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "The opening line of the Analects, the collection of Confucius's sayings compiled by his disciples after his death; the text reached its form around 475 BCE.",
+  "source": {
+   "name": "Analects of Confucius — full text",
+   "url": "https://chinese.obsky.com/en/classics/analects-of-confucius/"
+  }
+ },
+ {
+  "id": "qt-004",
+  "type": "quote",
+  "prompt": "\"A journey of a thousand li commenced with a single step.\"",
+  "attribution": "— Laozi",
+  "showAttribution": false,
+  "year": -400,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Chapter 64 of the Tao Te Ching, traditionally attributed to Laozi; the text was compiled around the 4th century BCE, so the year is approximate. A li is a Chinese unit of distance.",
+  "source": {
+   "name": "Pioneers of Human Behaviour — verified quotes",
+   "url": "https://pioneersofhumanbehaviour.com/quotes/"
+  }
+ },
+ {
+  "id": "qt-005",
+  "type": "quote",
+  "prompt": "\"The unexamined life is not worth living for man.\"",
+  "attribution": "— Socrates",
+  "showAttribution": true,
+  "year": -399,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Plato's Apology (38a), his account of Socrates' defence speech at his trial in Athens in 399 BCE, where Socrates refuses to stop questioning his fellow citizens.",
+  "source": {
+   "name": "Wikiquote — Apology (Plato)",
+   "url": "https://en.wikiquote.org/wiki/Apology_(Plato)"
+  }
+ },
+ {
+  "id": "qt-006",
+  "type": "quote",
+  "prompt": "\"Until philosophers are kings, or the kings and princes of this world have the spirit and power of philosophy, cities will never have rest from their evils.\"",
+  "attribution": "— Plato",
+  "showAttribution": false,
+  "year": -375,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Plato's Republic (Book V, 473d), written around 375 BCE, arguing that political power and philosophy must coincide in the same people.",
+  "source": {
+   "name": "Wikipedia — Philosopher kings",
+   "url": "https://en.wikipedia.org/wiki/Philosopher_kings"
+  }
+ },
+ {
+  "id": "qt-007",
+  "type": "quote",
+  "prompt": "\"Formerly, I, Zhuang Zhou, dreamt that I was a butterfly... I did not know whether it had formerly been Zhou dreaming that he was a butterfly, or it was now a butterfly dreaming that it was Zhou.\"",
+  "attribution": "— Zhuangzi",
+  "showAttribution": false,
+  "year": -350,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "The butterfly dream that closes chapter 2 of the Zhuangzi, a foundational Daoist text from the 4th–3rd centuries BCE; the year is approximate. Wording follows James Legge's translation.",
+  "source": {
+   "name": "Zhuangzi — The Adjustment of Controversies (Legge translation)",
+   "url": "https://lab.tianmu.org/beta/daoist/zhuangzi/inner-chapters/zhuangzi-the-adjustment-of-controversies/"
+  }
+ },
+ {
+  "id": "qt-008",
+  "type": "quote",
+  "prompt": "\"For hatred does not cease by hatred at any time: hatred ceases by love, this is an eternal rule.\"",
+  "attribution": "— The Buddha (Dhammapada)",
+  "showAttribution": false,
+  "year": -300,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Verse 5 of the Dhammapada, the Pali collection of the Buddha's sayings compiled in the centuries after his death; the year is a conventional approximation for the collection.",
+  "source": {
+   "name": "Pioneers of Human Behaviour — verified quotes",
+   "url": "https://pioneersofhumanbehaviour.com/quotes/"
+  }
+ },
+ {
+  "id": "qt-009",
+  "type": "quote",
+  "prompt": "\"I came, saw, conquered.\"",
+  "attribution": "— Julius Caesar",
+  "showAttribution": true,
+  "year": -47,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Caesar's famously terse report (Latin: veni, vidi, vici) after defeating Pharnaces of Pontus in 47 BCE, recorded by Plutarch and Suetonius.",
+  "source": {
+   "name": "Perseus Digital Library — Plutarch on Caesar",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0193%3Achapter%3D91%3Asection%3D12"
+  }
+ },
+ {
+  "id": "qt-010",
+  "type": "quote",
+  "prompt": "\"Omnia vincit amor.\"",
+  "attribution": "— Virgil",
+  "showAttribution": false,
+  "year": -37,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Latin for 'love conquers all', from Virgil's Eclogues (10.69), published around 37 BCE. The full line ends 'et nos cedamus amori' — 'let us too yield to love'.",
+  "source": {
+   "name": "Wikiquote — Latin proverbs",
+   "url": "https://en.wikiquote.org/w/index.php?title=Latin_proverbs&oldid=2055320"
+  }
+ },
+ {
+  "id": "qt-011",
+  "type": "quote",
+  "prompt": "\"Carpe diem, quam minimum credula postero.\"",
+  "attribution": "— Horace",
+  "showAttribution": true,
+  "year": -23,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Latin for 'seize the day, trusting as little as possible in the next', the close of Horace's Odes 1.11, published in 23 BCE.",
+  "source": {
+   "name": "Wikiquote — Latin proverbs",
+   "url": "https://en.wikiquote.org/w/index.php?title=Latin_proverbs&oldid=2055320"
+  }
+ },
+ {
+  "id": "qt-012",
+  "type": "quote",
+  "prompt": "\"We suffer more often in imagination than in reality.\"",
+  "attribution": "— Seneca",
+  "showAttribution": false,
+  "year": 64,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Seneca's Moral Letters to Lucilius (Letter 13), written near the end of his life, around 64 CE, advising against borrowing trouble from imagined future misfortunes.",
+  "source": {
+   "name": "RiseGuide — sourced Stoic quotes",
+   "url": "https://riseguide.com/blog/best-stoic-quotes"
+  }
+ },
+ {
+  "id": "qt-013",
+  "type": "quote",
+  "prompt": "\"Men are disturbed not by things, but by the views which they take of things.\"",
+  "attribution": "— Epictetus",
+  "showAttribution": false,
+  "year": 125,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Chapter 5 of the Enchiridion, the handbook of the Stoic Epictetus's teaching compiled by his student Arrian around 125 CE.",
+  "source": {
+   "name": "MIT Classics — Epictetus, Enchiridion",
+   "url": "https://classics.mit.edu/Epictetus/epicench.html"
+  }
+ },
+ {
+  "id": "qt-014",
+  "type": "quote",
+  "prompt": "\"If you are distressed by any external thing, the pain is not due to the thing itself, but to your estimate of it; and this you have the power to revoke at any moment.\"",
+  "attribution": "— Marcus Aurelius",
+  "showAttribution": true,
+  "year": 180,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Meditations 8.47, from the private notebooks the Roman emperor Marcus Aurelius kept during his campaigns in the 170s CE; the year marks the work's completion around 180.",
+  "source": {
+   "name": "RiseGuide — sourced Stoic quotes",
+   "url": "https://riseguide.com/blog/best-stoic-quotes"
+  }
+ },
+ {
+  "id": "qt-015",
+  "type": "quote",
+  "prompt": "\"Thou hast made us for thyself, O Lord, and our heart is restless until it rests in thee.\"",
+  "attribution": "— Augustine of Hippo",
+  "showAttribution": false,
+  "year": 397,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "The opening of Augustine's Confessions (Book 1), written around 397 CE — among the first autobiographies in Western literature.",
+  "source": {
+   "name": "Augustine, Confessions Book 1 — primary text",
+   "url": "https://katholikon.org/augustine/confessions/b1c1"
+  }
+ },
+ {
+  "id": "qt-016",
+  "type": "quote",
+  "prompt": "\"Before my bed, the bright moonlight; I take it for frost on the ground. I raise my head and gaze at the bright moon; I lower my head and think of home.\"",
+  "attribution": "— Li Bai",
+  "showAttribution": false,
+  "year": 750,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Li Bai's 'Quiet Night Thought', perhaps the most memorised poem in China. The Tang-dynasty poet lived 701–762; the poem's exact year is unknown, so 750 is an approximation from his mature years.",
+  "source": {
+   "name": "HSK Read — Quiet Night Thoughts by Li Bai",
+   "url": "https://hskread.com/article/stories/quiet-night-thoughts-li-bai"
+  }
+ },
+ {
+  "id": "qt-017",
+  "type": "quote",
+  "prompt": "\"In spring it is the dawn that is most beautiful.\"",
+  "attribution": "— Sei Shōnagon",
+  "showAttribution": false,
+  "year": 1002,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "The opening line of The Pillow Book, Sei Shōnagon's witty notebook of observations from the Heian imperial court of Japan, completed around 1002.",
+  "source": {
+   "name": "Wikipedia — The Pillow Book",
+   "url": "https://en.wikipedia.org/wiki/The_Pillow_Book"
+  }
+ },
+ {
+  "id": "qt-018",
+  "type": "quote",
+  "prompt": "\"I wish I could be more adaptable and live more gaily in the present world — had I not an extraordinary sorrow.\"",
+  "attribution": "— Murasaki Shikibu",
+  "showAttribution": false,
+  "year": 1010,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "From the diary of Murasaki Shikibu, author of The Tale of Genji, kept while she served at the Japanese imperial court around 1008–1010.",
+  "source": {
+   "name": "Wikiquote — Murasaki Shikibu",
+   "url": "https://en.wikiquote.org/wiki/Murasaki_Shikibu"
+  }
+ },
+ {
+  "id": "qt-019",
+  "type": "quote",
+  "prompt": "\"Humanity, take a good look at yourself. Inside, you've got heaven and earth, and all of creation.\"",
+  "attribution": "— Hildegard of Bingen",
+  "showAttribution": false,
+  "year": 1155,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "From Causes and Cures (c. 1151–1158) by Hildegard of Bingen, the German abbess, composer and visionary; the year is approximate, mid-composition.",
+  "source": {
+   "name": "Encyclopedia.com — Hildegard of Bingen",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/hildegard-bingen-1098-1179"
+  }
+ },
+ {
+  "id": "qt-020",
+  "type": "quote",
+  "prompt": "\"Sell your cleverness and buy bewilderment. Cleverness is mere opinion, bewilderment is intuition.\"",
+  "attribution": "— Rumi",
+  "showAttribution": true,
+  "year": 1265,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "From Book IV of the Masnavi by the Persian Sufi poet Rumi, composed in Konya over his final years (the six books span roughly 1258–1273, so the year is approximate). Wording follows Whinfield's translation.",
+  "source": {
+   "name": "Wikiquote — Rumi",
+   "url": "https://en.wikiquote.org/w/index.php?title=Rumi&oldid=2336112"
+  }
+ },
+ {
+  "id": "qt-021",
+  "type": "quote",
+  "prompt": "\"All hope abandon, ye who enter in!\"",
+  "attribution": "— Dante Alighieri",
+  "showAttribution": true,
+  "year": 1320,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "The inscription over the gate of Hell in Canto III of Dante's Inferno; the Divine Comedy was completed in 1320, the year before Dante's death. Wording follows Longfellow's translation.",
+  "source": {
+   "name": "Wikiquote — Dante",
+   "url": "https://en.wikiquote.org/wiki/Dante"
+  }
+ },
+ {
+  "id": "qt-022",
+  "type": "quote",
+  "prompt": "\"Man is a child of the customs and the things he has become used to. He is not the product of his natural disposition and temperament.\"",
+  "attribution": "— Ibn Khaldun",
+  "showAttribution": false,
+  "year": 1377,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "From the Muqaddimah, Ibn Khaldun's introduction to history written in 1377 in what is now Algeria — a founding work of sociology and historiography. Wording follows Rosenthal's translation.",
+  "source": {
+   "name": "Svapna — Ibn Khaldun quotes with sources",
+   "url": "https://svapnaproject.org/thinkers/ibn-khaldun/"
+  }
+ },
+ {
+  "id": "qt-023",
+  "type": "quote",
+  "prompt": "\"Whan that Aprill with his shoures soote, the droghte of March hath perced to the roote...\"",
+  "attribution": "— Geoffrey Chaucer",
+  "showAttribution": true,
+  "year": 1387,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "The opening lines of the General Prologue to Chaucer's Canterbury Tales, begun around 1387 and still unfinished at his death in 1400 — spring rains sending pilgrims to Canterbury.",
+  "source": {
+   "name": "Wikiquote — The Canterbury Tales",
+   "url": "https://en.wikiquote.org/wiki/Canterbury_Tales"
+  }
+ },
+ {
+  "id": "qt-024",
+  "type": "quote",
+  "prompt": "\"If it were the custom to send little girls to school and to teach them the same subjects as are taught to boys, they would learn just as fully and would understand the subtleties of all the arts and sciences.\"",
+  "attribution": "— Christine de Pizan",
+  "showAttribution": false,
+  "year": 1405,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "From The Book of the City of Ladies (1405), Christine de Pizan's defence of women's capacities — one of the earliest feminist works in European literature.",
+  "source": {
+   "name": "Wise Institute — Christine de Pizan",
+   "url": "https://www.wise.institute/thinkers/christine-de-pizan/"
+  }
+ },
+ {
+  "id": "qt-025",
+  "type": "quote",
+  "prompt": "\"...it is much safer to be feared than loved, if one of the two must be wanting.\"",
+  "attribution": "— Niccolò Machiavelli",
+  "showAttribution": true,
+  "year": 1513,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "Chapter 17 of The Prince, written by Machiavelli in 1513 while exiled from Florence and published only after his death, in 1532.",
+  "source": {
+   "name": "Wikiquote — Fear",
+   "url": "http://en.wikiquote.org/w/index.php?title=Fear&oldid=1526322"
+  }
+ },
+ {
+  "id": "qt-026",
+  "type": "quote",
+  "prompt": "\"The thing I fear most is fear.\"",
+  "attribution": "— Michel de Montaigne",
+  "showAttribution": false,
+  "year": 1580,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "From 'Of Fear' (Essais I.18) by Michel de Montaigne, whose Essays — first published in 1580 — invented the modern essay form.",
+  "source": {
+   "name": "Wikiquote — Fear",
+   "url": "http://en.wikiquote.org/w/index.php?title=Fear&oldid=1526322"
+  }
+ },
+ {
+  "id": "qt-027",
+  "type": "quote",
+  "prompt": "\"To be, or not to be, that is the question.\"",
+  "attribution": "— William Shakespeare",
+  "showAttribution": true,
+  "year": 1601,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "Hamlet's soliloquy in Act 3 of Shakespeare's Hamlet, written around 1600–1601.",
+  "source": {
+   "name": "Wikiquote — Shakespeare",
+   "url": "https://en.wikiquote.org/wiki/Shakespeare"
+  }
+ },
+ {
+  "id": "qt-028",
+  "type": "quote",
+  "prompt": "\"Fear has many eyes.\"",
+  "attribution": "— Miguel de Cervantes",
+  "showAttribution": false,
+  "year": 1605,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "A proverb quoted in Part I of Cervantes's Don Quixote, published in Madrid in 1605 — often called the first modern novel.",
+  "source": {
+   "name": "Wikiquote — Fear",
+   "url": "http://en.wikiquote.org/w/index.php?title=Fear&oldid=1526322"
+  }
+ },
+ {
+  "id": "qt-029",
+  "type": "quote",
+  "prompt": "\"Je pense, donc je suis.\"",
+  "attribution": "— René Descartes",
+  "showAttribution": true,
+  "year": 1637,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "French for 'I think, therefore I am', from Descartes's Discourse on the Method (1637), the founding statement of modern philosophy.",
+  "source": {
+   "name": "Wikiquote — Discourse on Method",
+   "url": "https://en.wikiquote.org/wiki/Discourse_on_Method"
+  }
+ },
+ {
+  "id": "qt-030",
+  "type": "quote",
+  "prompt": "\"The heart has its reasons, which reason does not know.\"",
+  "attribution": "— Blaise Pascal",
+  "showAttribution": false,
+  "year": 1670,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Fragment 277 of Pascal's Pensées, the notes for an unfinished defence of Christianity found after his death in 1662 and first published in 1670.",
+  "source": {
+   "name": "EBSCO Research Starters — Pensées by Blaise Pascal",
+   "url": "https://www.ebsco.com/research-starters/literature-and-writing/pensees-blaise-pascal/"
+  }
+ },
+ {
+  "id": "qt-031",
+  "type": "quote",
+  "prompt": "\"If I have seen further it is by standing on the shoulders of Giants.\"",
+  "attribution": "— Isaac Newton",
+  "showAttribution": true,
+  "year": 1676,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "Newton's letter to Robert Hooke of February 1676 (dated 1675 in Old Style). The metaphor itself is older — it goes back to the medieval scholar Bernard of Chartres.",
+  "source": {
+   "name": "Wikiquote — Isaac Newton",
+   "url": "https://en.wikiquote.org/w/index.php?title=Isaac_Newton&direction=prev&oldid=644079"
+  }
+ },
+ {
+  "id": "qt-032",
+  "type": "quote",
+  "prompt": "\"Old pond — a frog jumps in — the sound of water.\"",
+  "attribution": "— Matsuo Bashō",
+  "showAttribution": false,
+  "year": 1686,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Bashō's most famous haiku, composed in 1686; the splash of a frog in an old pond became the archetype of the form.",
+  "source": {
+   "name": "EBSCO Research Starters — 'Old Pond' by Matsuo Bashō",
+   "url": "https://www.ebsco.com/research-starters/history/old-pond-matsuo-basho/"
+  }
+ },
+ {
+  "id": "qt-033",
+  "type": "quote",
+  "prompt": "\"I do not study in order to write, still less to teach, but only to see whether by studying I may be less ignorant.\"",
+  "attribution": "— Sor Juana Inés de la Cruz",
+  "showAttribution": false,
+  "year": 1691,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "From the Reply to Sister Filotea (1691), in which the Mexican nun and poet Sor Juana defended women's right to learning against church authorities.",
+  "source": {
+   "name": "Quotes with sources — Sor Juana Inés de la Cruz",
+   "url": "https://randomgroup.org/random-quote-generator"
+  }
+ },
+ {
+  "id": "qt-034",
+  "type": "quote",
+  "prompt": "\"Early to bed and early to rise makes a man healthy, wealthy and wise.\"",
+  "attribution": "— Benjamin Franklin",
+  "showAttribution": true,
+  "year": 1735,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "Printed in Franklin's Poor Richard's Almanack for 1735. Franklin popularised the saying rather than coining it — versions of the proverb predate him.",
+  "source": {
+   "name": "Bartlett's Familiar Quotations — Franklin",
+   "url": "https://bettergutenberg.org/art-language/familiar-quotations/read/137/"
+  }
+ },
+ {
+  "id": "qt-035",
+  "type": "quote",
+  "prompt": "\"...we must cultivate our garden.\"",
+  "attribution": "— Voltaire",
+  "showAttribution": false,
+  "year": 1759,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "The closing line of Voltaire's Candide (1759), spoken by Candide himself after a tour of the world's disasters — a turn from philosophy to practical work.",
+  "source": {
+   "name": "The History Professor — Voltaire and Enlightenment thought",
+   "url": "https://thehistoryprofessor.com/article/the-french-revolutions-roots-in-enlightenment-thought-and-voltaires-philosophy/"
+  }
+ },
+ {
+  "id": "qt-036",
+  "type": "quote",
+  "prompt": "\"Man is born free, and everywhere he is in chains.\"",
+  "attribution": "— Jean-Jacques Rousseau",
+  "showAttribution": false,
+  "year": 1762,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "The opening line of Rousseau's The Social Contract (1762), a foundational text of modern political theory.",
+  "source": {
+   "name": "The History Professor — Voltaire and Enlightenment thought",
+   "url": "https://thehistoryprofessor.com/article/the-french-revolutions-roots-in-enlightenment-thought-and-voltaires-philosophy/"
+  }
+ },
+ {
+  "id": "qt-037",
+  "type": "quote",
+  "prompt": "\"...remember the ladies, and be more generous and favourable to them than your ancestors.\"",
+  "attribution": "— Abigail Adams",
+  "showAttribution": false,
+  "year": 1776,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Abigail Adams's letter to her husband John Adams of 31 March 1776, urging the Continental Congress not to leave women without a voice in the new laws.",
+  "source": {
+   "name": "Smithsonian Magazine — Abigail Adams, 'remember the ladies'",
+   "url": "https://www.smithsonianmag.com/history/abigail-adams-asked-her-husband-to-remember-the-ladies-as-he-drafted-americas-laws-heres-what-she-really-meant-180988452/"
+  }
+ },
+ {
+  "id": "qt-038",
+  "type": "quote",
+  "prompt": "\"These are the times that try men's souls.\"",
+  "attribution": "— Thomas Paine",
+  "showAttribution": true,
+  "year": 1776,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "The opening of The American Crisis, Paine's pamphlet written in December 1776 as Washington's army retreated across New Jersey; it was read aloud to the troops.",
+  "source": {
+   "name": "Colonial Williamsburg — 1776 timeline",
+   "url": "https://www.colonialwilliamsburg.org/discover/resource-hub/timelines/1776/"
+  }
+ },
+ {
+  "id": "qt-039",
+  "type": "quote",
+  "prompt": "\"I was now persuaded that I had gotten into a world of bad spirits, and that they were going to kill me.\"",
+  "attribution": "— Olaudah Equiano",
+  "showAttribution": false,
+  "year": 1789,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "From The Interesting Narrative of the Life of Olaudah Equiano (1789), describing his first sight of a slave ship as a kidnapped African child; the book became a bestseller for the abolition cause.",
+  "source": {
+   "name": "American Yawp — Olaudah Equiano describes the Middle Passage",
+   "url": "https://www.americanyawp.com/reader/british-north-america/olaudah-equiano-describes-the-middle-passage-1789/"
+  }
+ },
+ {
+  "id": "qt-040",
+  "type": "quote",
+  "prompt": "\"I do not wish them to have power over men; but over themselves.\"",
+  "attribution": "— Mary Wollstonecraft",
+  "showAttribution": false,
+  "year": 1792,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "From A Vindication of the Rights of Woman (1792), Mary Wollstonecraft's argument for women's education and independence; 'them' is women.",
+  "source": {
+   "name": "Wikiquote — Mary Wollstonecraft",
+   "url": "https://en.wikiquote.org/wiki/Mary_Wollstonecraft"
+  }
+ },
+ {
+  "id": "qt-041",
+  "type": "quote",
+  "prompt": "\"It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.\"",
+  "attribution": "— Jane Austen",
+  "showAttribution": true,
+  "year": 1813,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The opening line of Jane Austen's Pride and Prejudice, published in 1813.",
+  "source": {
+   "name": "Wikiquote — Pride and Prejudice",
+   "url": "https://en.wikiquote.org/w/index.php?title=Pride_and_Prejudice&oldid=340357"
+  }
+ },
+ {
+  "id": "qt-042",
+  "type": "quote",
+  "prompt": "\"The Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves.\"",
+  "attribution": "— Ada Lovelace",
+  "showAttribution": false,
+  "year": 1843,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Ada Lovelace's Notes on Charles Babbage's Analytical Engine, published in 1843 — including what is regarded as the first computer program.",
+  "source": {
+   "name": "St Andrews MacTutor — Ada Lovelace",
+   "url": "https://mathshistory.st-andrews.ac.uk/DNB/Lovelace.html"
+  }
+ },
+ {
+  "id": "qt-043",
+  "type": "quote",
+  "prompt": "\"We hold these truths to be self-evident, that all men and women are created equal.\"",
+  "attribution": "— Elizabeth Cady Stanton",
+  "showAttribution": false,
+  "year": 1848,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The Declaration of Sentiments drafted by Elizabeth Cady Stanton for the Seneca Falls women's rights convention of 1848, deliberately echoing the Declaration of Independence.",
+  "source": {
+   "name": "Wikiquote — Elizabeth Cady Stanton",
+   "url": "https://en.wikiquote.org/wiki/?title=Elizabeth_Cady_Stanton&oldid=3444502"
+  }
+ },
+ {
+  "id": "qt-044",
+  "type": "quote",
+  "prompt": "\"I have as much muscle as any man, and can do as much work as any man.\"",
+  "attribution": "— Sojourner Truth",
+  "showAttribution": false,
+  "year": 1851,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Sojourner Truth's speech to the women's rights convention in Akron, Ohio, in 1851, as transcribed at the time by Marius Robinson. The famous 'Ain't I a Woman?' refrain comes from Frances Gage's later, embellished 1863 version.",
+  "source": {
+   "name": "ThoughtCo — Great American Speeches",
+   "url": "https://www.thoughtco.com/great-american-speeches-7782"
+  }
+ },
+ {
+  "id": "qt-045",
+  "type": "quote",
+  "prompt": "\"Power concedes nothing without a demand. It never did and it never will.\"",
+  "attribution": "— Frederick Douglass",
+  "showAttribution": true,
+  "year": 1857,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Frederick Douglass's 'West India Emancipation' speech at Canandaigua, New York, on 4 August 1857, marking the anniversary of emancipation in the British West Indies.",
+  "source": {
+   "name": "Gilder Lehrman Institute — 'West India Emancipation' (1857)",
+   "url": "https://www.gilderlehrman.org/ap-african-american-studies/unit-2/organizing-for-freedom/west-india-emancipation-1857"
+  }
+ },
+ {
+  "id": "qt-046",
+  "type": "quote",
+  "prompt": "\"It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness...\"",
+  "attribution": "— Charles Dickens",
+  "showAttribution": true,
+  "year": 1859,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The opening of Charles Dickens's A Tale of Two Cities (1859), set in London and Paris around the French Revolution.",
+  "source": {
+   "name": "QuoteDecoded — 1800s quotes",
+   "url": "https://quotedecoded.com/eras/1800s/"
+  }
+ },
+ {
+  "id": "qt-047",
+  "type": "quote",
+  "prompt": "\"There is grandeur in this view of life, with its several powers, having been originally breathed into a few forms or into one...\"",
+  "attribution": "— Charles Darwin",
+  "showAttribution": true,
+  "year": 1859,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The closing paragraph of Darwin's On the Origin of Species (1859), the book that introduced evolution by natural selection.",
+  "source": {
+   "name": "Quips — great scientists quotes",
+   "url": "https://quipsapp.com/collections/great-scientists"
+  }
+ },
+ {
+  "id": "qt-048",
+  "type": "quote",
+  "prompt": "\"Hope is the thing with feathers that perches in the soul, and sings the tune without the words, and never stops at all.\"",
+  "attribution": "— Emily Dickinson",
+  "showAttribution": false,
+  "year": 1861,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Emily Dickinson's poem, written around 1861 and published only after her death, in 1890; the year is when she wrote it.",
+  "source": {
+   "name": "QuoteDecoded — 1800s quotes",
+   "url": "https://quotedecoded.com/eras/1800s/"
+  }
+ },
+ {
+  "id": "qt-049",
+  "type": "quote",
+  "prompt": "\"...government of the people, by the people, for the people, shall not perish from the earth.\"",
+  "attribution": "— Abraham Lincoln",
+  "showAttribution": true,
+  "year": 1863,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The closing words of Lincoln's Gettysburg Address, delivered on 19 November 1863 at the dedication of the soldiers' cemetery in Pennsylvania.",
+  "source": {
+   "name": "ThoughtCo — Great American Speeches",
+   "url": "https://www.thoughtco.com/great-american-speeches-7782"
+  }
+ },
+ {
+  "id": "qt-050",
+  "type": "quote",
+  "prompt": "\"Happy families are all alike; every unhappy family is unhappy in its own way.\"",
+  "attribution": "— Leo Tolstoy",
+  "showAttribution": false,
+  "year": 1878,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The opening line of Tolstoy's Anna Karenina, serialised in the 1870s and published in book form in 1878.",
+  "source": {
+   "name": "Wikiquote — Anna Karenina",
+   "url": "https://en.wikiquote.org/wiki/Anna_Karenina"
+  }
+ },
+ {
+  "id": "qt-051",
+  "type": "quote",
+  "prompt": "\"What does not kill me makes me stronger.\"",
+  "attribution": "— Friedrich Nietzsche",
+  "showAttribution": true,
+  "year": 1889,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Maxim 8 of 'Maxims and Arrows' in Nietzsche's Twilight of the Idols, written in 1888 and published in January 1889, just as his mental collapse ended his working life.",
+  "source": {
+   "name": "Wikipedia — Twilight of the Idols",
+   "url": "https://en.wikipedia.org/wiki/Twilight_of_the_Idols"
+  }
+ },
+ {
+  "id": "qt-052",
+  "type": "quote",
+  "prompt": "\"Somebody must show that the Afro-American race is more sinned against than sinning, and it seems to have fallen upon me to do so.\"",
+  "attribution": "— Ida B. Wells",
+  "showAttribution": false,
+  "year": 1892,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "From Southern Horrors (1892), Ida B. Wells's pamphlet exposing lynching in the American South after the murder of her friends in Memphis.",
+  "source": {
+   "name": "Dr Mardy — quotations",
+   "url": "https://www.drmardy.com/dmdmq/b?do=diff&rev2%5B0%5D=1713537778&rev2%5B1%5D=1733941333&difftype=sidebyside"
+  }
+ },
+ {
+  "id": "qt-053",
+  "type": "quote",
+  "prompt": "\"The problem of the ... is the problem of the color line.\"",
+  "attribution": "— W. E. B. Du Bois",
+  "showAttribution": false,
+  "year": 1903,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "From The Souls of Black Folk (1903) by W. E. B. Du Bois; the elided words are 'twentieth century', removed here so the quote does not give its own date away.",
+  "source": {
+   "name": "University of Virginia — The Souls of Black Folk",
+   "url": "https://xtf.lib.virginia.edu/xtf/view?docId=legacy/uvaBook/tei/DubSoul.xml;chunk.id=d6;toc.depth=1;toc.id=;brand=default"
+  }
+ },
+ {
+  "id": "qt-054",
+  "type": "quote",
+  "prompt": "\"Where the mind is without fear and the head is held high; where knowledge is free...\"",
+  "attribution": "— Rabindranath Tagore",
+  "showAttribution": false,
+  "year": 1912,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "From Gitanjali by the Bengali poet Rabindranath Tagore; the poem appeared in Bengali in 1910 and in Tagore's own English version in 1912, the year used here. He won the Nobel Prize in Literature the following year.",
+  "source": {
+   "name": "Dan Harper — readings (Gitanjali 35)",
+   "url": "https://danielharper.org/readings.htm"
+  }
+ },
+ {
+  "id": "qt-055",
+  "type": "quote",
+  "prompt": "\"Scientific work must not be considered from the point of view of the direct usefulness of it. It must be done for itself, for the beauty of science...\"",
+  "attribution": "— Marie Curie",
+  "showAttribution": true,
+  "year": 1921,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Marie Curie's lecture at Vassar College on 14 May 1921, during her American tour raising funds for radium research. The popular 'nothing in life is to be feared' line has no primary source and is not used here.",
+  "source": {
+   "name": "Wikiquote — Marie Curie",
+   "url": "https://en.wikiquote.org/wiki/Marie_Curie"
+  }
+ },
+ {
+  "id": "qt-056",
+  "type": "quote",
+  "prompt": "\"Imagination is more important than knowledge.\"",
+  "attribution": "— Albert Einstein",
+  "showAttribution": true,
+  "year": 1929,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Einstein in conversation with George Sylvester Viereck, published in The Saturday Evening Post on 26 October 1929; the wording comes through the interviewer's printed record.",
+  "source": {
+   "name": "QuoteDecoded — 'Imagination is more important than knowledge'",
+   "url": "https://quotedecoded.com/quotes/imagination-is-more-important-than-knowledge/"
+  }
+ },
+ {
+  "id": "qt-057",
+  "type": "quote",
+  "prompt": "\"...a woman must have money and a room of her own if she is to write fiction.\"",
+  "attribution": "— Virginia Woolf",
+  "showAttribution": false,
+  "year": 1929,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "From Virginia Woolf's A Room of One's Own (1929), her extended essay on women and writing.",
+  "source": {
+   "name": "Wikipedia — A Room of One's Own",
+   "url": "https://en.wikipedia.org/wiki/A_Room_of_One%E2%80%99s_Own"
+  }
+ },
+ {
+  "id": "qt-058",
+  "type": "quote",
+  "prompt": "\"...the only thing we have to fear is fear itself.\"",
+  "attribution": "— Franklin D. Roosevelt",
+  "showAttribution": true,
+  "year": 1933,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Franklin D. Roosevelt's first inaugural address, 4 March 1933, in the depths of the Great Depression.",
+  "source": {
+   "name": "Read Closely — Second World War speeches",
+   "url": "https://read-closely.com/tag/world-war-ii/"
+  }
+ },
+ {
+  "id": "qt-059",
+  "type": "quote",
+  "prompt": "\"I have nothing to offer but blood, toil, tears and sweat.\"",
+  "attribution": "— Winston Churchill",
+  "showAttribution": true,
+  "year": 1940,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Churchill's first speech to the House of Commons as prime minister, 13 May 1940, days after Germany invaded France and the Low Countries.",
+  "source": {
+   "name": "Read Closely — Second World War speeches",
+   "url": "https://read-closely.com/tag/world-war-ii/"
+  }
+ },
+ {
+  "id": "qt-060",
+  "type": "quote",
+  "prompt": "\"I still believe, in spite of everything, that people are truly good at heart.\"",
+  "attribution": "— Anne Frank",
+  "showAttribution": false,
+  "year": 1944,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Anne Frank's diary entry of 15 July 1944, written while her family hid in Amsterdam; she died at Bergen-Belsen the following year, and the diary was published in 1947.",
+  "source": {
+   "name": "University of Dayton exhibits — Anne Frank",
+   "url": "https://exhibits.udayton.edu/s/rosebook/page/frank"
+  }
+ },
+ {
+  "id": "qt-061",
+  "type": "quote",
+  "prompt": "\"One is not born, but rather becomes, a woman.\"",
+  "attribution": "— Simone de Beauvoir",
+  "showAttribution": false,
+  "year": 1949,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The famous opening of Book II of Simone de Beauvoir's The Second Sex, published in Paris in 1949.",
+  "source": {
+   "name": "Zembla — The Second Sex",
+   "url": "https://zembla.com/wiki/the-second-sex/"
+  }
+ },
+ {
+  "id": "qt-062",
+  "type": "quote",
+  "prompt": "\"Freedom is the freedom to say that two plus two make four. If that is granted, all else follows.\"",
+  "attribution": "— George Orwell",
+  "showAttribution": false,
+  "year": 1949,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Winston Smith's diary entry in Part 1, Chapter 7 of Orwell's Nineteen Eighty-Four, published in 1949.",
+  "source": {
+   "name": "HistoryHit — 1984, Part 1 Chapter 7",
+   "url": "https://www.historyhit.com/culture/1984-part-1-chapter-7/"
+  }
+ },
+ {
+  "id": "qt-063",
+  "type": "quote",
+  "prompt": "\"I propose to consider the question, 'Can machines think?'\"",
+  "attribution": "— Alan Turing",
+  "showAttribution": false,
+  "year": 1950,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The opening line of Turing's 'Computing Machinery and Intelligence', published in the journal Mind in October 1950, which proposed the imitation game — now the Turing test.",
+  "source": {
+   "name": "Turing (1950), Computing Machinery and Intelligence — full text",
+   "url": "https://www.psy.miami.edu/_assets/pdf/rpo-articles/turing-1950.pdf"
+  }
+ },
+ {
+  "id": "qt-064",
+  "type": "quote",
+  "prompt": "\"Eneke the bird says that since men have learned to shoot without missing, he has learned to fly without perching.\"",
+  "attribution": "— Chinua Achebe",
+  "showAttribution": false,
+  "year": 1958,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "An Igbo proverb quoted in Chinua Achebe's Things Fall Apart (1958), his novel of a Nigerian village meeting British colonialism.",
+  "source": {
+   "name": "ThoughtCo — Things Fall Apart quotes",
+   "url": "https://www.thoughtco.com/things-fall-apart-quotes-741644"
+  }
+ },
+ {
+  "id": "qt-065",
+  "type": "quote",
+  "prompt": "\"Ask not what your country can do for you — ask what you can do for your country.\"",
+  "attribution": "— John F. Kennedy",
+  "showAttribution": true,
+  "year": 1961,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "John F. Kennedy's inaugural address, 20 January 1961.",
+  "source": {
+   "name": "NASA — An Audacious Vision Realized",
+   "url": "https://www.nasa.gov/image-article/an-audacious-vision-realized/"
+  }
+ },
+ {
+  "id": "qt-066",
+  "type": "quote",
+  "prompt": "\"Not everything that is faced can be changed; but nothing can be changed until it is faced.\"",
+  "attribution": "— James Baldwin",
+  "showAttribution": false,
+  "year": 1962,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The closing line of James Baldwin's essay 'As Much Truth As One Can Bear', published in The New York Times Book Review on 14 January 1962.",
+  "source": {
+   "name": "ThinkPeak Studio — Baldwin quote sourcing",
+   "url": "https://www.thinkpeakstudio.com/blog/quotes-about-change-nothing-moves-until-you-face-it-november-2026/"
+  }
+ },
+ {
+  "id": "qt-067",
+  "type": "quote",
+  "prompt": "\"I have a dream that my four little children will one day live in a nation where they will not be judged by the color of their skin but by the content of their character.\"",
+  "attribution": "— Martin Luther King Jr.",
+  "showAttribution": true,
+  "year": 1963,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Martin Luther King Jr.'s 'I Have a Dream' speech at the March on Washington, 28 August 1963.",
+  "source": {
+   "name": "Britannica — I Have a Dream",
+   "url": "https://www.britannica.com/topic/I-Have-A-Dream"
+  }
+ },
+ {
+  "id": "qt-068",
+  "type": "quote",
+  "prompt": "\"Many years later, as he faced the firing squad, Colonel Aureliano Buendía was to remember that distant afternoon when his father took him to discover ice.\"",
+  "attribution": "— Gabriel García Márquez",
+  "showAttribution": false,
+  "year": 1967,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The opening line of One Hundred Years of Solitude, published in Spanish in 1967; the English wording is Gregory Rabassa's 1970 translation.",
+  "source": {
+   "name": "UT Austin Ransom Center — One Hundred Years of Solitude",
+   "url": "https://sites.utexas.edu/ransomcentermagazine/2020/06/05/many-years-later-three-readings-of-one-hundred-years-of-solitude/"
+  }
+ },
+ {
+  "id": "qt-069",
+  "type": "quote",
+  "prompt": "\"That's one small step for a man, one giant leap for mankind.\"",
+  "attribution": "— Neil Armstrong",
+  "showAttribution": true,
+  "year": 1969,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Neil Armstrong stepping onto the Moon on 20 July 1969. Armstrong maintained he said 'for a man'; the indefinite article is hard to hear in the transmission, which is why the wording is still debated.",
+  "source": {
+   "name": "NASA — An Audacious Vision Realized",
+   "url": "https://www.nasa.gov/image-article/an-audacious-vision-realized/"
+  }
+ },
+ {
+  "id": "qt-070",
+  "type": "quote",
+  "prompt": "\"Light is the left hand of darkness and darkness the right hand of light.\"",
+  "attribution": "— Ursula K. Le Guin",
+  "showAttribution": false,
+  "year": 1969,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "From the poem 'Tormer's Lay' in Ursula K. Le Guin's novel The Left Hand of Darkness (1969), set on a planet whose people have no fixed sex.",
+  "source": {
+   "name": "Consilium — Ursula K. Le Guin quotes",
+   "url": "https://www.yourconsilium.com/quotes/leguin/"
+  }
+ },
+ {
+  "id": "qt-071",
+  "type": "quote",
+  "prompt": "\"The needs of a society determine its ethics.\"",
+  "attribution": "— Maya Angelou",
+  "showAttribution": false,
+  "year": 1969,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "From I Know Why the Caged Bird Sings (1969), Maya Angelou's memoir of her childhood in the segregated American South.",
+  "source": {
+   "name": "Wikiquote — Maya Angelou",
+   "url": "https://en.wikiquote.org/w/index.php?title=Maya_Angelou&diff=prev&oldid=1897088"
+  }
+ },
+ {
+  "id": "qt-072",
+  "type": "quote",
+  "prompt": "\"Your silence will not protect you.\"",
+  "attribution": "— Audre Lorde",
+  "showAttribution": false,
+  "year": 1977,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "From Audre Lorde's 'The Transformation of Silence into Language and Action' (1977), written after she was told she might have breast cancer.",
+  "source": {
+   "name": "On the Shoulders of Medusa — women supporting women quotes",
+   "url": "https://ontheshouldersofmedusa.org/article/women-supporting-women-quotes/"
+  }
+ },
+ {
+  "id": "qt-073",
+  "type": "quote",
+  "prompt": "\"Ignoring isn't the same as ignorance, you have to work at it.\"",
+  "attribution": "— Margaret Atwood",
+  "showAttribution": false,
+  "year": 1985,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Offred's narration in Chapter 10 of Margaret Atwood's The Handmaid's Tale (1985), recalling how ordinary life continued as Gilead took shape.",
+  "source": {
+   "name": "Quotle — Atwood, 'Ignoring isn't the same as ignorance'",
+   "url": "https://quotle.info/who-said/ignoring-isnt-the-same-as-ignorance-you-have-to-work-at-it/"
+  }
+ },
+ {
+  "id": "qt-074",
+  "type": "quote",
+  "prompt": "\"Education is the most powerful weapon which you can use to change the world.\"",
+  "attribution": "— Nelson Mandela",
+  "showAttribution": true,
+  "year": 2003,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Nelson Mandela at the launch of the Mindset Network in Johannesburg on 16 July 2003. A similar line is often dated to a 1990 Boston speech, but this exact wording is documented from 2003.",
+  "source": {
+   "name": "Wikiquote — Nelson Mandela",
+   "url": "https://en.wikiquote.org/wiki/Nelson_Mandela"
+  }
+ },
+ {
+  "id": "qt-075",
+  "type": "quote",
+  "prompt": "\"All that you touch you Change. All that you Change changes you. The only lasting truth is Change. God is Change.\"",
+  "attribution": "— Octavia E. Butler",
+  "showAttribution": false,
+  "year": 1993,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "The Earthseed verses that frame Octavia E. Butler's novel Parable of the Sower (1993), written by its protagonist Lauren Olamina.",
+  "source": {
+   "name": "Wikiquote — Octavia Butler",
+   "url": "https://en.wikiquote.org/w/index.php?title=Octavia_Butler&oldid=1716811"
+  }
+ },
+ {
+  "id": "qt-076",
+  "type": "quote",
+  "prompt": "\"We die. That may be the meaning of life. But we do language. That may be the measure of our lives.\"",
+  "attribution": "— Toni Morrison",
+  "showAttribution": false,
+  "year": 1993,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Toni Morrison's Nobel Prize lecture in Stockholm, 7 December 1993, built around a fable of a bird held in young people's hands.",
+  "source": {
+   "name": "DocumentaryTube — sourced Black history quotes",
+   "url": "https://www.documentarytube.com/blog/75-inspiring-quotes-to-celebrate-black-history-month/"
+  }
+ },
+ {
+  "id": "qt-077",
+  "type": "quote",
+  "prompt": "\"...a mote of dust suspended in a sunbeam.\"",
+  "attribution": "— Carl Sagan",
+  "showAttribution": false,
+  "year": 1994,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Carl Sagan on the 'pale blue dot' photograph of Earth taken by Voyager 1, in his 1994 book Pale Blue Dot, expanding a 1994 Cornell lecture.",
+  "source": {
+   "name": "Science Friday — Looking Back at the Pale Blue Dot",
+   "url": "https://www.sciencefriday.com/segments/looking-back-at-the-pale-blue-dot/"
+  }
+ },
+ {
+  "id": "qt-078",
+  "type": "quote",
+  "prompt": "\"I will be a hummingbird. I will do the best I can.\"",
+  "attribution": "— Wangari Maathai",
+  "showAttribution": false,
+  "year": 2007,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "Kenyan environmentalist Wangari Maathai telling the hummingbird fable — the tiny bird carrying drops of water to a forest fire — to an audience in London in 2007. She had won the Nobel Peace Prize in 2004.",
+  "source": {
+   "name": "Speech Studio — Wangari Maathai tells the hummingbird tale",
+   "url": "https://speech.studio/wangari-maathai-tells-the-hummingbird-tale/"
+  }
+ },
+ {
+  "id": "qt-079",
+  "type": "quote",
+  "prompt": "\"Culture does not make people. People make culture.\"",
+  "attribution": "— Chimamanda Ngozi Adichie",
+  "showAttribution": false,
+  "year": 2012,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Chimamanda Ngozi Adichie's TEDxEuston talk 'We Should All Be Feminists', delivered in London in December 2012.",
+  "source": {
+   "name": "Speakola — Adichie TEDx transcript",
+   "url": "https://speakola.com/ideas/chimamanda-adichie-tedx-we-should-all-be-feminists-2012"
+  }
+ },
+ {
+  "id": "qt-080",
+  "type": "quote",
+  "prompt": "\"One child, one teacher, one pen and one book can change the world.\"",
+  "attribution": "— Malala Yousafzai",
+  "showAttribution": true,
+  "year": 2013,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Malala Yousafzai's address to the United Nations Youth Assembly on 12 July 2013, her sixteenth birthday, less than a year after she was shot by the Taliban.",
+  "source": {
+   "name": "American Rhetoric — Malala Yousafzai UN speech transcript",
+   "url": "https://www.americanrhetoric.com/speeches/malalayousafzaiunitednations.htm"
+  }
+ }
+]

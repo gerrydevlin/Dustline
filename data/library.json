@@ -1,0 +1,4562 @@
+[
+ {
+  "id": "ev-001",
+  "type": "event",
+  "prompt": "On Salisbury Plain in Britain, Neolithic builders dig a circular ditch and bank that will grow into Stonehenge.",
+  "year": -3000,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Construction began around 3000 BCE; the famous sarsen stone circle was raised centuries later, around 2500 BCE.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stonehenge"
+  }
+ },
+ {
+  "id": "ev-002",
+  "type": "event",
+  "prompt": "Egyptian workers complete the Great Pyramid of Giza for Pharaoh Khufu, the tallest human-made structure on Earth for millennia.",
+  "year": -2560,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Completed around 2560 BCE, Khufu's pyramid stood about 146 metres tall and remained the world's tallest structure for more than 3,800 years.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+  }
+ },
+ {
+  "id": "ev-003",
+  "type": "event",
+  "prompt": "A planned Indus Valley city rises at Mohenjo-daro, with grid streets, covered drains and a Great Bath.",
+  "year": -2500,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Mohenjo-daro was built around 2500 BCE in present-day Pakistan, one of the largest cities of the Indus Valley Civilisation.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+  }
+ },
+ {
+  "id": "ev-004",
+  "type": "event",
+  "prompt": "Babylon's King Hammurabi has hundreds of laws carved on a tall stone stele, including the famous principle of an eye for an eye.",
+  "year": -1750,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "The Code of Hammurabi dates to about 1750 BCE (exact year debated) and is among the earliest and best-preserved written law codes.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
+  }
+ },
+ {
+  "id": "ev-005",
+  "type": "event",
+  "prompt": "Egyptian and Hittite chariot armies clash inconclusively at Kadesh in Syria, a battle both sides claim to have won.",
+  "year": -1274,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Fought about 1274 BCE (Britannica gives 1275 BCE), Kadesh later led to the earliest surviving peace treaty between Egypt and the Hittites.",
+  "source": {
+   "name": "Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/event/Battle-of-Kadesh"
+  }
+ },
+ {
+  "id": "ev-006",
+  "type": "event",
+  "prompt": "At Muye, King Wu of Zhou defeats the Shang, founding a dynasty that will rule China longer than any other.",
+  "year": -1046,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "The Battle of Muye in 1046 BCE ended the Shang dynasty and began the Zhou, whose Mandate of Heaven idea shaped Chinese politics.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Muye"
+  }
+ },
+ {
+  "id": "ev-007",
+  "type": "event",
+  "prompt": "Lapita voyagers reach Fiji, Samoa and Tonga, carrying their distinctive pottery deep into the Pacific.",
+  "year": -900,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Lapita peoples reached Fiji, Samoa and Tonga around 900-800 BCE; 900 BCE is used here as the conventional approximate date.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lapita_culture"
+  }
+ },
+ {
+  "id": "ev-008",
+  "type": "event",
+  "prompt": "Phoenician settlers from Tyre traditionally found Carthage on the North African coast, a city that will rival Rome.",
+  "year": -814,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Ancient writers dated Carthage's founding to 814 BCE, though archaeology suggests settlement somewhat later; the traditional date is used here.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carthage"
+  }
+ },
+ {
+  "id": "ev-009",
+  "type": "event",
+  "prompt": "The first recorded Olympic Games are held at Olympia in Greece, with a single footrace as the only event.",
+  "year": -776,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Traditionally dated to 776 BCE, the first Olympics featured one sprint, the stadion, won by Coroebus of Elis.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games"
+  }
+ },
+ {
+  "id": "ev-010",
+  "type": "event",
+  "prompt": "According to Roman tradition, Romulus founds the city of Rome on the banks of the Tiber.",
+  "year": -753,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Rome's traditional founding date is 753 BCE; it is legendary rather than archaeologically exact, but remains the canonical date.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Founding_of_Rome"
+  }
+ },
+ {
+  "id": "ev-011",
+  "type": "event",
+  "prompt": "Cyrus the Great of Persia takes Babylon, ending the Neo-Babylonian Empire and freeing exiled peoples to return home.",
+  "year": -539,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Cyrus entered Babylon in 539 BCE after defeating its army at Opis, incorporating Mesopotamia into the Achaemenid Empire.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Babylon"
+  }
+ },
+ {
+  "id": "ev-012",
+  "type": "event",
+  "prompt": "Zapotec founders level a mountaintop in Oaxaca to build Monte Alban, one of Mesoamerica's earliest cities.",
+  "year": -500,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Monte Alban was founded around 500 BCE and became the pre-eminent Zapotec centre for nearly a thousand years.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n"
+  }
+ },
+ {
+  "id": "ev-013",
+  "type": "event",
+  "prompt": "Outnumbered Athenians rout a Persian invasion force on the plain of Marathon.",
+  "year": -490,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Athens defeated Persia at Marathon in 490 BCE; legend says a runner carried the news back to the city, inspiring the marathon race.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Marathon"
+  }
+ },
+ {
+  "id": "ev-014",
+  "type": "event",
+  "prompt": "King Leonidas and a small Greek force make their legendary last stand against Xerxes' Persians at Thermopylae.",
+  "year": -480,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "The stand at Thermopylae in 480 BCE delayed the Persian advance before the Greek naval victory at Salamis the same year.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae"
+  }
+ },
+ {
+  "id": "ev-015",
+  "type": "event",
+  "prompt": "Alexander the Great crushes Darius III at Gaugamela, effectively destroying the Persian Empire.",
+  "year": -331,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Gaugamela was fought on 1 October 331 BCE near modern Erbil; Babylon, Susa and Persepolis soon fell to Alexander.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Gaugamela"
+  }
+ },
+ {
+  "id": "ev-016",
+  "type": "event",
+  "prompt": "Alexander the Great dies in Babylon, and his vast empire begins to split among his generals.",
+  "year": -323,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Alexander died in June 323 BCE aged 32, triggering the Wars of the Diadochi among his successors.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  }
+ },
+ {
+  "id": "ev-017",
+  "type": "event",
+  "prompt": "Emperor Ashoka conquers Kalinga in a slaughter so terrible that he renounces conquest and embraces Buddhism.",
+  "year": -261,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Ashoka's Kalinga campaign of about 261 BCE (sometimes dated 260 BCE) is described in his own rock edicts.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kalinga_War"
+  }
+ },
+ {
+  "id": "ev-018",
+  "type": "event",
+  "prompt": "Qin Shi Huang conquers the last rival state and becomes the first emperor of a unified China.",
+  "year": -221,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "In 221 BCE the king of Qin completed unification and took the title Shi Huangdi, standardising script, coinage and measures.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
+  }
+ },
+ {
+  "id": "ev-019",
+  "type": "event",
+  "prompt": "Hannibal leads Carthaginian troops and war elephants over the Alps to invade Italy.",
+  "year": -218,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Hannibal crossed the Alps in 218 BCE at the start of the Second Punic War, then won famous victories at Trebia, Trasimene and Cannae.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hannibal%27s_crossing_of_the_Alps"
+  }
+ },
+ {
+  "id": "ev-020",
+  "type": "event",
+  "prompt": "Liu Bang, a former village official, is proclaimed emperor and founds China's Han dynasty.",
+  "year": -202,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Liu Bang became emperor in 202 BCE after defeating Xiang Yu; the Han dynasty endured for about four centuries.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Gaozu_of_Han"
+  }
+ },
+ {
+  "id": "ev-021",
+  "type": "event",
+  "prompt": "Roman forces storm and destroy Carthage after a long siege, ending the Punic Wars.",
+  "year": -146,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Carthage fell in 146 BCE at the end of the Third Punic War; its territory became the Roman province of Africa.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Third_Punic_War"
+  }
+ },
+ {
+  "id": "ev-022",
+  "type": "event",
+  "prompt": "Han envoy Zhang Qian sets out west from China on a mission that will open the Silk Road.",
+  "year": -138,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Zhang Qian departed in 138 BCE (some sources give 139 BCE), was detained by the Xiongnu for a decade, and returned with reports of Central Asia.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zhang_Qian"
+  }
+ },
+ {
+  "id": "ev-023",
+  "type": "event",
+  "prompt": "Julius Caesar is stabbed to death by senators on the Ides of March in Rome.",
+  "year": -44,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Caesar was assassinated on 15 March 44 BCE by a conspiracy including Brutus and Cassius, hastening the Republic's collapse.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar"
+  }
+ },
+ {
+  "id": "ev-024",
+  "type": "event",
+  "prompt": "Octavian's fleet defeats Mark Antony and Cleopatra at Actium, leaving him master of the Roman world.",
+  "year": -31,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Actium was fought on 2 September 31 BCE; Antony and Cleopatra died in Egypt the following year.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Actium"
+  }
+ },
+ {
+  "id": "ev-025",
+  "type": "event",
+  "prompt": "Arminius ambushes and destroys three Roman legions in the Teutoburg Forest, halting Rome's conquest of Germania.",
+  "year": 9,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "The disaster of 9 CE cost Rome the legions of Varus and fixed the Rhine as the empire's frontier.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Teutoburg_Forest"
+  }
+ },
+ {
+  "id": "ev-026",
+  "type": "event",
+  "prompt": "China's first Buddhist temple, the White Horse Temple, is traditionally founded at Luoyang.",
+  "year": 68,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Tradition dates the White Horse Temple to 68 CE under Emperor Ming of Han, marking Buddhism's official establishment in China.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/White_Horse_Temple"
+  }
+ },
+ {
+  "id": "ev-027",
+  "type": "event",
+  "prompt": "Mount Vesuvius erupts and buries the Roman towns of Pompeii and Herculaneum under ash.",
+  "year": 79,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "The eruption of 79 CE preserved Pompeii in extraordinary detail; Pliny the Younger described it in letters to Tacitus.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
+  }
+ },
+ {
+  "id": "ev-028",
+  "type": "event",
+  "prompt": "Constantine and Licinius issue the Edict of Milan, granting Christians freedom of worship across the Roman Empire.",
+  "year": 313,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Agreed in 313 CE, the edict ended imperial persecution of Christians, though it did not make Christianity the state religion.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edict_of_Milan"
+  }
+ },
+ {
+  "id": "ev-029",
+  "type": "event",
+  "prompt": "Constantine dedicates Constantinople, his new imperial capital on the site of Byzantium.",
+  "year": 330,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Dedicated on 11 May 330 CE, Constantinople remained an imperial capital for more than a thousand years.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Constantinople"
+  }
+ },
+ {
+  "id": "ev-030",
+  "type": "event",
+  "prompt": "Gothic forces destroy an Eastern Roman army at Adrianople and kill Emperor Valens on the field.",
+  "year": 378,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "The Battle of Adrianople on 9 August 378 CE was one of Rome's worst defeats and reshaped its dealings with Gothic peoples.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Adrianople"
+  }
+ },
+ {
+  "id": "ev-031",
+  "type": "event",
+  "prompt": "Alaric's Visigoths sack Rome, the first time the city has fallen to a foreign enemy in centuries.",
+  "year": 410,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Rome was plundered for three days from 24 August 410 CE, shocking contemporaries across the empire.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)"
+  }
+ },
+ {
+  "id": "ev-032",
+  "type": "event",
+  "prompt": "Odoacer deposes Romulus Augustulus, the last Western Roman emperor.",
+  "year": 476,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "The deposition in 476 CE is the conventional end of the Western Roman Empire; the eastern empire continued from Constantinople.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"
+  }
+ },
+ {
+  "id": "ev-033",
+  "type": "event",
+  "prompt": "Justinian's Hagia Sophia is consecrated in Constantinople, its vast dome unmatched for ages.",
+  "year": 537,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Hagia Sophia was completed in 537 CE after only about five years of construction.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+  }
+ },
+ {
+  "id": "ev-034",
+  "type": "event",
+  "prompt": "Li Yuan founds China's Tang dynasty, beginning a golden age of poetry, trade and cosmopolitan Chang'an.",
+  "year": 618,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "The Tang dynasty was established on 18 June 618 CE and ruled, with an interregnum, until 907.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tang_dynasty"
+  }
+ },
+ {
+  "id": "ev-035",
+  "type": "event",
+  "prompt": "Muhammad and his followers migrate from Mecca to Medina in the Hijra, the event from which the Islamic calendar counts.",
+  "year": 622,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "The Hijra took place in 622 CE and marks year one of the Islamic calendar.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hijra"
+  }
+ },
+ {
+  "id": "ev-036",
+  "type": "event",
+  "prompt": "Muslim armies under Khalid ibn al-Walid shatter Byzantine power in Syria at the Battle of Yarmouk.",
+  "year": 636,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Yarmouk in 636 CE opened Syria and Palestine to the early caliphate.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Yarmouk"
+  }
+ },
+ {
+  "id": "ev-037",
+  "type": "event",
+  "prompt": "Abbasid and Tang armies clash at the Talas River in Central Asia, where papermaking knowledge is said to pass west.",
+  "year": 751,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "The Battle of Talas in 751 CE halted Tang expansion westward; the paper story is traditional and debated.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Talas"
+  }
+ },
+ {
+  "id": "ev-038",
+  "type": "event",
+  "prompt": "Caliph al-Mansur founds Baghdad as a perfectly round city on the Tigris.",
+  "year": 762,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Baghdad was founded in 762 CE and grew into one of the world's largest and most learned cities.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Baghdad"
+  }
+ },
+ {
+  "id": "ev-039",
+  "type": "event",
+  "prompt": "Viking raiders sack the island monastery of Lindisfarne off England's northeast coast, shocking Christendom.",
+  "year": 793,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "The Lindisfarne raid of 793 CE is often taken as the start of the Viking Age.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Viking_raid_on_Lindisfarne"
+  }
+ },
+ {
+  "id": "ev-040",
+  "type": "event",
+  "prompt": "Pope Leo III crowns Charlemagne emperor in St Peter's Basilica on Christmas Day.",
+  "year": 800,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "Charlemagne was crowned on 25 December 800 CE, reviving an imperial title in western Europe.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charlemagne"
+  }
+ },
+ {
+  "id": "ev-041",
+  "type": "event",
+  "prompt": "Jayavarman II proclaims himself universal monarch on Mount Kulen, founding the Khmer Empire.",
+  "year": 802,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Jayavarman II's consecration in 802 CE is the conventional founding of the Khmer Empire, later builder of Angkor.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jayavarman_II"
+  }
+ },
+ {
+  "id": "ev-042",
+  "type": "event",
+  "prompt": "A Chinese printer produces the Diamond Sutra, the world's oldest surviving dated printed book.",
+  "year": 868,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "The Diamond Sutra scroll is dated 11 May 868 CE and was found in the Dunhuang cave library.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Diamond_Sutra"
+  }
+ },
+ {
+  "id": "ev-043",
+  "type": "event",
+  "prompt": "Zhao Kuangyin takes the throne and founds China's Song dynasty, an age of paper money, printing and gunpowder.",
+  "year": 960,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "The Song dynasty was established on 4 February 960 CE and ruled until 1279.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Song_dynasty"
+  }
+ },
+ {
+  "id": "ev-044",
+  "type": "event",
+  "prompt": "William of Normandy defeats and kills King Harold at Hastings and conquers England.",
+  "year": 1066,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "Hastings was fought on 14 October 1066; William was crowned king on Christmas Day.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings"
+  }
+ },
+ {
+  "id": "ev-045",
+  "type": "event",
+  "prompt": "Crusaders storm Jerusalem after a long march from Europe, founding a crusader kingdom.",
+  "year": 1099,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Jerusalem fell on 15 July 1099 at the climax of the First Crusade, with a massacre of many inhabitants.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)"
+  }
+ },
+ {
+  "id": "ev-046",
+  "type": "event",
+  "prompt": "Khmer king Suryavarman II completes Angkor Wat, the largest religious monument ever built.",
+  "year": 1150,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Angkor Wat was built roughly 1113-1150 CE, originally as a Hindu temple to Vishnu; 1150 is used as its completion.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Angkor_Wat"
+  }
+ },
+ {
+  "id": "ev-047",
+  "type": "event",
+  "prompt": "Minamoto no Yoritomo is appointed shogun, establishing Japan's Kamakura shogunate.",
+  "year": 1192,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Yoritomo became shogun in 1192, though historians debate whether the shogunate's effective start was a few years earlier.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kamakura_shogunate"
+  }
+ },
+ {
+  "id": "ev-048",
+  "type": "event",
+  "prompt": "Temujin is proclaimed Genghis Khan, uniting the Mongol tribes and beginning history's largest contiguous land empire.",
+  "year": 1206,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "The proclamation came at a great assembly in 1206, after two decades of steppe warfare.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Genghis_Khan"
+  }
+ },
+ {
+  "id": "ev-049",
+  "type": "event",
+  "prompt": "Rebellious barons force King John to seal Magna Carta at Runnymede, limiting royal power.",
+  "year": 1215,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "Magna Carta was sealed on 15 June 1215; its clauses on due process later gained outsized constitutional fame.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Magna_Carta"
+  }
+ },
+ {
+  "id": "ev-050",
+  "type": "event",
+  "prompt": "Sundiata Keita defeats the Sosso king at Kirina, giving birth to the Mali Empire.",
+  "year": 1235,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Kirina is dated to about 1235 and is retold in the Epic of Sundiata, Mali's national epic.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kirina"
+  }
+ },
+ {
+  "id": "ev-051",
+  "type": "event",
+  "prompt": "Korean carvers complete the Tripitaka Koreana, the Buddhist canon cut onto tens of thousands of wooden printing blocks.",
+  "year": 1251,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Carved from 1236 amid Mongol invasions, the Tripitaka Koreana was completed in 1251 and survives at Haeinsa temple.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tripitaka_Koreana"
+  }
+ },
+ {
+  "id": "ev-052",
+  "type": "event",
+  "prompt": "Mongol forces under Hulagu sack Baghdad, destroying the House of Wisdom and ending the Abbasid Caliphate.",
+  "year": 1258,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Baghdad fell in February 1258 after a short siege; the caliph al-Musta'sim was executed.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1258)"
+  }
+ },
+ {
+  "id": "ev-053",
+  "type": "event",
+  "prompt": "Egyptian Mamluks defeat the Mongols at Ain Jalut in Galilee, checking Mongol expansion westward.",
+  "year": 1260,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Ain Jalut on 3 September 1260 was the Mongols' first major defeat by a settled power.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut"
+  }
+ },
+ {
+  "id": "ev-054",
+  "type": "event",
+  "prompt": "Polynesian voyagers settle Aotearoa, the land that will become New Zealand, bringing Māori culture to its last major landmass.",
+  "year": 1280,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Māori settlement of New Zealand is dated to about 1280 CE (estimates range across the late 1200s).",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/M%C4%81ori_people"
+  }
+ },
+ {
+  "id": "ev-055",
+  "type": "event",
+  "prompt": "Mansa Musa of Mali sets out on pilgrimage to Mecca, spending so much gold in Cairo that its value slumps.",
+  "year": 1324,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Musa's hajj began in 1324 with an enormous retinue and advertised Mali's wealth across the Islamic world.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mansa_Musa"
+  }
+ },
+ {
+  "id": "ev-056",
+  "type": "event",
+  "prompt": "The Mexica found Tenochtitlan on an island in Lake Texcoco, the future capital of the Aztec Empire.",
+  "year": 1325,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Tenochtitlan's traditional founding date is 1325; it grew into one of the world's largest cities.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tenochtitlan"
+  }
+ },
+ {
+  "id": "ev-057",
+  "type": "event",
+  "prompt": "Plague ships from the Black Sea bring the Black Death to Messina in Sicily, and it begins ravaging Europe.",
+  "year": 1347,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "The Black Death reached Sicily in October 1347 and killed perhaps a third to a half of Europe's population within years.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Black_Death"
+  }
+ },
+ {
+  "id": "ev-058",
+  "type": "event",
+  "prompt": "Korean printers produce the Jikji, the oldest surviving book printed with movable metal type.",
+  "year": 1377,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "The Jikji was printed at Heungdeok Temple in Cheongju in 1377, decades before Gutenberg's Bible.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jikji"
+  }
+ },
+ {
+  "id": "ev-059",
+  "type": "event",
+  "prompt": "Pachacuti repels a Chanka invasion of Cusco and begins transforming the Inca into a vast Andean empire.",
+  "year": 1438,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Pachacuti's rise in 1438 is the conventional start of Inca imperial expansion.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pachacuti"
+  }
+ },
+ {
+  "id": "ev-060",
+  "type": "event",
+  "prompt": "Joan of Arc rallies French forces and lifts the English siege of Orleans, turning the Hundred Years' War.",
+  "year": 1429,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "Orleans was relieved in May 1429, days after Joan's arrival; she was burned at the stake two years later.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans"
+  }
+ },
+ {
+  "id": "ev-061",
+  "type": "event",
+  "prompt": "Ottoman cannon breach Constantinople's walls and Mehmed the Conqueror ends the Byzantine Empire.",
+  "year": 1453,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "Constantinople fell on 29 May 1453 after a siege of about seven weeks.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+  }
+ },
+ {
+  "id": "ev-062",
+  "type": "event",
+  "prompt": "Johannes Gutenberg completes his Bible in Mainz, Europe's first major book printed with movable type.",
+  "year": 1455,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "The Gutenberg Bible was finished about 1455, launching the European printing revolution.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gutenberg_Bible"
+  }
+ },
+ {
+  "id": "ev-063",
+  "type": "event",
+  "prompt": "Christopher Columbus, sailing for Spain in search of Asia, makes landfall in the Bahamas.",
+  "year": 1492,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "Columbus reached the Bahamas on 12 October 1492, beginning lasting contact between Europe and the Americas.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus"
+  }
+ },
+ {
+  "id": "ev-064",
+  "type": "event",
+  "prompt": "Vasco da Gama reaches Calicut in India, opening a direct sea route from Europe to Asia.",
+  "year": 1498,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Da Gama arrived at Calicut in May 1498 after rounding the Cape of Good Hope with an East African pilot's help.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+  }
+ },
+ {
+  "id": "ev-065",
+  "type": "event",
+  "prompt": "Martin Luther publishes his Ninety-five Theses against indulgences, sparking the Protestant Reformation.",
+  "year": 1517,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "Luther's theses were issued on 31 October 1517 in Wittenberg; whether he nailed them to a church door is debated.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ninety-five_Theses"
+  }
+ },
+ {
+  "id": "ev-066",
+  "type": "event",
+  "prompt": "Spanish forces and their Indigenous allies capture Tenochtitlan after a brutal siege, toppling the Aztec Empire.",
+  "year": 1521,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Tenochtitlan fell on 13 August 1521; Mexico City was built on its ruins.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan"
+  }
+ },
+ {
+  "id": "ev-067",
+  "type": "event",
+  "prompt": "The surviving ship of Magellan's expedition returns to Spain, completing the first circumnavigation of the Earth.",
+  "year": 1522,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "The Victoria reached Seville in September 1522 under Juan Sebastian Elcano; Magellan had died in the Philippines.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Magellan_expedition"
+  }
+ },
+ {
+  "id": "ev-068",
+  "type": "event",
+  "prompt": "Babur's cannon and matchlocks rout Ibrahim Lodi at Panipat, founding the Mughal Empire in India.",
+  "year": 1526,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "The First Battle of Panipat was fought on 21 April 1526.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat"
+  }
+ },
+ {
+  "id": "ev-069",
+  "type": "event",
+  "prompt": "Suleiman the Magnificent destroys the Hungarian army at Mohacs and King Louis drowns fleeing the field.",
+  "year": 1526,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "Mohacs on 29 August 1526 led to Ottoman rule over much of Hungary for more than a century.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs"
+  }
+ },
+ {
+  "id": "ev-070",
+  "type": "event",
+  "prompt": "Francisco Pizarro's small force captures the Inca emperor Atahualpa at Cajamarca.",
+  "year": 1532,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Atahualpa was seized on 16 November 1532 and executed the following year despite a vast ransom of gold and silver.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Cajamarca"
+  }
+ },
+ {
+  "id": "ev-071",
+  "type": "event",
+  "prompt": "Copernicus publishes his heliocentric theory, placing the Sun rather than Earth at the centre of the cosmos.",
+  "year": 1543,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "De revolutionibus was published in 1543, the year of Copernicus's death.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
+  }
+ },
+ {
+  "id": "ev-072",
+  "type": "event",
+  "prompt": "Silver is discovered at Potosi in the Andes, soon one of the richest mining cities on Earth.",
+  "year": 1545,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "Rich silver deposits were found at Potosi in 1545; its output reshaped global trade and Spain's finances.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Potos%C3%AD"
+  }
+ },
+ {
+  "id": "ev-073",
+  "type": "event",
+  "prompt": "England defeats the Spanish Armada, aided by fireships, weather and superior gunnery in the Channel.",
+  "year": 1588,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "The Armada campaign of 1588 ended with the Spanish fleet's disastrous voyage home around Scotland and Ireland.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spanish_Armada"
+  }
+ },
+ {
+  "id": "ev-074",
+  "type": "event",
+  "prompt": "A Moroccan army armed with muskets destroys the Songhai Empire at Tondibi, ending West Africa's great medieval empire.",
+  "year": 1591,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "Tondibi in 1591 gave Morocco control of the Niger bend's gold and salt trade, though Songhai resistance continued.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tondibi"
+  }
+ },
+ {
+  "id": "ev-075",
+  "type": "event",
+  "prompt": "Dutch merchants found the VOC, the first great joint-stock company, to monopolise trade with Asia.",
+  "year": 1602,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "The Dutch East India Company was chartered in 1602 and became a state within a state across Asia.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dutch_East_India_Company"
+  }
+ },
+ {
+  "id": "ev-076",
+  "type": "event",
+  "prompt": "Tokugawa Ieyasu is appointed shogun, beginning more than two centuries of Tokugawa rule over Japan.",
+  "year": 1603,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Ieyasu became shogun in 1603 after victory at Sekigahara; his capital was Edo, modern Tokyo.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_shogunate"
+  }
+ },
+ {
+  "id": "ev-077",
+  "type": "event",
+  "prompt": "English settlers found Jamestown in Virginia, the first permanent English colony in North America.",
+  "year": 1607,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "Jamestown was founded in May 1607 and barely survived famine and conflict in its early years.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jamestown%2C_Virginia"
+  }
+ },
+ {
+  "id": "ev-078",
+  "type": "event",
+  "prompt": "Galileo turns his telescope on Jupiter and discovers four moons orbiting another world.",
+  "year": 1610,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Galileo observed Jupiter's moons in January 1610, evidence against a purely Earth-centred cosmos.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Galilean_moons"
+  }
+ },
+ {
+  "id": "ev-079",
+  "type": "event",
+  "prompt": "Manchu forces take Beijing and the Qing dynasty replaces the fallen Ming as rulers of China.",
+  "year": 1644,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Beijing fell in 1644 as the Ming collapsed amid rebellion; the Qing ruled until 1912.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+  }
+ },
+ {
+  "id": "ev-080",
+  "type": "event",
+  "prompt": "England's King Charles the First is tried by Parliament and beheaded outside Whitehall.",
+  "year": 1649,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Charles I was executed on 30 January 1649, and England became a republic under Oliver Cromwell.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Execution_of_Charles_I"
+  }
+ },
+ {
+  "id": "ev-081",
+  "type": "event",
+  "prompt": "The Taj Mahal is completed at Agra, Shah Jahan's marble mausoleum for his wife Mumtaz Mahal.",
+  "year": 1653,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "The Taj Mahal complex was completed about 1653, after roughly two decades of work.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Taj_Mahal"
+  }
+ },
+ {
+  "id": "ev-082",
+  "type": "event",
+  "prompt": "The Great Fire of London rages for days, destroying much of the medieval city including old St Paul's Cathedral.",
+  "year": 1666,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "The fire began on 2 September 1666 in a Pudding Lane bakery and burned for four days.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Fire_of_London"
+  }
+ },
+ {
+  "id": "ev-083",
+  "type": "event",
+  "prompt": "A relief army under John Sobieski of Poland breaks the Ottoman siege of Vienna.",
+  "year": 1683,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Vienna was relieved on 12 September 1683, a turning point in Ottoman expansion into Europe.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Vienna"
+  }
+ },
+ {
+  "id": "ev-084",
+  "type": "event",
+  "prompt": "Isaac Newton publishes the Principia, setting out universal gravitation and the laws of motion.",
+  "year": 1687,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "Philosophiæ Naturalis Principia Mathematica appeared in 1687 and transformed physics and astronomy.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica"
+  }
+ },
+ {
+  "id": "ev-085",
+  "type": "event",
+  "prompt": "William of Orange lands in England and James the Second flees, in the Glorious Revolution.",
+  "year": 1688,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "The revolution of 1688-89 brought William and Mary to the throne and a Bill of Rights limiting royal power.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Glorious_Revolution"
+  }
+ },
+ {
+  "id": "ev-086",
+  "type": "event",
+  "prompt": "Peter the Great founds St Petersburg on the Baltic marshes as Russia's window on Europe.",
+  "year": 1703,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "St Petersburg was founded in May 1703 during the Great Northern War against Sweden.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg"
+  }
+ },
+ {
+  "id": "ev-087",
+  "type": "event",
+  "prompt": "Robert Clive's East India Company force, helped by betrayal, defeats the Nawab of Bengal at Plassey.",
+  "year": 1757,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Plassey on 23 June 1757 began the Company's rise to territorial power in India.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Plassey"
+  }
+ },
+ {
+  "id": "ev-088",
+  "type": "event",
+  "prompt": "Afghan ruler Ahmad Shah Durrani crushes the Maratha Confederacy at the Third Battle of Panipat.",
+  "year": 1761,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "Panipat on 14 January 1761 halted Maratha expansion, though the confederacy later recovered.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"
+  }
+ },
+ {
+  "id": "ev-089",
+  "type": "event",
+  "prompt": "The Treaty of Paris ends the Seven Years' War, with Britain gaining Canada and France ceding Louisiana to Spain.",
+  "year": 1763,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Signed on 10 February 1763, the treaty redrew empires across North America and India.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1763)"
+  }
+ },
+ {
+  "id": "ev-090",
+  "type": "event",
+  "prompt": "James Cook charts Australia's east coast and claims the eastern seaboard for Britain.",
+  "year": 1770,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Cook reached Botany Bay in April 1770 during his first Pacific voyage and formally claimed the east coast at Possession Island that August.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/James_Cook"
+  }
+ },
+ {
+  "id": "ev-091",
+  "type": "event",
+  "prompt": "The American colonies declare independence from Britain in Philadelphia.",
+  "year": 1776,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "The Declaration of Independence was adopted on 4 July 1776.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence"
+  }
+ },
+ {
+  "id": "ev-092",
+  "type": "event",
+  "prompt": "Britain's First Fleet arrives at Sydney Cove and founds a penal colony in New South Wales.",
+  "year": 1788,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "The First Fleet landed in January 1788, beginning British colonisation of Australia and dispossessing Aboriginal peoples.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Fleet"
+  }
+ },
+ {
+  "id": "ev-093",
+  "type": "event",
+  "prompt": "Parisian crowds storm the Bastille fortress-prison, igniting the French Revolution.",
+  "year": 1789,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "The Bastille fell on 14 July 1789, now France's national day.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille"
+  }
+ },
+ {
+  "id": "ev-094",
+  "type": "event",
+  "prompt": "Enslaved people in French Saint-Domingue rise in revolt, beginning the Haitian Revolution.",
+  "year": 1791,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "The uprising began in August 1791 and led to Haiti's independence in 1804.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+  }
+ },
+ {
+  "id": "ev-095",
+  "type": "event",
+  "prompt": "Edward Jenner inoculates a boy with cowpox and shows he is protected against smallpox, pioneering vaccination.",
+  "year": 1796,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Jenner's experiment took place in May 1796; he published his findings two years later.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edward_Jenner"
+  }
+ },
+ {
+  "id": "ev-096",
+  "type": "event",
+  "prompt": "Ranjit Singh captures Lahore, laying the foundations of a unified Sikh Empire in the Punjab.",
+  "year": 1799,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "Ranjit Singh took Lahore in 1799 and was proclaimed maharaja two years later.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+  }
+ },
+ {
+  "id": "ev-097",
+  "type": "event",
+  "prompt": "Haiti declares independence, becoming the first free Black republic and the second independent nation in the Americas.",
+  "year": 1804,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Haiti declared independence on 1 January 1804 after defeating French forces sent to restore slavery.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Haitian_Declaration_of_Independence"
+  }
+ },
+ {
+  "id": "ev-098",
+  "type": "event",
+  "prompt": "Napoleon is defeated at Waterloo by Wellington and Blucher, ending his Hundred Days return to power.",
+  "year": 1815,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Waterloo was fought on 18 June 1815 in present-day Belgium.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+  }
+ },
+ {
+  "id": "ev-099",
+  "type": "event",
+  "prompt": "Simon Bolivar defeats Spanish forces at Boyaca, securing the independence of New Granada.",
+  "year": 1819,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Boyaca on 7 August 1819 opened the road to Bogota and is Colombia's national day.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Boyac%C3%A1"
+  }
+ },
+ {
+  "id": "ev-100",
+  "type": "event",
+  "prompt": "The Army of the Three Guarantees enters Mexico City, completing Mexico's independence from Spain.",
+  "year": 1821,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Mexican independence was consummated on 27 September 1821 after an eleven-year struggle.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mexican_War_of_Independence"
+  }
+ },
+ {
+  "id": "ev-101",
+  "type": "event",
+  "prompt": "British, French and Russian fleets destroy the Ottoman-Egyptian fleet at Navarino, deciding Greek independence.",
+  "year": 1827,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Navarino was fought on 20 October 1827 during the Greek War of Independence.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Navarino"
+  }
+ },
+ {
+  "id": "ev-102",
+  "type": "event",
+  "prompt": "Britain's Parliament passes the Slavery Abolition Act, freeing enslaved people across most of the British Empire.",
+  "year": 1833,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The act passed in 1833 and took effect in 1834, though apprenticeship and compensation to owners drew criticism.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833"
+  }
+ },
+ {
+  "id": "ev-103",
+  "type": "event",
+  "prompt": "Maori chiefs and the British Crown sign the Treaty of Waitangi, New Zealand's founding document.",
+  "year": 1840,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The treaty was first signed on 6 February 1840; differing Maori and English texts remain contested.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Waitangi"
+  }
+ },
+ {
+  "id": "ev-104",
+  "type": "event",
+  "prompt": "The Treaty of Nanking ends the First Opium War, ceding Hong Kong to Britain and opening Chinese ports.",
+  "year": 1842,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Signed in August 1842, Nanking was the first of China's unequal treaties with Western powers.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Nanking"
+  }
+ },
+ {
+  "id": "ev-105",
+  "type": "event",
+  "prompt": "Gold is discovered at Sutter's Mill in California, triggering a rush that transforms the American West.",
+  "year": 1848,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Gold was found on 24 January 1848; the great rush followed the next year.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/California_gold_rush"
+  }
+ },
+ {
+  "id": "ev-106",
+  "type": "event",
+  "prompt": "Hong Xiuquan launches the Taiping uprising in China, beginning one of history's deadliest civil wars.",
+  "year": 1850,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "The Jintian uprising began in December 1850 (often dated 1851); the Taiping war lasted until 1864.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Taiping_Rebellion"
+  }
+ },
+ {
+  "id": "ev-107",
+  "type": "event",
+  "prompt": "Sepoys mutiny at Meerut and rebellion spreads across northern India against British East India Company rule.",
+  "year": 1857,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The Indian Rebellion of 1857 led Britain to abolish Company rule and govern India directly.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+  }
+ },
+ {
+  "id": "ev-108",
+  "type": "event",
+  "prompt": "Abraham Lincoln issues the Emancipation Proclamation, declaring enslaved people in rebel states free.",
+  "year": 1863,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The proclamation took effect on 1 January 1863 during the American Civil War.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Emancipation_Proclamation"
+  }
+ },
+ {
+  "id": "ev-109",
+  "type": "event",
+  "prompt": "Japan's Meiji Restoration overthrows the Tokugawa shogunate and launches rapid modernisation.",
+  "year": 1868,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The restoration of imperial rule was proclaimed in January 1868.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Meiji_Restoration"
+  }
+ },
+ {
+  "id": "ev-110",
+  "type": "event",
+  "prompt": "The Suez Canal opens in Egypt, linking the Mediterranean and Red Sea and slashing the voyage to Asia.",
+  "year": 1869,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The canal opened on 17 November 1869 under Ferdinand de Lesseps' company.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Suez_Canal"
+  }
+ },
+ {
+  "id": "ev-111",
+  "type": "event",
+  "prompt": "The German Empire is proclaimed in the Hall of Mirrors at Versailles after victory over France.",
+  "year": 1871,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Wilhelm I was proclaimed German emperor on 18 January 1871.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/German_Empire"
+  }
+ },
+ {
+  "id": "ev-112",
+  "type": "event",
+  "prompt": "Zulu warriors under Cetshwayo annihilate a British column at Isandlwana in South Africa.",
+  "year": 1879,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Isandlwana on 22 January 1879 was Britain's worst defeat by an Indigenous African army.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Isandlwana"
+  }
+ },
+ {
+  "id": "ev-113",
+  "type": "event",
+  "prompt": "European powers meet at the Berlin Conference to set rules for colonising Africa.",
+  "year": 1884,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The conference ran from November 1884 to February 1885, accelerating the Scramble for Africa.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Berlin_Conference"
+  }
+ },
+ {
+  "id": "ev-114",
+  "type": "event",
+  "prompt": "The Eiffel Tower opens in Paris as the entrance arch to the World's Fair.",
+  "year": 1889,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The tower was completed in March 1889 and was then the world's tallest structure.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  }
+ },
+ {
+  "id": "ev-115",
+  "type": "event",
+  "prompt": "New Zealand becomes the first self-governing country to grant women the vote in national elections.",
+  "year": 1893,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Governor Lord Glasgow signed the suffrage bill on 19 September 1893.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand"
+  }
+ },
+ {
+  "id": "ev-116",
+  "type": "event",
+  "prompt": "Ethiopian forces under Menelik the Second rout an Italian invasion army at Adwa, preserving Ethiopia's independence.",
+  "year": 1896,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Adwa on 1 March 1896 forced Italy to recognise Ethiopian sovereignty.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Adwa"
+  }
+ },
+ {
+  "id": "ev-117",
+  "type": "event",
+  "prompt": "Athens hosts the first modern Olympic Games, reviving the ancient festival.",
+  "year": 1896,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The Athens games of April 1896 drew athletes from a handful of nations to the restored Panathenaic Stadium.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1896_Summer_Olympics"
+  }
+ },
+ {
+  "id": "ev-118",
+  "type": "event",
+  "prompt": "The Wright brothers make the first powered, controlled aeroplane flights at Kitty Hawk.",
+  "year": 1903,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Orville Wright's first flight on 17 December 1903 lasted twelve seconds.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wright_brothers"
+  }
+ },
+ {
+  "id": "ev-119",
+  "type": "event",
+  "prompt": "Japan's navy destroys Russia's Baltic Fleet at Tsushima, shocking the imperial world.",
+  "year": 1905,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Tsushima in May 1905 decided the Russo-Japanese War, the first major defeat of a European empire by an Asian power in the modern era.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tsushima"
+  }
+ },
+ {
+  "id": "ev-120",
+  "type": "event",
+  "prompt": "Francisco Madero calls Mexicans to rise against dictator Porfirio Diaz, beginning the Mexican Revolution.",
+  "year": 1910,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Madero's Plan of San Luis Potosi set 20 November 1910 for the uprising.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mexican_Revolution"
+  }
+ },
+ {
+  "id": "ev-121",
+  "type": "event",
+  "prompt": "The liner Titanic strikes an iceberg on her maiden voyage and sinks in the North Atlantic.",
+  "year": 1912,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Titanic sank on 15 April 1912 with the loss of more than 1,500 lives.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic"
+  }
+ },
+ {
+  "id": "ev-122",
+  "type": "event",
+  "prompt": "Austria-Hungary declares war on Serbia, and Europe's alliance system drags the continent into the First World War.",
+  "year": 1914,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Austria-Hungary declared war on 28 July 1914, a month after the Sarajevo assassination.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/World_War_I"
+  }
+ },
+ {
+  "id": "ev-123",
+  "type": "event",
+  "prompt": "Bolsheviks seize power in Petrograd in the October Revolution, overthrowing Russia's Provisional Government.",
+  "year": 1917,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The October Revolution took place in November 1917 by the modern calendar, October by the old Russian calendar.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/October_Revolution"
+  }
+ },
+ {
+  "id": "ev-124",
+  "type": "event",
+  "prompt": "Mustafa Kemal proclaims the Republic of Turkey, rising from the ruins of the Ottoman Empire.",
+  "year": 1923,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The republic was proclaimed on 29 October 1923, with Ankara as capital.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Republic_of_Turkey"
+  }
+ },
+ {
+  "id": "ev-125",
+  "type": "event",
+  "prompt": "Alexander Fleming notices that a mould in a contaminated dish kills bacteria, discovering penicillin.",
+  "year": 1928,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Fleming's observation in September 1928 led, a decade later, to mass-produced antibiotics.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Penicillin"
+  }
+ },
+ {
+  "id": "ev-126",
+  "type": "event",
+  "prompt": "The Wall Street Crash wipes out fortunes and helps plunge the world into the Great Depression.",
+  "year": 1929,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The crash culminated in late October 1929, including Black Tuesday on 29 October.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wall_Street_Crash_of_1929"
+  }
+ },
+ {
+  "id": "ev-127",
+  "type": "event",
+  "prompt": "Germany invades Poland, and Britain and France declare war, beginning the Second World War.",
+  "year": 1939,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Germany invaded on 1 September 1939; Britain and France declared war two days later.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Invasion_of_Poland"
+  }
+ },
+ {
+  "id": "ev-128",
+  "type": "event",
+  "prompt": "The United States drops an atomic bomb on Hiroshima, the first use of a nuclear weapon in war.",
+  "year": 1945,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Hiroshima was bombed on 6 August 1945; Nagasaki followed three days later.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+  }
+ },
+ {
+  "id": "ev-129",
+  "type": "event",
+  "prompt": "British India is partitioned into India and Pakistan amid mass migration and communal violence.",
+  "year": 1947,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Independence and partition came in August 1947, displacing some ten to fifteen million people.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Partition_of_India"
+  }
+ },
+ {
+  "id": "ev-130",
+  "type": "event",
+  "prompt": "David Ben-Gurion proclaims the State of Israel as the British Mandate over Palestine ends.",
+  "year": 1948,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Israel was proclaimed on 14 May 1948 and was immediately invaded by neighbouring Arab states.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Declaration_of_the_Establishment_of_the_State_of_Israel"
+  }
+ },
+ {
+  "id": "ev-131",
+  "type": "event",
+  "prompt": "Mao Zedong proclaims the People's Republic of China in Beijing after the Communists win the civil war.",
+  "year": 1949,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The People's Republic was founded on 1 October 1949.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/People%27s_Republic_of_China"
+  }
+ },
+ {
+  "id": "ev-132",
+  "type": "event",
+  "prompt": "North Korea invades South Korea, beginning a war that draws in the United States, China and the United Nations.",
+  "year": 1950,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The Korean War began on 25 June 1950 and ended in armistice, not peace, three years later.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Korean_War"
+  }
+ },
+ {
+  "id": "ev-133",
+  "type": "event",
+  "prompt": "Edmund Hillary and Tenzing Norgay become the first climbers confirmed to reach the summit of Everest.",
+  "year": 1953,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "They summited on 29 May 1953 as part of a British expedition.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition"
+  }
+ },
+ {
+  "id": "ev-134",
+  "type": "event",
+  "prompt": "Watson, Crick, Franklin and Wilkins' work reveals DNA's double-helix structure.",
+  "year": 1953,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The double helix was published in April 1953, building crucially on Rosalind Franklin's X-ray data.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/DNA"
+  }
+ },
+ {
+  "id": "ev-135",
+  "type": "event",
+  "prompt": "Asian and African leaders meet at Bandung in Indonesia, asserting a voice independent of the Cold War blocs.",
+  "year": 1955,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The Bandung Conference ran 18-24 April 1955 with twenty-nine participating states.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bandung_Conference"
+  }
+ },
+ {
+  "id": "ev-136",
+  "type": "event",
+  "prompt": "The Soviet Union launches Sputnik, the first artificial satellite, and its beeps are heard around the world.",
+  "year": 1957,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Sputnik 1 was launched on 4 October 1957, triggering the space race.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sputnik_1"
+  }
+ },
+ {
+  "id": "ev-137",
+  "type": "event",
+  "prompt": "Kwame Nkrumah leads Ghana to independence, the first sub-Saharan African colony to break from Britain.",
+  "year": 1957,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Ghana became independent on 6 March 1957.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ghana"
+  }
+ },
+ {
+  "id": "ev-138",
+  "type": "event",
+  "prompt": "Yuri Gagarin becomes the first human in space, orbiting Earth aboard Vostok.",
+  "year": 1961,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Gagarin's flight on 12 April 1961 lasted 108 minutes.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yuri_Gagarin"
+  }
+ },
+ {
+  "id": "ev-139",
+  "type": "event",
+  "prompt": "The discovery of Soviet missiles in Cuba brings the United States and USSR to the brink of nuclear war.",
+  "year": 1962,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The Cuban Missile Crisis of October 1962 ended with Soviet withdrawal in exchange for pledges on Cuba and Turkey.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
+  }
+ },
+ {
+  "id": "ev-140",
+  "type": "event",
+  "prompt": "President Lyndon Johnson signs the Civil Rights Act, outlawing segregation in public places across the United States.",
+  "year": 1964,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The act was signed on 2 July 1964 after a long congressional fight.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1964"
+  }
+ },
+ {
+  "id": "ev-141",
+  "type": "event",
+  "prompt": "Australians vote overwhelmingly in a referendum to count Aboriginal people in the census and let the federal parliament make laws for them.",
+  "year": 1967,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "The referendum of 27 May 1967 passed with about ninety-one percent voting yes.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1967_Australian_referendum_(Aboriginals)"
+  }
+ },
+ {
+  "id": "ev-142",
+  "type": "event",
+  "prompt": "Nigeria's Eastern Region secedes as Biafra, beginning a civil war marked by famine.",
+  "year": 1967,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Biafra declared independence on 30 May 1967; the war ended in January 1970.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Biafra"
+  }
+ },
+ {
+  "id": "ev-143",
+  "type": "event",
+  "prompt": "Apollo astronauts Neil Armstrong and Buzz Aldrin walk on the Moon while Michael Collins orbits above.",
+  "year": 1969,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Apollo 11 landed on 20 July 1969; Armstrong stepped onto the surface early on 21 July UTC.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Apollo_11"
+  }
+ },
+ {
+  "id": "ev-144",
+  "type": "event",
+  "prompt": "Bangladesh wins independence from Pakistan after a liberation war and India's intervention.",
+  "year": 1971,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Bangladesh's independence was secured in December 1971 with the surrender of Pakistani forces in Dhaka.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+  }
+ },
+ {
+  "id": "ev-145",
+  "type": "event",
+  "prompt": "Chile's military overthrows President Salvador Allende in a coup, beginning Augusto Pinochet's dictatorship.",
+  "year": 1973,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The coup of 11 September 1973 bombed the presidential palace; Allende died that day.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1973_Chilean_coup_d%27%C3%A9tat"
+  }
+ },
+ {
+  "id": "ev-146",
+  "type": "event",
+  "prompt": "The Khmer Rouge capture Phnom Penh and begin emptying Cambodia's cities in a murderous drive to remake society.",
+  "year": 1975,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "Phnom Penh fell on 17 April 1975; the regime's policies caused some 1.5 to 2 million deaths.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Khmer_Rouge"
+  }
+ },
+ {
+  "id": "ev-147",
+  "type": "event",
+  "prompt": "Saigon falls to North Vietnamese forces, ending the Vietnam War and reunifying the country.",
+  "year": 1975,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Saigon fell on 30 April 1975, marked by the famous embassy rooftop evacuation.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon"
+  }
+ },
+ {
+  "id": "ev-148",
+  "type": "event",
+  "prompt": "Iran's Shah flees and Ayatollah Khomeini returns, as revolution transforms Iran into an Islamic republic.",
+  "year": 1979,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The Shah left in January 1979 and the Islamic Republic was proclaimed that April.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Iranian_Revolution"
+  }
+ },
+ {
+  "id": "ev-149",
+  "type": "event",
+  "prompt": "East Berliners stream through checkpoints as the Berlin Wall falls, heralding the end of the Cold War in Europe.",
+  "year": 1989,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The Wall opened on the night of 9 November 1989 after a bungled press conference.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
+  }
+ },
+ {
+  "id": "ev-150",
+  "type": "event",
+  "prompt": "The Soviet Union formally dissolves, ending the Cold War and creating fifteen independent states.",
+  "year": 1991,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The USSR ceased to exist on 26 December 1991.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
+  }
+ },
+ {
+  "id": "ev-151",
+  "type": "event",
+  "prompt": "South Africans of all races vote in the country's first democratic election, and Nelson Mandela becomes president.",
+  "year": 1994,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The election of April 1994 ended apartheid rule; Mandela was inaugurated in May.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1994_South_African_general_election"
+  }
+ },
+ {
+  "id": "ev-152",
+  "type": "event",
+  "prompt": "Hutu extremists in Rwanda begin a genocide against Tutsi and moderate Hutu after the president's plane is shot down.",
+  "year": 1994,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The genocide began on 7 April 1994 and killed an estimated 500,000 to 800,000 people in about a hundred days.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rwandan_genocide"
+  }
+ },
+ {
+  "id": "ev-153",
+  "type": "event",
+  "prompt": "Britain hands Hong Kong back to China, ending British colonial rule there.",
+  "year": 1997,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The handover took place at midnight on 1 July 1997 under a one country, two systems arrangement.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Handover_of_Hong_Kong"
+  }
+ },
+ {
+  "id": "ev-154",
+  "type": "event",
+  "prompt": "Northern Ireland's parties sign the Good Friday Agreement, largely ending decades of conflict.",
+  "year": 1998,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "The agreement was signed on 10 April 1998 after marathon negotiations.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Good_Friday_Agreement"
+  }
+ },
+ {
+  "id": "ev-155",
+  "type": "event",
+  "prompt": "East Timorese voters choose independence from Indonesia in a United Nations referendum, despite militia violence.",
+  "year": 1999,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "The referendum of 30 August 1999 voted overwhelmingly for independence; Timor-Leste became fully independent in 2002.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1999_East_Timorese_independence_referendum"
+  }
+ },
+ {
+  "id": "ev-156",
+  "type": "event",
+  "prompt": "Hijacked airliners strike the World Trade Center and the Pentagon in the September the eleventh attacks.",
+  "year": 2001,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The attacks of 11 September 2001 killed nearly three thousand people.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/September_11_attacks"
+  }
+ },
+ {
+  "id": "ev-157",
+  "type": "event",
+  "prompt": "A giant earthquake off Sumatra sends tsunamis across the Indian Ocean, devastating coasts from Indonesia to East Africa.",
+  "year": 2004,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The Boxing Day tsunami of 26 December 2004 killed more than 220,000 people.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami"
+  }
+ },
+ {
+  "id": "ev-158",
+  "type": "event",
+  "prompt": "Apple launches the iPhone, putting a touchscreen computer, phone and internet device in one pocket-sized package.",
+  "year": 2007,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The first iPhone went on sale on 29 June 2007.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+  }
+ },
+ {
+  "id": "ev-159",
+  "type": "event",
+  "prompt": "The World Health Organization declares COVID a pandemic as the new coronavirus spreads worldwide.",
+  "year": 2020,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "COVID-19 was declared a pandemic on 11 March 2020.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic"
+  }
+ },
+ {
+  "id": "ev-160",
+  "type": "event",
+  "prompt": "Russia launches a full-scale invasion of Ukraine, starting Europe's largest war since the Second World War.",
+  "year": 2022,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The invasion began on 24 February 2022.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine"
+  }
+ },
+ {
+  "id": "ph-001",
+  "type": "photo",
+  "prompt": "A hazy view of rooftops and a courtyard, barely emerging from darkness",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Untitled_%28point_de_vue%29%2C_Ni%C3%A9pce_1827_%E2%80%94_HRC_2020_%28cropped%29.jpg",
+  "year": 1827,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "View from the Window at Le Gras by Nicéphore Niépce, often dated 1826/27, is the earliest surviving photograph made in a camera obscura; the exposure took hours.",
+  "license": "Public domain",
+  "credit": "Nicéphore Niépce",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Untitled_%28point_de_vue%29%2C_Ni%C3%A9pce_1827_%E2%80%94_HRC_2020_%28cropped%29.jpg"
+  }
+ },
+ {
+  "id": "ph-002",
+  "type": "photo",
+  "prompt": "A latticed window glows as a pale negative image",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/William_Henry_Fox_Talbot%2C_Windows_From_Inside_South_Gallery%2C_Lacock_Abbey%2C_1835_%28cropped%29.jpg",
+  "year": 1835,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "William Henry Fox Talbot's 1835 paper negative of a window at Lacock Abbey is the earliest surviving photographic negative.",
+  "license": "Public domain",
+  "credit": "William Henry Fox Talbot",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:William_Henry_Fox_Talbot%2C_Windows_From_Inside_South_Gallery%2C_Lacock_Abbey%2C_1835_%28cropped%29.jpg"
+  }
+ },
+ {
+  "id": "ph-003",
+  "type": "photo",
+  "prompt": "A still life of plaster casts and studio props on a table",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Daguerreotype_Daguerre_Atelier_1837.jpg",
+  "year": 1837,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Louis Daguerre's 1837 daguerreotype of his artist's studio helped prove his process could capture fine detail.",
+  "license": "Public domain",
+  "credit": "Louis Daguerre",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Daguerreotype_Daguerre_Atelier_1837.jpg"
+  }
+ },
+ {
+  "id": "ph-004",
+  "type": "photo",
+  "prompt": "A Paris boulevard appears empty except for a man having his shoes shined",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Boulevard_du_Temple_by_Daguerre.jpg",
+  "year": 1838,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Louis Daguerre's 1838 Boulevard du Temple is among the first photographs to include people; the long exposure erased the moving traffic.",
+  "license": "Public domain",
+  "credit": "Louis Daguerre",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple_by_Daguerre.jpg"
+  }
+ },
+ {
+  "id": "ph-005",
+  "type": "photo",
+  "prompt": "A shirtless man slumps with eyes closed, posed as a corpse",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Hippolyte_Bayard_-_Drownedman_1840.jpg",
+  "year": 1840,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Hippolyte Bayard staged this 1840 self-portrait as a drowned man to protest being overlooked as a photography pioneer.",
+  "license": "Public domain",
+  "credit": "Hippolyte Bayard",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Hippolyte_Bayard_-_Drownedman_1840.jpg"
+  }
+ },
+ {
+  "id": "ph-006",
+  "type": "photo",
+  "prompt": "Workers and a ladder lean against a huge haystack in a farmyard",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/William_Henry_Fox_Talbot%2C_The_Haystack%2C_1844.jpg",
+  "year": 1844,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "William Henry Fox Talbot's 1844 salted paper print The Haystack appeared in The Pencil of Nature, the first commercially published photo book.",
+  "license": "Public domain",
+  "credit": "William Henry Fox Talbot",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:William_Henry_Fox_Talbot%2C_The_Haystack%2C_1844.jpg"
+  }
+ },
+ {
+  "id": "ph-007",
+  "type": "photo",
+  "prompt": "Cannonballs litter a bare, rutted road between two hillsides",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Valley_of_the_shadow_of_death.jpg",
+  "year": 1855,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Roger Fenton's 1855 Valley of the Shadow of Death, taken during the Crimean War, is a landmark of early war photography.",
+  "license": "Public domain",
+  "credit": "Roger Fenton",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Valley_of_the_shadow_of_death.jpg"
+  }
+ },
+ {
+  "id": "ph-008",
+  "type": "photo",
+  "prompt": "A brig sails on a glittering sea under a cloudy sky",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Gustave_Le_Gray_-_Brig_upon_the_Water_-_Google_Art_Project.jpg",
+  "year": 1856,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Gustave Le Gray's 1856 seascape combined separate negatives for sea and sky, a technical tour de force of early photography.",
+  "license": "Public domain",
+  "credit": "Gustave Le Gray",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Gustave_Le_Gray_-_Brig_upon_the_Water_-_Google_Art_Project.jpg"
+  }
+ },
+ {
+  "id": "ph-009",
+  "type": "photo",
+  "prompt": "A Japanese lord in formal dress sits for a daguerreotype portrait",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Daguerreotype_of_Shimazu_Nariakira.jpg",
+  "year": 1857,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Shiro Ichiki's 1857 daguerreotype of Shimazu Nariakira is the oldest surviving photograph taken in Japan.",
+  "license": "Public domain",
+  "credit": "Shiro Ichiki",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Daguerreotype_of_Shimazu_Nariakira.jpg"
+  }
+ },
+ {
+  "id": "ph-010",
+  "type": "photo",
+  "prompt": "A top-hatted engineer stands before massive ship-launching chains",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Robert_Howlett_%28Isambard_Kingdom_Brunel_Standing_Before_the_Launching_Chains_of_the_Great_Eastern%29%2C_The_Metropolitan_Museum_of_Art_-_restoration1.jpg",
+  "year": 1857,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Robert Howlett photographed Isambard Kingdom Brunel before the Great Eastern's launching chains in 1857, an icon of Victorian engineering.",
+  "license": "Public domain",
+  "credit": "Robert Howlett",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Robert_Howlett_%28Isambard_Kingdom_Brunel_Standing_Before_the_Launching_Chains_of_the_Great_Eastern%29%2C_The_Metropolitan_Museum_of_Art_-_restoration1.jpg"
+  }
+ },
+ {
+  "id": "ph-011",
+  "type": "photo",
+  "prompt": "A clean-shaven, gaunt politician poses in a formal studio portrait",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Abraham_Lincoln_1860.jpg",
+  "year": 1860,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Mathew Brady's studio portrait of Abraham Lincoln dates to 1860, the year Lincoln won the presidency.",
+  "license": "Public domain",
+  "credit": "Mathew Brady",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_1860.jpg"
+  }
+ },
+ {
+  "id": "ph-012",
+  "type": "photo",
+  "prompt": "A city seen from a balloon, streets and rooftops far below",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/1860_aerial_Boston_byJWBlack_BPL_5060829306.jpg",
+  "year": 1860,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "James Wallace Black took this aerial view of Boston from a tethered balloon in 1860, the oldest surviving aerial photograph in the United States.",
+  "license": "Public domain",
+  "credit": "James Wallace Black",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:1860_aerial_Boston_byJWBlack_BPL_5060829306.jpg"
+  }
+ },
+ {
+  "id": "ph-013",
+  "type": "photo",
+  "prompt": "A granite peak towers over a valley floor and river",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Cathedral_Rock_by_Carleton_Watkins%2C_1861.jpg",
+  "year": 1861,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Carleton Watkins photographed Cathedral Rock in Yosemite in 1861; his mammoth-plate views helped persuade Congress to protect the valley.",
+  "license": "Public domain",
+  "credit": "Carleton Watkins",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Cathedral_Rock_by_Carleton_Watkins%2C_1861.jpg"
+  }
+ },
+ {
+  "id": "ph-014",
+  "type": "photo",
+  "prompt": "Fallen soldiers lie in a field after a battle",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Bodies_on_the_battlefield_at_antietam.jpg",
+  "year": 1862,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Alexander Gardner's 1862 photographs of the dead at Antietam brought the reality of the Civil War home to the public.",
+  "license": "Public domain",
+  "credit": "Alexander Gardner",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Bodies_on_the_battlefield_at_antietam.jpg"
+  }
+ },
+ {
+  "id": "ph-015",
+  "type": "photo",
+  "prompt": "A seated man turns his scarred, whip-marked back to the camera",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Scourged_back_by_McPherson_%26_Oliver%2C_1863%2C_retouched.jpg",
+  "year": 1863,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "This 1863 portrait of Gordon, an escaped enslaved man, became a powerful abolitionist image during the Civil War.",
+  "license": "Public domain",
+  "credit": "McPherson & Oliver",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Scourged_back_by_McPherson_%26_Oliver%2C_1863%2C_retouched.jpg"
+  }
+ },
+ {
+  "id": "ph-016",
+  "type": "photo",
+  "prompt": "An elderly astronomer with wild white hair gazes past the camera",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Portrait_of_Sir_John_Herschel_by_Julia_Margaret_Cameron%2C_1867.jpg",
+  "year": 1867,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Julia Margaret Cameron's soft-focus 1867 portrait of Sir John Herschel is a landmark of photographic portraiture.",
+  "license": "Public domain",
+  "credit": "Julia Margaret Cameron",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_John_Herschel_by_Julia_Margaret_Cameron%2C_1867.jpg"
+  }
+ },
+ {
+  "id": "ph-017",
+  "type": "photo",
+  "prompt": "Two locomotive crews shake hands between their engines",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg",
+  "year": 1869,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Andrew J. Russell photographed the meeting of the Union Pacific and Central Pacific railroads at Promontory Summit, Utah, in 1869.",
+  "license": "Public domain",
+  "credit": "Andrew J. Russell",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg"
+  }
+ },
+ {
+  "id": "ph-018",
+  "type": "photo",
+  "prompt": "Ancient cliff dwellings sit in a vast sandstone canyon",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Ancient_Ruins_in_the_Ca%C3%B1on_de_Chelle%2C_N.M._by_Timothy_O%E2%80%99Sullivan%2C_1873.jpg",
+  "year": 1873,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Timothy O'Sullivan photographed the White House Ruin in Canyon de Chelly, Arizona, in 1873 during a government survey (the original survey title said 'N.M.').",
+  "license": "Public domain",
+  "credit": "Timothy O'Sullivan",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Ancient_Ruins_in_the_Ca%C3%B1on_de_Chelle%2C_N.M._by_Timothy_O%E2%80%99Sullivan%2C_1873.jpg"
+  }
+ },
+ {
+  "id": "ph-019",
+  "type": "photo",
+  "prompt": "A sequence of frames shows a galloping horse, all four hooves off the ground",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Eadweard_Muybridge-Sallie_Gardner_1878.jpg",
+  "year": 1878,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Eadweard Muybridge's 1878 motion studies settled the debate over whether a galloping horse ever leaves the ground entirely.",
+  "license": "Public domain",
+  "credit": "Eadweard Muybridge",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge-Sallie_Gardner_1878.jpg"
+  }
+ },
+ {
+  "id": "ph-020",
+  "type": "photo",
+  "prompt": "Boys splash and play in the water beside a harbour wall",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Water_Rats_by_Frank_Meadow_Sutcliffe%2C_1886%2C_printed_ca._1891.png",
+  "year": 1886,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Frank Meadow Sutcliffe's 1886 Water Rats captured everyday life in Whitby, England, and made his reputation.",
+  "license": "Public domain",
+  "credit": "Frank Meadow Sutcliffe",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Water_Rats_by_Frank_Meadow_Sutcliffe%2C_1886%2C_printed_ca._1891.png"
+  }
+ },
+ {
+  "id": "ph-021",
+  "type": "photo",
+  "prompt": "Men lounge in a narrow, squalid city alley",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bandits_Roost%2C_59_and_a_half_Mulberry_Street.jpg",
+  "year": 1888,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Jacob Riis photographed Bandit's Roost on Mulberry Street, New York, in 1888 for his exposé How the Other Half Lives.",
+  "license": "Public domain",
+  "credit": "Jacob Riis",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Bandits_Roost%2C_59_and_a_half_Mulberry_Street.jpg"
+  }
+ },
+ {
+  "id": "ph-022",
+  "type": "photo",
+  "prompt": "The bones of a hand, with a ring, glow against a dark background",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg",
+  "year": 1895,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Wilhelm Röntgen made this X-ray of his wife Anna Bertha's hand in 1895, days after discovering X-rays.",
+  "license": "Public domain",
+  "credit": "Wilhelm Röntgen",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg"
+  }
+ },
+ {
+  "id": "ph-023",
+  "type": "photo",
+  "prompt": "Street musicians perform for a small crowd on a Paris corner",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Eug%C3%A8ne_Atget%2C_Street_Musicians%2C_1898%E2%80%9399.jpg",
+  "year": 1898,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Eugène Atget documented old Paris street life in this 1898 photograph of street musicians.",
+  "license": "Public domain",
+  "credit": "Eugène Atget",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget%2C_Street_Musicians%2C_1898%E2%80%9399.jpg"
+  }
+ },
+ {
+  "id": "ph-024",
+  "type": "photo",
+  "prompt": "A lightning bolt strikes the top of a great iron tower at night",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg",
+  "year": 1902,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "This 1902 photograph caught lightning hitting the Eiffel Tower in Paris, an early triumph of night photography.",
+  "license": "Public domain",
+  "credit": "Unknown photographer",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg"
+  }
+ },
+ {
+  "id": "ph-025",
+  "type": "photo",
+  "prompt": "A frail biplane lifts off the sand as a man runs alongside",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/First_flight2.jpg",
+  "year": 1903,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "John T. Daniels photographed the Wright brothers' first powered flight at Kitty Hawk on 17 December 1903.",
+  "license": "Public domain",
+  "credit": "John T. Daniels",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+  }
+ },
+ {
+  "id": "ph-026",
+  "type": "photo",
+  "prompt": "A triangular skyscraper looms through mist above bare trees",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Steichen_flatiron.jpg",
+  "year": 1904,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Edward Steichen's 1904 Flatiron Building, printed in gum bichromate, is a masterpiece of Pictorialist photography.",
+  "license": "Public domain",
+  "credit": "Edward Steichen",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Steichen_flatiron.jpg"
+  }
+ },
+ {
+  "id": "ph-027",
+  "type": "photo",
+  "prompt": "Smoke rises over a ruined city street after an earthquake",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/San_francisco.fire.18.April.1906.jpg",
+  "year": 1906,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Arnold Genthe photographed San Francisco burning after the great earthquake of 18 April 1906.",
+  "license": "Public domain",
+  "credit": "Arnold Genthe",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:San_francisco.fire.18.April.1906.jpg"
+  }
+ },
+ {
+  "id": "ph-028",
+  "type": "photo",
+  "prompt": "Passengers crowd the decks of an ocean liner, divided by class",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Alfred_Stieglitz_-_The_Steerage_-_Google_Art_Project%2C_from_Getty.jpg",
+  "year": 1907,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Alfred Stieglitz took The Steerage aboard the Kaiser Wilhelm II in 1907; it became a founding image of modern photography.",
+  "license": "Public domain",
+  "credit": "Alfred Stieglitz",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Alfred_Stieglitz_-_The_Steerage_-_Google_Art_Project%2C_from_Getty.jpg"
+  }
+ },
+ {
+  "id": "ph-029",
+  "type": "photo",
+  "prompt": "A small girl stands among the machines of a cotton mill",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Child_laborer.jpg",
+  "year": 1908,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Lewis Hine photographed a young child laborer in a Carolina cotton mill in 1908 for the National Child Labor Committee.",
+  "license": "Public domain",
+  "credit": "Lewis Hine",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Child_laborer.jpg"
+  }
+ },
+ {
+  "id": "ph-030",
+  "type": "photo",
+  "prompt": "Soot-covered boys sit in rows above a coal breaker",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Breaker_Boys_1.jpg",
+  "year": 1911,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Lewis Hine's 1911 photograph of breaker boys in a Pennsylvania coal mine helped build the case against child labor.",
+  "license": "Public domain",
+  "credit": "Lewis Hine",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Breaker_Boys_1.jpg"
+  }
+ },
+ {
+  "id": "ph-031",
+  "type": "photo",
+  "prompt": "Explorers plant a flag in snow at the bottom of the world",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Taking_hold_of_the_camera_at_the_South_Pole%2C_14th_December%2C_1911_%2826544158928%29.jpg",
+  "year": 1911,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Roald Amundsen's party reached the South Pole on 14 December 1911, the first people to stand there.",
+  "license": "Public domain",
+  "credit": "Roald Amundsen's South Pole expedition",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Taking_hold_of_the_camera_at_the_South_Pole%2C_14th_December%2C_1911_%2826544158928%29.jpg"
+  }
+ },
+ {
+  "id": "ph-032",
+  "type": "photo",
+  "prompt": "Police carry away a struggling suffragette leader outside a palace",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Mrs_Emmeline_Pankhurst%2C_Leader_of_the_Women%27s_Suffragette_movement%2C_is_arrested_outside_Buckingham_Palace_while_trying_to_present_a_petition_to_King_George_V_in_May_1914._Q81486.jpg",
+  "year": 1914,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Emmeline Pankhurst was arrested outside Buckingham Palace in May 1914 while trying to present a petition to King George V.",
+  "license": "Public domain",
+  "credit": "Imperial War Museum",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Mrs_Emmeline_Pankhurst%2C_Leader_of_the_Women%27s_Suffragette_movement%2C_is_arrested_outside_Buckingham_Palace_while_trying_to_present_a_petition_to_King_George_V_in_May_1914._Q81486.jpg"
+  }
+ },
+ {
+  "id": "ph-033",
+  "type": "photo",
+  "prompt": "Soldiers crowd a muddy front-line trench",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Cheshire_Regiment_trench_Somme_1916.jpg",
+  "year": 1916,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "British troops of the Cheshire Regiment in a Somme trench in 1916, during the First World War's bloodiest battle.",
+  "license": "Public domain",
+  "credit": "Unknown official photographer",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg"
+  }
+ },
+ {
+  "id": "ph-034",
+  "type": "photo",
+  "prompt": "A mechanic in overalls wrenches on a huge steam pump",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Lewis_Hine_Power_house_mechanic_working_on_steam_pump.jpg",
+  "year": 1920,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Lewis Hine's 1920 Powerhouse Mechanic celebrated the dignity of industrial labor.",
+  "license": "Public domain",
+  "credit": "Lewis Hine",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Lewis_Hine_Power_house_mechanic_working_on_steam_pump.jpg"
+  }
+ },
+ {
+  "id": "ph-035",
+  "type": "photo",
+  "prompt": "A woman in a white headdress carries a gourd on her head",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Woman_of_Tehuantepec_-_Tina_Modotti%2C_Getty.jpg",
+  "year": 1929,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Tina Modotti photographed a woman of Tehuantepec, Mexico, in 1929, merging modernist form with social documentary.",
+  "license": "Public domain",
+  "credit": "Tina Modotti",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Woman_of_Tehuantepec_-_Tina_Modotti%2C_Getty.jpg"
+  }
+ },
+ {
+  "id": "ph-036",
+  "type": "photo",
+  "prompt": "Workers eat lunch on a steel beam high above the city",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Lunch_atop_a_Skyscraper_-_Charles_Clyde_Ebbets.jpg",
+  "year": 1932,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Ironworkers lunch on a beam of the RCA Building in New York in 1932, in one of the most famous photographs ever made; attribution is disputed.",
+  "license": "Public domain",
+  "credit": "Attributed to Charles Clyde Ebbets",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Lunch_atop_a_Skyscraper_-_Charles_Clyde_Ebbets.jpg"
+  }
+ },
+ {
+  "id": "ph-037",
+  "type": "photo",
+  "prompt": "A cyclist balances a towering stack of noodle bowls on his shoulder",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Soba-Noodles-Deliveryman-Tokyo-1935.png",
+  "year": 1935,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "A Tokyo soba deliveryman photographed by the Mainichi Shimbun in 1935, when bicycle couriers carried stacks of bowls across the city.",
+  "license": "Public domain",
+  "credit": "Mainichi Shimbun",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Soba-Noodles-Deliveryman-Tokyo-1935.png"
+  }
+ },
+ {
+  "id": "ph-038",
+  "type": "photo",
+  "prompt": "A worried mother gazes into the distance, children leaning on her shoulders",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Lange-MigrantMother02.jpg",
+  "year": 1936,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Dorothea Lange's 1936 Migrant Mother, Florence Owens Thompson at Nipomo, California, became the face of the Great Depression.",
+  "license": "Public domain",
+  "credit": "Dorothea Lange",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg"
+  }
+ },
+ {
+  "id": "ph-039",
+  "type": "photo",
+  "prompt": "A wall of dust rolls over farmland on the plains",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Dust_bowl%2C_Texas_Panhandle%2C_TX_fsa.8b27276_edit.jpg",
+  "year": 1936,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "A Farm Security Administration photograph of a dust storm in the Texas Panhandle in 1936, at the height of the Dust Bowl.",
+  "license": "Public domain",
+  "credit": "Farm Security Administration",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Dust_bowl%2C_Texas_Panhandle%2C_TX_fsa.8b27276_edit.jpg"
+  }
+ },
+ {
+  "id": "ph-040",
+  "type": "photo",
+  "prompt": "A giant airship bursts into flames above a landing field",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Hindenburg_disaster.jpg",
+  "year": 1937,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Sam Shere photographed the Hindenburg disaster at Lakehurst, New Jersey, on 6 May 1937.",
+  "license": "Public domain",
+  "credit": "Sam Shere",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Hindenburg_disaster.jpg"
+  }
+ },
+ {
+  "id": "ph-041",
+  "type": "photo",
+  "prompt": "A baby sits crying amid the ruins of a bombed railway station",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bloody_Saturday%2C_Shanghai.jpg",
+  "year": 1937,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "H. S. Wong's 1937 Bloody Saturday, a baby in the wreckage of Shanghai's South Station, shocked the world during the Second Sino-Japanese War.",
+  "license": "Public domain",
+  "credit": "H. S. Wong",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Bloody_Saturday%2C_Shanghai.jpg"
+  }
+ },
+ {
+  "id": "ph-042",
+  "type": "photo",
+  "prompt": "A bombed bus leans against a terrace of houses in a ruined street",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/London_Blitz_9_September_1940.jpg",
+  "year": 1940,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "H. F. Davis photographed this bus in Mornington Crescent, London, on 9 September 1940, in the first days of the Blitz.",
+  "license": "Public domain",
+  "credit": "H. F. Davis",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:London_Blitz_9_September_1940.jpg"
+  }
+ },
+ {
+  "id": "ph-043",
+  "type": "photo",
+  "prompt": "A scowling wartime leader grips the arms of his chair",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sir_Winston_Churchill_-_19086236948.jpg",
+  "year": 1941,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Yousuf Karsh's 1941 portrait of Winston Churchill, taken after Karsh snatched away his cigar, defined Churchill's public image.",
+  "license": "Public domain",
+  "credit": "Yousuf Karsh",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948.jpg"
+  }
+ },
+ {
+  "id": "ph-044",
+  "type": "photo",
+  "prompt": "A Black cleaning woman stands with mop and broom before a flag",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Gordon_Parks_-_American_Gothic.jpg",
+  "year": 1942,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Gordon Parks made American Gothic in Washington, D.C., in 1942, his first photograph for the Farm Security Administration.",
+  "license": "Public domain",
+  "credit": "Gordon Parks",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Gordon_Parks_-_American_Gothic.jpg"
+  }
+ },
+ {
+  "id": "ph-045",
+  "type": "photo",
+  "prompt": "A small boy raises his hands as armed soldiers look on",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Stroop_Report_-_Warsaw_Ghetto_Uprising_06b.jpg",
+  "year": 1943,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "From the Stroop Report: a Jewish boy surrendering during the destruction of the Warsaw Ghetto in 1943.",
+  "license": "Public domain",
+  "credit": "Unknown photographer, Stroop Report",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Stroop_Report_-_Warsaw_Ghetto_Uprising_06b.jpg"
+  }
+ },
+ {
+  "id": "ph-046",
+  "type": "photo",
+  "prompt": "Troops wade ashore from a landing craft under fire",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+  "year": 1944,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Robert F. Sargent photographed U.S. troops landing at Omaha Beach, Normandy, on D-Day, 6 June 1944.",
+  "license": "Public domain",
+  "credit": "Robert F. Sargent, U.S. Coast Guard",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg"
+  }
+ },
+ {
+  "id": "ph-047",
+  "type": "photo",
+  "prompt": "Marines strain to raise a flagpole on a rocky summit",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Raising_the_Flag_on_Iwo_Jima%2C_larger_-_edit1.jpg",
+  "year": 1945,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Joe Rosenthal photographed the flag raising on Mount Suribachi, Iwo Jima, on 23 February 1945.",
+  "license": "Public domain",
+  "credit": "Joe Rosenthal",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Raising_the_Flag_on_Iwo_Jima%2C_larger_-_edit1.jpg"
+  }
+ },
+ {
+  "id": "ph-048",
+  "type": "photo",
+  "prompt": "A soldier raises a red flag above a ruined parliament building",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Raising_a_flag_over_the_Reichstag_-_Restoration.jpg",
+  "year": 1945,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Yevgeny Khaldei staged this raising of the Soviet flag over the Reichstag in Berlin on 2 May 1945.",
+  "license": "Public domain",
+  "credit": "Yevgeny Khaldei, TASS",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Raising_a_flag_over_the_Reichstag_-_Restoration.jpg"
+  }
+ },
+ {
+  "id": "ph-049",
+  "type": "photo",
+  "prompt": "A mushroom cloud rises over a coastal city",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Nagasakibomb.jpg",
+  "year": 1945,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Charles Levy photographed the mushroom cloud over Nagasaki from a B-29 on 9 August 1945.",
+  "license": "Public domain",
+  "credit": "Charles Levy, U.S. military",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg"
+  }
+ },
+ {
+  "id": "ph-050",
+  "type": "photo",
+  "prompt": "A sailor dips and kisses a nurse in a crowded square",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Kissing_the_War_Goodbye.jpg",
+  "year": 1945,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Victor Jorgensen's Navy photograph of the V-J Day kiss in Times Square, 14 August 1945.",
+  "license": "Public domain",
+  "credit": "Victor Jorgensen, U.S. Navy",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Kissing_the_War_Goodbye.jpg"
+  }
+ },
+ {
+  "id": "ph-051",
+  "type": "photo",
+  "prompt": "A towering column of water erupts from a lagoon full of ships",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Operation_Crossroads_Baker_%28wide%29.jpg",
+  "year": 1946,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The Baker underwater atomic test at Bikini Atoll, 25 July 1946, photographed by the U.S. military for Operation Crossroads.",
+  "license": "Public domain",
+  "credit": "U.S. Department of Defense",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Operation_Crossroads_Baker_%28wide%29.jpg"
+  }
+ },
+ {
+  "id": "ph-052",
+  "type": "photo",
+  "prompt": "An elderly physicist sticks his tongue out at the camera",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Albert_Einstein_sticks_his_tongue.jpg",
+  "year": 1951,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Arthur Sasse caught Albert Einstein sticking out his tongue on his 72nd birthday in 1951; Einstein loved the shot.",
+  "license": "Public domain",
+  "credit": "Arthur Sasse, International News Service",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_sticks_his_tongue.jpg"
+  }
+ },
+ {
+  "id": "ph-053",
+  "type": "photo",
+  "prompt": "A woman is fingerprinted by a deputy sheriff",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg",
+  "year": 1956,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Rosa Parks being fingerprinted in Montgomery, Alabama, on 22 February 1956, during the bus boycott.",
+  "license": "Public domain",
+  "credit": "Gene Herrick, Associated Press",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg"
+  }
+ },
+ {
+  "id": "ph-054",
+  "type": "photo",
+  "prompt": "A grainy scanned portrait of a baby, made of pixels",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/NBSFirstScanImageRestored.jpg",
+  "year": 1957,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "Russell Kirsch's team at the National Bureau of Standards made the first digital image scan, of Kirsch's son, in 1957.",
+  "license": "Public domain",
+  "credit": "Russell Kirsch, National Bureau of Standards",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:NBSFirstScanImageRestored.jpg"
+  }
+ },
+ {
+  "id": "ph-055",
+  "type": "photo",
+  "prompt": "A blurry crescent of Earth seen from orbit",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/First_satellite_photo_-_Explorer_VI.jpg",
+  "year": 1959,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "Explorer 6 transmitted the first satellite photograph of Earth in August 1959.",
+  "license": "Public domain",
+  "credit": "NASA",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:First_satellite_photo_-_Explorer_VI.jpg"
+  }
+ },
+ {
+  "id": "ph-056",
+  "type": "photo",
+  "prompt": "A beret-wearing revolutionary gazes into the distance",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg",
+  "year": 1960,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Alberto Korda's 1960 portrait of Che Guevara in Havana became the most reproduced photograph in history.",
+  "license": "Public domain",
+  "credit": "Alberto Korda",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg"
+  }
+ },
+ {
+  "id": "ph-057",
+  "type": "photo",
+  "prompt": "A Buddhist monk sits calmly as flames engulf him in a street",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Th%C3%ADch_Qu%E1%BA%A3ng_%C4%90%E1%BB%A9c_self-immolation.jpg",
+  "year": 1963,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Malcolm Browne photographed Thích Quảng Đức's self-immolation in Saigon on 11 June 1963, protesting the Diem regime.",
+  "license": "Public domain",
+  "credit": "Malcolm Browne, Associated Press",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Th%C3%ADch_Qu%E1%BA%A3ng_%C4%90%E1%BB%A9c_self-immolation.jpg"
+  }
+ },
+ {
+  "id": "ph-058",
+  "type": "photo",
+  "prompt": "A man takes the presidential oath aboard an airplane, widow beside him",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Lyndon_B._Johnson_taking_the_oath_of_office%2C_November_1963.jpg",
+  "year": 1963,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Cecil Stoughton photographed Lyndon B. Johnson taking the oath aboard Air Force One in Dallas on 22 November 1963.",
+  "license": "Public domain",
+  "credit": "Cecil Stoughton, White House",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson_taking_the_oath_of_office%2C_November_1963.jpg"
+  }
+ },
+ {
+  "id": "ph-059",
+  "type": "photo",
+  "prompt": "Earth rises above the grey horizon of the Moon",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg",
+  "year": 1968,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "William Anders photographed Earthrise from Apollo 8 on 24 December 1968, the first crewed mission to orbit the Moon.",
+  "license": "Public domain",
+  "credit": "William Anders, NASA",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg"
+  }
+ },
+ {
+  "id": "ph-060",
+  "type": "photo",
+  "prompt": "An astronaut stands on the lunar surface, reflected in his visor a colleague",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/A_Man_on_the_Moon%2C_AS11-40-5903.jpg",
+  "year": 1969,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Neil Armstrong photographed Buzz Aldrin on the Moon during Apollo 11, 20 July 1969.",
+  "license": "Public domain",
+  "credit": "Neil Armstrong, NASA",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon%2C_AS11-40-5903.jpg"
+  }
+ },
+ {
+  "id": "ph-061",
+  "type": "photo",
+  "prompt": "A single bootprint pressed into grey lunar soil",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Buzz_Aldrin%27s_bootprint_on_the_Moon%2C_AS11-40-5877.jpg",
+  "year": 1969,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Buzz Aldrin photographed his own bootprint in the lunar soil during Apollo 11 in July 1969.",
+  "license": "Public domain",
+  "credit": "Buzz Aldrin, NASA",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Buzz_Aldrin%27s_bootprint_on_the_Moon%2C_AS11-40-5877.jpg"
+  }
+ },
+ {
+  "id": "ph-062",
+  "type": "photo",
+  "prompt": "A woman stands beside a stack of computer code printouts taller than she is",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Margaret_Hamilton.gif",
+  "year": 1969,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Margaret Hamilton beside the Apollo guidance software listings her MIT team produced, photographed in 1969.",
+  "license": "Public domain",
+  "credit": "Draper Laboratory",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton.gif"
+  }
+ },
+ {
+  "id": "ph-063",
+  "type": "photo",
+  "prompt": "A rock star in a cape shakes hands with a president in the Oval Office",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Elvis-nixon.jpg",
+  "year": 1970,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Oliver F. Atkins photographed Elvis Presley's famous White House meeting with Richard Nixon in December 1970.",
+  "license": "Public domain",
+  "credit": "Oliver F. Atkins, White House",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Elvis-nixon.jpg"
+  }
+ },
+ {
+  "id": "ph-064",
+  "type": "photo",
+  "prompt": "An American president shakes hands with China's chairman",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/President_Richard_Nixon_and_Mao_Zedong.jpg",
+  "year": 1972,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Richard Nixon meets Mao Zedong in Beijing in February 1972, opening relations between the United States and China.",
+  "license": "Public domain",
+  "credit": "White House photographer",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_and_Mao_Zedong.jpg"
+  }
+ },
+ {
+  "id": "ph-065",
+  "type": "photo",
+  "prompt": "The whole Earth, blue and swirling, against black space",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/The_Blue_Marble_%28remastered%29.jpg",
+  "year": 1972,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The Blue Marble, photographed by the Apollo 17 crew on 7 December 1972 on the way to the Moon.",
+  "license": "Public domain",
+  "credit": "NASA, Apollo 17 crew",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble_%28remastered%29.jpg"
+  }
+ },
+ {
+  "id": "ph-066",
+  "type": "photo",
+  "prompt": "A rusty, rock-strewn plain under a butterscotch sky",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/PIA00563-Viking1-FirstColorImage-19760721.jpg",
+  "year": 1976,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "Viking 1 sent the first color photograph from the surface of Mars in July 1976.",
+  "license": "Public domain",
+  "credit": "NASA",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:PIA00563-Viking1-FirstColorImage-19760721.jpg"
+  }
+ },
+ {
+  "id": "ph-067",
+  "type": "photo",
+  "prompt": "A space shuttle breaks apart in a forked plume of smoke",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Challenger_explosion.jpg",
+  "year": 1986,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The Space Shuttle Challenger broke apart 73 seconds after launch on 28 January 1986, killing all seven crew.",
+  "license": "Public domain",
+  "credit": "NASA, Kennedy Space Center",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Challenger_explosion.jpg"
+  }
+ },
+ {
+  "id": "ph-068",
+  "type": "photo",
+  "prompt": "Crowds stand atop a graffiti-covered wall by a great gate",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Berlin_Wall_Collapse_%28cropped%29.jpg",
+  "year": 1989,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "People atop the Berlin Wall near the Brandenburg Gate as it fell in November 1989, photographed by Sue Ream.",
+  "license": "CC BY",
+  "credit": "Sue Ream (cropped)",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_Collapse_%28cropped%29.jpg"
+  }
+ },
+ {
+  "id": "ph-069",
+  "type": "photo",
+  "prompt": "A tiny pale speck hangs in a band of scattered light",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/PaleBlueDot.jpg",
+  "year": 1990,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "Voyager 1's Pale Blue Dot, Earth seen from about 6 billion kilometres away on 14 February 1990.",
+  "license": "Public domain",
+  "credit": "NASA, Voyager 1",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:PaleBlueDot.jpg"
+  }
+ },
+ {
+  "id": "ph-070",
+  "type": "photo",
+  "prompt": "Towering pillars of gas and dust rise in a star-forming nebula",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Eagle_nebula_pillars.jpg",
+  "year": 1995,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The Hubble Space Telescope's Pillars of Creation in the Eagle Nebula, imaged in 1995.",
+  "license": "Public domain",
+  "credit": "NASA, ESA, STScI",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Eagle_nebula_pillars.jpg"
+  }
+ },
+ {
+  "id": "ph-071",
+  "type": "photo",
+  "prompt": "Smoke pours from a damaged wedge of a vast five-sided building",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Aerial_view_of_the_Pentagon_during_rescue_operations_post-September_11_attack.JPEG",
+  "year": 2001,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "An aerial view of the Pentagon during rescue operations after the 11 September 2001 attack.",
+  "license": "Public domain",
+  "credit": "U.S. Department of Defense",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Pentagon_during_rescue_operations_post-September_11_attack.JPEG"
+  }
+ },
+ {
+  "id": "ph-072",
+  "type": "photo",
+  "prompt": "A young boy reaches up to touch the president's hair",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Boy_feeling_Barack_Obama%27s_hair.jpg",
+  "year": 2009,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Pete Souza photographed Jacob Philadelphia touching Barack Obama's hair in the Oval Office in 2009.",
+  "license": "Public domain",
+  "credit": "Pete Souza, White House",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Boy_feeling_Barack_Obama%27s_hair.jpg"
+  }
+ },
+ {
+  "id": "ph-073",
+  "type": "photo",
+  "prompt": "A city skyline glows red under a dust-choked dawn sky",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Red_Storm_Rising_Sydney_Dust_Storm-_23_September_2009.jpg",
+  "year": 2009,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Nico Nelson photographed Sydney under red skies during the great Australian dust storm of 23 September 2009.",
+  "license": "CC BY",
+  "credit": "Nico Nelson",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Red_Storm_Rising_Sydney_Dust_Storm-_23_September_2009.jpg"
+  }
+ },
+ {
+  "id": "ph-074",
+  "type": "photo",
+  "prompt": "Officials watch tensely from a cramped situation room",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Obama_and_Biden_await_updates_on_bin_Laden.jpg",
+  "year": 2011,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Pete Souza's photograph of Barack Obama and his team watching the bin Laden raid unfold in May 2011.",
+  "license": "Public domain",
+  "credit": "Pete Souza, White House",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Obama_and_Biden_await_updates_on_bin_Laden.jpg"
+  }
+ },
+ {
+  "id": "ph-075",
+  "type": "photo",
+  "prompt": "A space station with vast solar arrays floats above Earth's clouds",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/STS-135_final_flyaround_of_ISS_1.jpg",
+  "year": 2011,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "The International Space Station photographed from the shuttle Atlantis during the final shuttle mission in July 2011.",
+  "license": "Public domain",
+  "credit": "NASA",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:STS-135_final_flyaround_of_ISS_1.jpg"
+  }
+ },
+ {
+  "id": "ph-076",
+  "type": "photo",
+  "prompt": "A dwarf planet with a bright heart-shaped plain fills the frame",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Pluto_in_True_Color_-_High-Res.jpg",
+  "year": 2015,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "New Horizons imaged Pluto's heart, Sputnik Planitia, during its flyby on 14 July 2015.",
+  "license": "Public domain",
+  "credit": "NASA, Johns Hopkins APL, Southwest Research Institute",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg"
+  }
+ },
+ {
+  "id": "ph-077",
+  "type": "photo",
+  "prompt": "A glowing orange ring surrounds a dark centre in deep space",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Black_hole_-_Messier_87.jpg",
+  "year": 2019,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The Event Horizon Telescope's first image of a black hole, M87*, released in April 2019 from 2017 observations.",
+  "license": "CC BY 4.0",
+  "credit": "Event Horizon Telescope Collaboration",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg"
+  }
+ },
+ {
+  "id": "ph-078",
+  "type": "photo",
+  "prompt": "A lone soldier boards a transport plane at night through green night vision",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Last_American_Soldier_leaves_Afghanistan.jpg",
+  "year": 2021,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Maj. Gen. Chris Donahue, the last American soldier to leave Afghanistan, boards a C-17 in Kabul in August 2021.",
+  "license": "Public domain",
+  "credit": "Alexander Burnett, U.S. Army",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Last_American_Soldier_leaves_Afghanistan.jpg"
+  }
+ },
+ {
+  "id": "ph-079",
+  "type": "photo",
+  "prompt": "Rust-red pillars of gas and dust sparkle with newborn stars",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Webb_Takes_a_Stunning%2C_Star-Filled_Portrait_of_the_Pillars_of_Creation_%28Cropped%29_%28weic2216a%29.jpeg",
+  "year": 2022,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The James Webb Space Telescope's near-infrared view of the Pillars of Creation, released in October 2022.",
+  "license": "CC BY 4.0",
+  "credit": "NASA, ESA, CSA, STScI, J. DePasquale, A. Koekemoer, A. Pagan (STScI) (cropped)",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Webb_Takes_a_Stunning%2C_Star-Filled_Portrait_of_the_Pillars_of_Creation_%28Cropped%29_%28weic2216a%29.jpeg"
+  }
+ },
+ {
+  "id": "ph-080",
+  "type": "photo",
+  "prompt": "A collapsed bridge span drapes over a container ship in a harbour",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Wreckage_from_Key_Bridge_Collapse_%28240326-A-SE916-9511%29.jpg",
+  "year": 2024,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Wreckage of Baltimore's Francis Scott Key Bridge after a container ship struck it on 26 March 2024.",
+  "license": "Public domain",
+  "credit": "David Adams, U.S. Army Corps of Engineers",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Wreckage_from_Key_Bridge_Collapse_%28240326-A-SE916-9511%29.jpg"
+  }
+ },
+ {
+  "id": "qt-001",
+  "type": "quote",
+  "prompt": "\"That man seems to me to be equal to the gods, who is sitting opposite you and hears you nearby speaking sweetly and laughing delightfully.\"",
+  "attribution": "— Sappho",
+  "showAttribution": false,
+  "year": -600,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Fragment 31 of the lyric poet Sappho of Lesbos (c. 630–570 BCE); the year is approximate. The poem survives because the later treatise On the Sublime quoted it as a model of emotional intensity.",
+  "source": {
+   "name": "Wikipedia — Sappho 31",
+   "url": "https://en.wikipedia.org/wiki/Sappho_31"
+  }
+ },
+ {
+  "id": "qt-002",
+  "type": "quote",
+  "prompt": "\"All warfare is based on deception.\"",
+  "attribution": "— Sun Tzu",
+  "showAttribution": true,
+  "year": -500,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Opening chapter of The Art of War, the Chinese military treatise traditionally attributed to Sun Tzu and dated to roughly the 5th century BCE; the year is approximate.",
+  "source": {
+   "name": "Wisdom demos — verified quotations",
+   "url": "https://johnnycstechdevstudios.pages.dev/demos/wisdom/"
+  }
+ },
+ {
+  "id": "qt-003",
+  "type": "quote",
+  "prompt": "\"Is it not pleasant to learn with a constant perseverance and application?\"",
+  "attribution": "— Confucius",
+  "showAttribution": true,
+  "year": -475,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "The opening line of the Analects, the collection of Confucius's sayings compiled by his disciples after his death; the text reached its form around 475 BCE.",
+  "source": {
+   "name": "Analects of Confucius — full text",
+   "url": "https://chinese.obsky.com/en/classics/analects-of-confucius/"
+  }
+ },
+ {
+  "id": "qt-004",
+  "type": "quote",
+  "prompt": "\"A journey of a thousand li commenced with a single step.\"",
+  "attribution": "— Laozi",
+  "showAttribution": false,
+  "year": -400,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Chapter 64 of the Tao Te Ching, traditionally attributed to Laozi; the text was compiled around the 4th century BCE, so the year is approximate. A li is a Chinese unit of distance.",
+  "source": {
+   "name": "Pioneers of Human Behaviour — verified quotes",
+   "url": "https://pioneersofhumanbehaviour.com/quotes/"
+  }
+ },
+ {
+  "id": "qt-005",
+  "type": "quote",
+  "prompt": "\"The unexamined life is not worth living for man.\"",
+  "attribution": "— Socrates",
+  "showAttribution": true,
+  "year": -399,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Plato's Apology (38a), his account of Socrates' defence speech at his trial in Athens in 399 BCE, where Socrates refuses to stop questioning his fellow citizens.",
+  "source": {
+   "name": "Wikiquote — Apology (Plato)",
+   "url": "https://en.wikiquote.org/wiki/Apology_(Plato)"
+  }
+ },
+ {
+  "id": "qt-006",
+  "type": "quote",
+  "prompt": "\"Until philosophers are kings, or the kings and princes of this world have the spirit and power of philosophy, cities will never have rest from their evils.\"",
+  "attribution": "— Plato",
+  "showAttribution": false,
+  "year": -375,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Plato's Republic (Book V, 473d), written around 375 BCE, arguing that political power and philosophy must coincide in the same people.",
+  "source": {
+   "name": "Wikipedia — Philosopher kings",
+   "url": "https://en.wikipedia.org/wiki/Philosopher_kings"
+  }
+ },
+ {
+  "id": "qt-007",
+  "type": "quote",
+  "prompt": "\"Formerly, I, Zhuang Zhou, dreamt that I was a butterfly... I did not know whether it had formerly been Zhou dreaming that he was a butterfly, or it was now a butterfly dreaming that it was Zhou.\"",
+  "attribution": "— Zhuangzi",
+  "showAttribution": false,
+  "year": -350,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "The butterfly dream that closes chapter 2 of the Zhuangzi, a foundational Daoist text from the 4th–3rd centuries BCE; the year is approximate. Wording follows James Legge's translation.",
+  "source": {
+   "name": "Zhuangzi — The Adjustment of Controversies (Legge translation)",
+   "url": "https://lab.tianmu.org/beta/daoist/zhuangzi/inner-chapters/zhuangzi-the-adjustment-of-controversies/"
+  }
+ },
+ {
+  "id": "qt-008",
+  "type": "quote",
+  "prompt": "\"For hatred does not cease by hatred at any time: hatred ceases by love, this is an eternal rule.\"",
+  "attribution": "— The Buddha (Dhammapada)",
+  "showAttribution": false,
+  "year": -300,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Verse 5 of the Dhammapada, the Pali collection of the Buddha's sayings compiled in the centuries after his death; the year is a conventional approximation for the collection.",
+  "source": {
+   "name": "Pioneers of Human Behaviour — verified quotes",
+   "url": "https://pioneersofhumanbehaviour.com/quotes/"
+  }
+ },
+ {
+  "id": "qt-009",
+  "type": "quote",
+  "prompt": "\"I came, saw, conquered.\"",
+  "attribution": "— Julius Caesar",
+  "showAttribution": true,
+  "year": -47,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Caesar's famously terse report (Latin: veni, vidi, vici) after defeating Pharnaces of Pontus in 47 BCE, recorded by Plutarch and Suetonius.",
+  "source": {
+   "name": "Perseus Digital Library — Plutarch on Caesar",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0193%3Achapter%3D91%3Asection%3D12"
+  }
+ },
+ {
+  "id": "qt-010",
+  "type": "quote",
+  "prompt": "\"Omnia vincit amor.\"",
+  "attribution": "— Virgil",
+  "showAttribution": false,
+  "year": -37,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Latin for 'love conquers all', from Virgil's Eclogues (10.69), published around 37 BCE. The full line ends 'et nos cedamus amori' — 'let us too yield to love'.",
+  "source": {
+   "name": "Wikiquote — Latin proverbs",
+   "url": "https://en.wikiquote.org/w/index.php?title=Latin_proverbs&oldid=2055320"
+  }
+ },
+ {
+  "id": "qt-011",
+  "type": "quote",
+  "prompt": "\"Carpe diem, quam minimum credula postero.\"",
+  "attribution": "— Horace",
+  "showAttribution": true,
+  "year": -23,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Latin for 'seize the day, trusting as little as possible in the next', the close of Horace's Odes 1.11, published in 23 BCE.",
+  "source": {
+   "name": "Wikiquote — Latin proverbs",
+   "url": "https://en.wikiquote.org/w/index.php?title=Latin_proverbs&oldid=2055320"
+  }
+ },
+ {
+  "id": "qt-012",
+  "type": "quote",
+  "prompt": "\"We suffer more often in imagination than in reality.\"",
+  "attribution": "— Seneca",
+  "showAttribution": false,
+  "year": 64,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Seneca's Moral Letters to Lucilius (Letter 13), written near the end of his life, around 64 CE, advising against borrowing trouble from imagined future misfortunes.",
+  "source": {
+   "name": "RiseGuide — sourced Stoic quotes",
+   "url": "https://riseguide.com/blog/best-stoic-quotes"
+  }
+ },
+ {
+  "id": "qt-013",
+  "type": "quote",
+  "prompt": "\"Men are disturbed not by things, but by the views which they take of things.\"",
+  "attribution": "— Epictetus",
+  "showAttribution": false,
+  "year": 125,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Chapter 5 of the Enchiridion, the handbook of the Stoic Epictetus's teaching compiled by his student Arrian around 125 CE.",
+  "source": {
+   "name": "MIT Classics — Epictetus, Enchiridion",
+   "url": "https://classics.mit.edu/Epictetus/epicench.html"
+  }
+ },
+ {
+  "id": "qt-014",
+  "type": "quote",
+  "prompt": "\"If you are distressed by any external thing, the pain is not due to the thing itself, but to your estimate of it; and this you have the power to revoke at any moment.\"",
+  "attribution": "— Marcus Aurelius",
+  "showAttribution": true,
+  "year": 180,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Meditations 8.47, from the private notebooks the Roman emperor Marcus Aurelius kept during his campaigns in the 170s CE; the year marks the work's completion around 180.",
+  "source": {
+   "name": "RiseGuide — sourced Stoic quotes",
+   "url": "https://riseguide.com/blog/best-stoic-quotes"
+  }
+ },
+ {
+  "id": "qt-015",
+  "type": "quote",
+  "prompt": "\"Thou hast made us for thyself, O Lord, and our heart is restless until it rests in thee.\"",
+  "attribution": "— Augustine of Hippo",
+  "showAttribution": false,
+  "year": 397,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "The opening of Augustine's Confessions (Book 1), written around 397 CE — among the first autobiographies in Western literature.",
+  "source": {
+   "name": "Augustine, Confessions Book 1 — primary text",
+   "url": "https://katholikon.org/augustine/confessions/b1c1"
+  }
+ },
+ {
+  "id": "qt-016",
+  "type": "quote",
+  "prompt": "\"Before my bed, the bright moonlight; I take it for frost on the ground. I raise my head and gaze at the bright moon; I lower my head and think of home.\"",
+  "attribution": "— Li Bai",
+  "showAttribution": false,
+  "year": 750,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Li Bai's 'Quiet Night Thought', perhaps the most memorised poem in China. The Tang-dynasty poet lived 701–762; the poem's exact year is unknown, so 750 is an approximation from his mature years.",
+  "source": {
+   "name": "HSK Read — Quiet Night Thoughts by Li Bai",
+   "url": "https://hskread.com/article/stories/quiet-night-thoughts-li-bai"
+  }
+ },
+ {
+  "id": "qt-017",
+  "type": "quote",
+  "prompt": "\"In spring it is the dawn that is most beautiful.\"",
+  "attribution": "— Sei Shōnagon",
+  "showAttribution": false,
+  "year": 1002,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "The opening line of The Pillow Book, Sei Shōnagon's witty notebook of observations from the Heian imperial court of Japan, completed around 1002.",
+  "source": {
+   "name": "Wikipedia — The Pillow Book",
+   "url": "https://en.wikipedia.org/wiki/The_Pillow_Book"
+  }
+ },
+ {
+  "id": "qt-018",
+  "type": "quote",
+  "prompt": "\"I wish I could be more adaptable and live more gaily in the present world — had I not an extraordinary sorrow.\"",
+  "attribution": "— Murasaki Shikibu",
+  "showAttribution": false,
+  "year": 1010,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "From the diary of Murasaki Shikibu, author of The Tale of Genji, kept while she served at the Japanese imperial court around 1008–1010.",
+  "source": {
+   "name": "Wikiquote — Murasaki Shikibu",
+   "url": "https://en.wikiquote.org/wiki/Murasaki_Shikibu"
+  }
+ },
+ {
+  "id": "qt-019",
+  "type": "quote",
+  "prompt": "\"Humanity, take a good look at yourself. Inside, you've got heaven and earth, and all of creation.\"",
+  "attribution": "— Hildegard of Bingen",
+  "showAttribution": false,
+  "year": 1155,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "From Causes and Cures (c. 1151–1158) by Hildegard of Bingen, the German abbess, composer and visionary; the year is approximate, mid-composition.",
+  "source": {
+   "name": "Encyclopedia.com — Hildegard of Bingen",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/hildegard-bingen-1098-1179"
+  }
+ },
+ {
+  "id": "qt-020",
+  "type": "quote",
+  "prompt": "\"Sell your cleverness and buy bewilderment. Cleverness is mere opinion, bewilderment is intuition.\"",
+  "attribution": "— Rumi",
+  "showAttribution": true,
+  "year": 1265,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "From Book IV of the Masnavi by the Persian Sufi poet Rumi, composed in Konya over his final years (the six books span roughly 1258–1273, so the year is approximate). Wording follows Whinfield's translation.",
+  "source": {
+   "name": "Wikiquote — Rumi",
+   "url": "https://en.wikiquote.org/w/index.php?title=Rumi&oldid=2336112"
+  }
+ },
+ {
+  "id": "qt-021",
+  "type": "quote",
+  "prompt": "\"All hope abandon, ye who enter in!\"",
+  "attribution": "— Dante Alighieri",
+  "showAttribution": true,
+  "year": 1320,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "The inscription over the gate of Hell in Canto III of Dante's Inferno; the Divine Comedy was completed in 1320, the year before Dante's death. Wording follows Longfellow's translation.",
+  "source": {
+   "name": "Wikiquote — Dante",
+   "url": "https://en.wikiquote.org/wiki/Dante"
+  }
+ },
+ {
+  "id": "qt-022",
+  "type": "quote",
+  "prompt": "\"Man is a child of the customs and the things he has become used to. He is not the product of his natural disposition and temperament.\"",
+  "attribution": "— Ibn Khaldun",
+  "showAttribution": false,
+  "year": 1377,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "From the Muqaddimah, Ibn Khaldun's introduction to history written in 1377 in what is now Algeria — a founding work of sociology and historiography. Wording follows Rosenthal's translation.",
+  "source": {
+   "name": "Svapna — Ibn Khaldun quotes with sources",
+   "url": "https://svapnaproject.org/thinkers/ibn-khaldun/"
+  }
+ },
+ {
+  "id": "qt-023",
+  "type": "quote",
+  "prompt": "\"Whan that Aprill with his shoures soote, the droghte of March hath perced to the roote...\"",
+  "attribution": "— Geoffrey Chaucer",
+  "showAttribution": true,
+  "year": 1387,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "The opening lines of the General Prologue to Chaucer's Canterbury Tales, begun around 1387 and still unfinished at his death in 1400 — spring rains sending pilgrims to Canterbury.",
+  "source": {
+   "name": "Wikiquote — The Canterbury Tales",
+   "url": "https://en.wikiquote.org/wiki/Canterbury_Tales"
+  }
+ },
+ {
+  "id": "qt-024",
+  "type": "quote",
+  "prompt": "\"If it were the custom to send little girls to school and to teach them the same subjects as are taught to boys, they would learn just as fully and would understand the subtleties of all the arts and sciences.\"",
+  "attribution": "— Christine de Pizan",
+  "showAttribution": false,
+  "year": 1405,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "From The Book of the City of Ladies (1405), Christine de Pizan's defence of women's capacities — one of the earliest feminist works in European literature.",
+  "source": {
+   "name": "Wise Institute — Christine de Pizan",
+   "url": "https://www.wise.institute/thinkers/christine-de-pizan/"
+  }
+ },
+ {
+  "id": "qt-025",
+  "type": "quote",
+  "prompt": "\"...it is much safer to be feared than loved, if one of the two must be wanting.\"",
+  "attribution": "— Niccolò Machiavelli",
+  "showAttribution": true,
+  "year": 1513,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "Chapter 17 of The Prince, written by Machiavelli in 1513 while exiled from Florence and published only after his death, in 1532.",
+  "source": {
+   "name": "Wikiquote — Fear",
+   "url": "http://en.wikiquote.org/w/index.php?title=Fear&oldid=1526322"
+  }
+ },
+ {
+  "id": "qt-026",
+  "type": "quote",
+  "prompt": "\"The thing I fear most is fear.\"",
+  "attribution": "— Michel de Montaigne",
+  "showAttribution": false,
+  "year": 1580,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "From 'Of Fear' (Essais I.18) by Michel de Montaigne, whose Essays — first published in 1580 — invented the modern essay form.",
+  "source": {
+   "name": "Wikiquote — Fear",
+   "url": "http://en.wikiquote.org/w/index.php?title=Fear&oldid=1526322"
+  }
+ },
+ {
+  "id": "qt-027",
+  "type": "quote",
+  "prompt": "\"To be, or not to be, that is the question.\"",
+  "attribution": "— William Shakespeare",
+  "showAttribution": true,
+  "year": 1601,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "Hamlet's soliloquy in Act 3 of Shakespeare's Hamlet, written around 1600–1601.",
+  "source": {
+   "name": "Wikiquote — Shakespeare",
+   "url": "https://en.wikiquote.org/wiki/Shakespeare"
+  }
+ },
+ {
+  "id": "qt-028",
+  "type": "quote",
+  "prompt": "\"Fear has many eyes.\"",
+  "attribution": "— Miguel de Cervantes",
+  "showAttribution": false,
+  "year": 1605,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "A proverb quoted in Part I of Cervantes's Don Quixote, published in Madrid in 1605 — often called the first modern novel.",
+  "source": {
+   "name": "Wikiquote — Fear",
+   "url": "http://en.wikiquote.org/w/index.php?title=Fear&oldid=1526322"
+  }
+ },
+ {
+  "id": "qt-029",
+  "type": "quote",
+  "prompt": "\"Je pense, donc je suis.\"",
+  "attribution": "— René Descartes",
+  "showAttribution": true,
+  "year": 1637,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "French for 'I think, therefore I am', from Descartes's Discourse on the Method (1637), the founding statement of modern philosophy.",
+  "source": {
+   "name": "Wikiquote — Discourse on Method",
+   "url": "https://en.wikiquote.org/wiki/Discourse_on_Method"
+  }
+ },
+ {
+  "id": "qt-030",
+  "type": "quote",
+  "prompt": "\"The heart has its reasons, which reason does not know.\"",
+  "attribution": "— Blaise Pascal",
+  "showAttribution": false,
+  "year": 1670,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Fragment 277 of Pascal's Pensées, the notes for an unfinished defence of Christianity found after his death in 1662 and first published in 1670.",
+  "source": {
+   "name": "EBSCO Research Starters — Pensées by Blaise Pascal",
+   "url": "https://www.ebsco.com/research-starters/literature-and-writing/pensees-blaise-pascal/"
+  }
+ },
+ {
+  "id": "qt-031",
+  "type": "quote",
+  "prompt": "\"If I have seen further it is by standing on the shoulders of Giants.\"",
+  "attribution": "— Isaac Newton",
+  "showAttribution": true,
+  "year": 1676,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "Newton's letter to Robert Hooke of February 1676 (dated 1675 in Old Style). The metaphor itself is older — it goes back to the medieval scholar Bernard of Chartres.",
+  "source": {
+   "name": "Wikiquote — Isaac Newton",
+   "url": "https://en.wikiquote.org/w/index.php?title=Isaac_Newton&direction=prev&oldid=644079"
+  }
+ },
+ {
+  "id": "qt-032",
+  "type": "quote",
+  "prompt": "\"Old pond — a frog jumps in — the sound of water.\"",
+  "attribution": "— Matsuo Bashō",
+  "showAttribution": false,
+  "year": 1686,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Bashō's most famous haiku, composed in 1686; the splash of a frog in an old pond became the archetype of the form.",
+  "source": {
+   "name": "EBSCO Research Starters — 'Old Pond' by Matsuo Bashō",
+   "url": "https://www.ebsco.com/research-starters/history/old-pond-matsuo-basho/"
+  }
+ },
+ {
+  "id": "qt-033",
+  "type": "quote",
+  "prompt": "\"I do not study in order to write, still less to teach, but only to see whether by studying I may be less ignorant.\"",
+  "attribution": "— Sor Juana Inés de la Cruz",
+  "showAttribution": false,
+  "year": 1691,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "From the Reply to Sister Filotea (1691), in which the Mexican nun and poet Sor Juana defended women's right to learning against church authorities.",
+  "source": {
+   "name": "Quotes with sources — Sor Juana Inés de la Cruz",
+   "url": "https://randomgroup.org/random-quote-generator"
+  }
+ },
+ {
+  "id": "qt-034",
+  "type": "quote",
+  "prompt": "\"Early to bed and early to rise makes a man healthy, wealthy and wise.\"",
+  "attribution": "— Benjamin Franklin",
+  "showAttribution": true,
+  "year": 1735,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "Printed in Franklin's Poor Richard's Almanack for 1735. Franklin popularised the saying rather than coining it — versions of the proverb predate him.",
+  "source": {
+   "name": "Bartlett's Familiar Quotations — Franklin",
+   "url": "https://bettergutenberg.org/art-language/familiar-quotations/read/137/"
+  }
+ },
+ {
+  "id": "qt-035",
+  "type": "quote",
+  "prompt": "\"...we must cultivate our garden.\"",
+  "attribution": "— Voltaire",
+  "showAttribution": false,
+  "year": 1759,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "The closing line of Voltaire's Candide (1759), spoken by Candide himself after a tour of the world's disasters — a turn from philosophy to practical work.",
+  "source": {
+   "name": "The History Professor — Voltaire and Enlightenment thought",
+   "url": "https://thehistoryprofessor.com/article/the-french-revolutions-roots-in-enlightenment-thought-and-voltaires-philosophy/"
+  }
+ },
+ {
+  "id": "qt-036",
+  "type": "quote",
+  "prompt": "\"Man is born free, and everywhere he is in chains.\"",
+  "attribution": "— Jean-Jacques Rousseau",
+  "showAttribution": false,
+  "year": 1762,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "The opening line of Rousseau's The Social Contract (1762), a foundational text of modern political theory.",
+  "source": {
+   "name": "The History Professor — Voltaire and Enlightenment thought",
+   "url": "https://thehistoryprofessor.com/article/the-french-revolutions-roots-in-enlightenment-thought-and-voltaires-philosophy/"
+  }
+ },
+ {
+  "id": "qt-037",
+  "type": "quote",
+  "prompt": "\"...remember the ladies, and be more generous and favourable to them than your ancestors.\"",
+  "attribution": "— Abigail Adams",
+  "showAttribution": false,
+  "year": 1776,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Abigail Adams's letter to her husband John Adams of 31 March 1776, urging the Continental Congress not to leave women without a voice in the new laws.",
+  "source": {
+   "name": "Smithsonian Magazine — Abigail Adams, 'remember the ladies'",
+   "url": "https://www.smithsonianmag.com/history/abigail-adams-asked-her-husband-to-remember-the-ladies-as-he-drafted-americas-laws-heres-what-she-really-meant-180988452/"
+  }
+ },
+ {
+  "id": "qt-038",
+  "type": "quote",
+  "prompt": "\"These are the times that try men's souls.\"",
+  "attribution": "— Thomas Paine",
+  "showAttribution": true,
+  "year": 1776,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "The opening of The American Crisis, Paine's pamphlet written in December 1776 as Washington's army retreated across New Jersey; it was read aloud to the troops.",
+  "source": {
+   "name": "Colonial Williamsburg — 1776 timeline",
+   "url": "https://www.colonialwilliamsburg.org/discover/resource-hub/timelines/1776/"
+  }
+ },
+ {
+  "id": "qt-039",
+  "type": "quote",
+  "prompt": "\"I was now persuaded that I had gotten into a world of bad spirits, and that they were going to kill me.\"",
+  "attribution": "— Olaudah Equiano",
+  "showAttribution": false,
+  "year": 1789,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "From The Interesting Narrative of the Life of Olaudah Equiano (1789), describing his first sight of a slave ship as a kidnapped African child; the book became a bestseller for the abolition cause.",
+  "source": {
+   "name": "American Yawp — Olaudah Equiano describes the Middle Passage",
+   "url": "https://www.americanyawp.com/reader/british-north-america/olaudah-equiano-describes-the-middle-passage-1789/"
+  }
+ },
+ {
+  "id": "qt-040",
+  "type": "quote",
+  "prompt": "\"I do not wish them to have power over men; but over themselves.\"",
+  "attribution": "— Mary Wollstonecraft",
+  "showAttribution": false,
+  "year": 1792,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "From A Vindication of the Rights of Woman (1792), Mary Wollstonecraft's argument for women's education and independence; 'them' is women.",
+  "source": {
+   "name": "Wikiquote — Mary Wollstonecraft",
+   "url": "https://en.wikiquote.org/wiki/Mary_Wollstonecraft"
+  }
+ },
+ {
+  "id": "qt-041",
+  "type": "quote",
+  "prompt": "\"It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.\"",
+  "attribution": "— Jane Austen",
+  "showAttribution": true,
+  "year": 1813,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The opening line of Jane Austen's Pride and Prejudice, published in 1813.",
+  "source": {
+   "name": "Wikiquote — Pride and Prejudice",
+   "url": "https://en.wikiquote.org/w/index.php?title=Pride_and_Prejudice&oldid=340357"
+  }
+ },
+ {
+  "id": "qt-042",
+  "type": "quote",
+  "prompt": "\"The Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves.\"",
+  "attribution": "— Ada Lovelace",
+  "showAttribution": false,
+  "year": 1843,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Ada Lovelace's Notes on Charles Babbage's Analytical Engine, published in 1843 — including what is regarded as the first computer program.",
+  "source": {
+   "name": "St Andrews MacTutor — Ada Lovelace",
+   "url": "https://mathshistory.st-andrews.ac.uk/DNB/Lovelace.html"
+  }
+ },
+ {
+  "id": "qt-043",
+  "type": "quote",
+  "prompt": "\"We hold these truths to be self-evident, that all men and women are created equal.\"",
+  "attribution": "— Elizabeth Cady Stanton",
+  "showAttribution": false,
+  "year": 1848,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The Declaration of Sentiments drafted by Elizabeth Cady Stanton for the Seneca Falls women's rights convention of 1848, deliberately echoing the Declaration of Independence.",
+  "source": {
+   "name": "Wikiquote — Elizabeth Cady Stanton",
+   "url": "https://en.wikiquote.org/wiki/?title=Elizabeth_Cady_Stanton&oldid=3444502"
+  }
+ },
+ {
+  "id": "qt-044",
+  "type": "quote",
+  "prompt": "\"I have as much muscle as any man, and can do as much work as any man.\"",
+  "attribution": "— Sojourner Truth",
+  "showAttribution": false,
+  "year": 1851,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Sojourner Truth's speech to the women's rights convention in Akron, Ohio, in 1851, as transcribed at the time by Marius Robinson. The famous 'Ain't I a Woman?' refrain comes from Frances Gage's later, embellished 1863 version.",
+  "source": {
+   "name": "ThoughtCo — Great American Speeches",
+   "url": "https://www.thoughtco.com/great-american-speeches-7782"
+  }
+ },
+ {
+  "id": "qt-045",
+  "type": "quote",
+  "prompt": "\"Power concedes nothing without a demand. It never did and it never will.\"",
+  "attribution": "— Frederick Douglass",
+  "showAttribution": true,
+  "year": 1857,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Frederick Douglass's 'West India Emancipation' speech at Canandaigua, New York, on 4 August 1857, marking the anniversary of emancipation in the British West Indies.",
+  "source": {
+   "name": "Gilder Lehrman Institute — 'West India Emancipation' (1857)",
+   "url": "https://www.gilderlehrman.org/ap-african-american-studies/unit-2/organizing-for-freedom/west-india-emancipation-1857"
+  }
+ },
+ {
+  "id": "qt-046",
+  "type": "quote",
+  "prompt": "\"It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness...\"",
+  "attribution": "— Charles Dickens",
+  "showAttribution": true,
+  "year": 1859,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The opening of Charles Dickens's A Tale of Two Cities (1859), set in London and Paris around the French Revolution.",
+  "source": {
+   "name": "QuoteDecoded — 1800s quotes",
+   "url": "https://quotedecoded.com/eras/1800s/"
+  }
+ },
+ {
+  "id": "qt-047",
+  "type": "quote",
+  "prompt": "\"There is grandeur in this view of life, with its several powers, having been originally breathed into a few forms or into one...\"",
+  "attribution": "— Charles Darwin",
+  "showAttribution": true,
+  "year": 1859,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The closing paragraph of Darwin's On the Origin of Species (1859), the book that introduced evolution by natural selection.",
+  "source": {
+   "name": "Quips — great scientists quotes",
+   "url": "https://quipsapp.com/collections/great-scientists"
+  }
+ },
+ {
+  "id": "qt-048",
+  "type": "quote",
+  "prompt": "\"Hope is the thing with feathers that perches in the soul, and sings the tune without the words, and never stops at all.\"",
+  "attribution": "— Emily Dickinson",
+  "showAttribution": false,
+  "year": 1861,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Emily Dickinson's poem, written around 1861 and published only after her death, in 1890; the year is when she wrote it.",
+  "source": {
+   "name": "QuoteDecoded — 1800s quotes",
+   "url": "https://quotedecoded.com/eras/1800s/"
+  }
+ },
+ {
+  "id": "qt-049",
+  "type": "quote",
+  "prompt": "\"...government of the people, by the people, for the people, shall not perish from the earth.\"",
+  "attribution": "— Abraham Lincoln",
+  "showAttribution": true,
+  "year": 1863,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The closing words of Lincoln's Gettysburg Address, delivered on 19 November 1863 at the dedication of the soldiers' cemetery in Pennsylvania.",
+  "source": {
+   "name": "ThoughtCo — Great American Speeches",
+   "url": "https://www.thoughtco.com/great-american-speeches-7782"
+  }
+ },
+ {
+  "id": "qt-050",
+  "type": "quote",
+  "prompt": "\"Happy families are all alike; every unhappy family is unhappy in its own way.\"",
+  "attribution": "— Leo Tolstoy",
+  "showAttribution": false,
+  "year": 1878,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The opening line of Tolstoy's Anna Karenina, serialised in the 1870s and published in book form in 1878.",
+  "source": {
+   "name": "Wikiquote — Anna Karenina",
+   "url": "https://en.wikiquote.org/wiki/Anna_Karenina"
+  }
+ },
+ {
+  "id": "qt-051",
+  "type": "quote",
+  "prompt": "\"What does not kill me makes me stronger.\"",
+  "attribution": "— Friedrich Nietzsche",
+  "showAttribution": true,
+  "year": 1889,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Maxim 8 of 'Maxims and Arrows' in Nietzsche's Twilight of the Idols, written in 1888 and published in January 1889, just as his mental collapse ended his working life.",
+  "source": {
+   "name": "Wikipedia — Twilight of the Idols",
+   "url": "https://en.wikipedia.org/wiki/Twilight_of_the_Idols"
+  }
+ },
+ {
+  "id": "qt-052",
+  "type": "quote",
+  "prompt": "\"Somebody must show that the Afro-American race is more sinned against than sinning, and it seems to have fallen upon me to do so.\"",
+  "attribution": "— Ida B. Wells",
+  "showAttribution": false,
+  "year": 1892,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "From Southern Horrors (1892), Ida B. Wells's pamphlet exposing lynching in the American South after the murder of her friends in Memphis.",
+  "source": {
+   "name": "Dr Mardy — quotations",
+   "url": "https://www.drmardy.com/dmdmq/b?do=diff&rev2%5B0%5D=1713537778&rev2%5B1%5D=1733941333&difftype=sidebyside"
+  }
+ },
+ {
+  "id": "qt-053",
+  "type": "quote",
+  "prompt": "\"The problem of the ... is the problem of the color line.\"",
+  "attribution": "— W. E. B. Du Bois",
+  "showAttribution": false,
+  "year": 1903,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "From The Souls of Black Folk (1903) by W. E. B. Du Bois; the elided words are 'twentieth century', removed here so the quote does not give its own date away.",
+  "source": {
+   "name": "University of Virginia — The Souls of Black Folk",
+   "url": "https://xtf.lib.virginia.edu/xtf/view?docId=legacy/uvaBook/tei/DubSoul.xml;chunk.id=d6;toc.depth=1;toc.id=;brand=default"
+  }
+ },
+ {
+  "id": "qt-054",
+  "type": "quote",
+  "prompt": "\"Where the mind is without fear and the head is held high; where knowledge is free...\"",
+  "attribution": "— Rabindranath Tagore",
+  "showAttribution": false,
+  "year": 1912,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "From Gitanjali by the Bengali poet Rabindranath Tagore; the poem appeared in Bengali in 1910 and in Tagore's own English version in 1912, the year used here. He won the Nobel Prize in Literature the following year.",
+  "source": {
+   "name": "Dan Harper — readings (Gitanjali 35)",
+   "url": "https://danielharper.org/readings.htm"
+  }
+ },
+ {
+  "id": "qt-055",
+  "type": "quote",
+  "prompt": "\"Scientific work must not be considered from the point of view of the direct usefulness of it. It must be done for itself, for the beauty of science...\"",
+  "attribution": "— Marie Curie",
+  "showAttribution": true,
+  "year": 1921,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Marie Curie's lecture at Vassar College on 14 May 1921, during her American tour raising funds for radium research. The popular 'nothing in life is to be feared' line has no primary source and is not used here.",
+  "source": {
+   "name": "Wikiquote — Marie Curie",
+   "url": "https://en.wikiquote.org/wiki/Marie_Curie"
+  }
+ },
+ {
+  "id": "qt-056",
+  "type": "quote",
+  "prompt": "\"Imagination is more important than knowledge.\"",
+  "attribution": "— Albert Einstein",
+  "showAttribution": true,
+  "year": 1929,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Einstein in conversation with George Sylvester Viereck, published in The Saturday Evening Post on 26 October 1929; the wording comes through the interviewer's printed record.",
+  "source": {
+   "name": "QuoteDecoded — 'Imagination is more important than knowledge'",
+   "url": "https://quotedecoded.com/quotes/imagination-is-more-important-than-knowledge/"
+  }
+ },
+ {
+  "id": "qt-057",
+  "type": "quote",
+  "prompt": "\"...a woman must have money and a room of her own if she is to write fiction.\"",
+  "attribution": "— Virginia Woolf",
+  "showAttribution": false,
+  "year": 1929,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "From Virginia Woolf's A Room of One's Own (1929), her extended essay on women and writing.",
+  "source": {
+   "name": "Wikipedia — A Room of One's Own",
+   "url": "https://en.wikipedia.org/wiki/A_Room_of_One%E2%80%99s_Own"
+  }
+ },
+ {
+  "id": "qt-058",
+  "type": "quote",
+  "prompt": "\"...the only thing we have to fear is fear itself.\"",
+  "attribution": "— Franklin D. Roosevelt",
+  "showAttribution": true,
+  "year": 1933,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Franklin D. Roosevelt's first inaugural address, 4 March 1933, in the depths of the Great Depression.",
+  "source": {
+   "name": "Read Closely — Second World War speeches",
+   "url": "https://read-closely.com/tag/world-war-ii/"
+  }
+ },
+ {
+  "id": "qt-059",
+  "type": "quote",
+  "prompt": "\"I have nothing to offer but blood, toil, tears and sweat.\"",
+  "attribution": "— Winston Churchill",
+  "showAttribution": true,
+  "year": 1940,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Churchill's first speech to the House of Commons as prime minister, 13 May 1940, days after Germany invaded France and the Low Countries.",
+  "source": {
+   "name": "Read Closely — Second World War speeches",
+   "url": "https://read-closely.com/tag/world-war-ii/"
+  }
+ },
+ {
+  "id": "qt-060",
+  "type": "quote",
+  "prompt": "\"I still believe, in spite of everything, that people are truly good at heart.\"",
+  "attribution": "— Anne Frank",
+  "showAttribution": false,
+  "year": 1944,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Anne Frank's diary entry of 15 July 1944, written while her family hid in Amsterdam; she died at Bergen-Belsen the following year, and the diary was published in 1947.",
+  "source": {
+   "name": "University of Dayton exhibits — Anne Frank",
+   "url": "https://exhibits.udayton.edu/s/rosebook/page/frank"
+  }
+ },
+ {
+  "id": "qt-061",
+  "type": "quote",
+  "prompt": "\"One is not born, but rather becomes, a woman.\"",
+  "attribution": "— Simone de Beauvoir",
+  "showAttribution": false,
+  "year": 1949,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The famous opening of Book II of Simone de Beauvoir's The Second Sex, published in Paris in 1949.",
+  "source": {
+   "name": "Zembla — The Second Sex",
+   "url": "https://zembla.com/wiki/the-second-sex/"
+  }
+ },
+ {
+  "id": "qt-062",
+  "type": "quote",
+  "prompt": "\"Freedom is the freedom to say that two plus two make four. If that is granted, all else follows.\"",
+  "attribution": "— George Orwell",
+  "showAttribution": false,
+  "year": 1949,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Winston Smith's diary entry in Part 1, Chapter 7 of Orwell's Nineteen Eighty-Four, published in 1949.",
+  "source": {
+   "name": "HistoryHit — 1984, Part 1 Chapter 7",
+   "url": "https://www.historyhit.com/culture/1984-part-1-chapter-7/"
+  }
+ },
+ {
+  "id": "qt-063",
+  "type": "quote",
+  "prompt": "\"I propose to consider the question, 'Can machines think?'\"",
+  "attribution": "— Alan Turing",
+  "showAttribution": false,
+  "year": 1950,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The opening line of Turing's 'Computing Machinery and Intelligence', published in the journal Mind in October 1950, which proposed the imitation game — now the Turing test.",
+  "source": {
+   "name": "Turing (1950), Computing Machinery and Intelligence — full text",
+   "url": "https://www.psy.miami.edu/_assets/pdf/rpo-articles/turing-1950.pdf"
+  }
+ },
+ {
+  "id": "qt-064",
+  "type": "quote",
+  "prompt": "\"Eneke the bird says that since men have learned to shoot without missing, he has learned to fly without perching.\"",
+  "attribution": "— Chinua Achebe",
+  "showAttribution": false,
+  "year": 1958,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "An Igbo proverb quoted in Chinua Achebe's Things Fall Apart (1958), his novel of a Nigerian village meeting British colonialism.",
+  "source": {
+   "name": "ThoughtCo — Things Fall Apart quotes",
+   "url": "https://www.thoughtco.com/things-fall-apart-quotes-741644"
+  }
+ },
+ {
+  "id": "qt-065",
+  "type": "quote",
+  "prompt": "\"Ask not what your country can do for you — ask what you can do for your country.\"",
+  "attribution": "— John F. Kennedy",
+  "showAttribution": true,
+  "year": 1961,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "John F. Kennedy's inaugural address, 20 January 1961.",
+  "source": {
+   "name": "NASA — An Audacious Vision Realized",
+   "url": "https://www.nasa.gov/image-article/an-audacious-vision-realized/"
+  }
+ },
+ {
+  "id": "qt-066",
+  "type": "quote",
+  "prompt": "\"Not everything that is faced can be changed; but nothing can be changed until it is faced.\"",
+  "attribution": "— James Baldwin",
+  "showAttribution": false,
+  "year": 1962,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The closing line of James Baldwin's essay 'As Much Truth As One Can Bear', published in The New York Times Book Review on 14 January 1962.",
+  "source": {
+   "name": "ThinkPeak Studio — Baldwin quote sourcing",
+   "url": "https://www.thinkpeakstudio.com/blog/quotes-about-change-nothing-moves-until-you-face-it-november-2026/"
+  }
+ },
+ {
+  "id": "qt-067",
+  "type": "quote",
+  "prompt": "\"I have a dream that my four little children will one day live in a nation where they will not be judged by the color of their skin but by the content of their character.\"",
+  "attribution": "— Martin Luther King Jr.",
+  "showAttribution": true,
+  "year": 1963,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Martin Luther King Jr.'s 'I Have a Dream' speech at the March on Washington, 28 August 1963.",
+  "source": {
+   "name": "Britannica — I Have a Dream",
+   "url": "https://www.britannica.com/topic/I-Have-A-Dream"
+  }
+ },
+ {
+  "id": "qt-068",
+  "type": "quote",
+  "prompt": "\"Many years later, as he faced the firing squad, Colonel Aureliano Buendía was to remember that distant afternoon when his father took him to discover ice.\"",
+  "attribution": "— Gabriel García Márquez",
+  "showAttribution": false,
+  "year": 1967,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The opening line of One Hundred Years of Solitude, published in Spanish in 1967; the English wording is Gregory Rabassa's 1970 translation.",
+  "source": {
+   "name": "UT Austin Ransom Center — One Hundred Years of Solitude",
+   "url": "https://sites.utexas.edu/ransomcentermagazine/2020/06/05/many-years-later-three-readings-of-one-hundred-years-of-solitude/"
+  }
+ },
+ {
+  "id": "qt-069",
+  "type": "quote",
+  "prompt": "\"That's one small step for a man, one giant leap for mankind.\"",
+  "attribution": "— Neil Armstrong",
+  "showAttribution": true,
+  "year": 1969,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Neil Armstrong stepping onto the Moon on 20 July 1969. Armstrong maintained he said 'for a man'; the indefinite article is hard to hear in the transmission, which is why the wording is still debated.",
+  "source": {
+   "name": "NASA — An Audacious Vision Realized",
+   "url": "https://www.nasa.gov/image-article/an-audacious-vision-realized/"
+  }
+ },
+ {
+  "id": "qt-070",
+  "type": "quote",
+  "prompt": "\"Light is the left hand of darkness and darkness the right hand of light.\"",
+  "attribution": "— Ursula K. Le Guin",
+  "showAttribution": false,
+  "year": 1969,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "From the poem 'Tormer's Lay' in Ursula K. Le Guin's novel The Left Hand of Darkness (1969), set on a planet whose people have no fixed sex.",
+  "source": {
+   "name": "Consilium — Ursula K. Le Guin quotes",
+   "url": "https://www.yourconsilium.com/quotes/leguin/"
+  }
+ },
+ {
+  "id": "qt-071",
+  "type": "quote",
+  "prompt": "\"The needs of a society determine its ethics.\"",
+  "attribution": "— Maya Angelou",
+  "showAttribution": false,
+  "year": 1969,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "From I Know Why the Caged Bird Sings (1969), Maya Angelou's memoir of her childhood in the segregated American South.",
+  "source": {
+   "name": "Wikiquote — Maya Angelou",
+   "url": "https://en.wikiquote.org/w/index.php?title=Maya_Angelou&diff=prev&oldid=1897088"
+  }
+ },
+ {
+  "id": "qt-072",
+  "type": "quote",
+  "prompt": "\"Your silence will not protect you.\"",
+  "attribution": "— Audre Lorde",
+  "showAttribution": false,
+  "year": 1977,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "From Audre Lorde's 'The Transformation of Silence into Language and Action' (1977), written after she was told she might have breast cancer.",
+  "source": {
+   "name": "On the Shoulders of Medusa — women supporting women quotes",
+   "url": "https://ontheshouldersofmedusa.org/article/women-supporting-women-quotes/"
+  }
+ },
+ {
+  "id": "qt-073",
+  "type": "quote",
+  "prompt": "\"Ignoring isn't the same as ignorance, you have to work at it.\"",
+  "attribution": "— Margaret Atwood",
+  "showAttribution": false,
+  "year": 1985,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Offred's narration in Chapter 10 of Margaret Atwood's The Handmaid's Tale (1985), recalling how ordinary life continued as Gilead took shape.",
+  "source": {
+   "name": "Quotle — Atwood, 'Ignoring isn't the same as ignorance'",
+   "url": "https://quotle.info/who-said/ignoring-isnt-the-same-as-ignorance-you-have-to-work-at-it/"
+  }
+ },
+ {
+  "id": "qt-074",
+  "type": "quote",
+  "prompt": "\"Education is the most powerful weapon which you can use to change the world.\"",
+  "attribution": "— Nelson Mandela",
+  "showAttribution": true,
+  "year": 2003,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Nelson Mandela at the launch of the Mindset Network in Johannesburg on 16 July 2003. A similar line is often dated to a 1990 Boston speech, but this exact wording is documented from 2003.",
+  "source": {
+   "name": "Wikiquote — Nelson Mandela",
+   "url": "https://en.wikiquote.org/wiki/Nelson_Mandela"
+  }
+ },
+ {
+  "id": "qt-075",
+  "type": "quote",
+  "prompt": "\"All that you touch you Change. All that you Change changes you. The only lasting truth is Change. God is Change.\"",
+  "attribution": "— Octavia E. Butler",
+  "showAttribution": false,
+  "year": 1993,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "The Earthseed verses that frame Octavia E. Butler's novel Parable of the Sower (1993), written by its protagonist Lauren Olamina.",
+  "source": {
+   "name": "Wikiquote — Octavia Butler",
+   "url": "https://en.wikiquote.org/w/index.php?title=Octavia_Butler&oldid=1716811"
+  }
+ },
+ {
+  "id": "qt-076",
+  "type": "quote",
+  "prompt": "\"We die. That may be the meaning of life. But we do language. That may be the measure of our lives.\"",
+  "attribution": "— Toni Morrison",
+  "showAttribution": false,
+  "year": 1993,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Toni Morrison's Nobel Prize lecture in Stockholm, 7 December 1993, built around a fable of a bird held in young people's hands.",
+  "source": {
+   "name": "DocumentaryTube — sourced Black history quotes",
+   "url": "https://www.documentarytube.com/blog/75-inspiring-quotes-to-celebrate-black-history-month/"
+  }
+ },
+ {
+  "id": "qt-077",
+  "type": "quote",
+  "prompt": "\"...a mote of dust suspended in a sunbeam.\"",
+  "attribution": "— Carl Sagan",
+  "showAttribution": false,
+  "year": 1994,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Carl Sagan on the 'pale blue dot' photograph of Earth taken by Voyager 1, in his 1994 book Pale Blue Dot, expanding a 1994 Cornell lecture.",
+  "source": {
+   "name": "Science Friday — Looking Back at the Pale Blue Dot",
+   "url": "https://www.sciencefriday.com/segments/looking-back-at-the-pale-blue-dot/"
+  }
+ },
+ {
+  "id": "qt-078",
+  "type": "quote",
+  "prompt": "\"I will be a hummingbird. I will do the best I can.\"",
+  "attribution": "— Wangari Maathai",
+  "showAttribution": false,
+  "year": 2007,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "Kenyan environmentalist Wangari Maathai telling the hummingbird fable — the tiny bird carrying drops of water to a forest fire — to an audience in London in 2007. She had won the Nobel Peace Prize in 2004.",
+  "source": {
+   "name": "Speech Studio — Wangari Maathai tells the hummingbird tale",
+   "url": "https://speech.studio/wangari-maathai-tells-the-hummingbird-tale/"
+  }
+ },
+ {
+  "id": "qt-079",
+  "type": "quote",
+  "prompt": "\"Culture does not make people. People make culture.\"",
+  "attribution": "— Chimamanda Ngozi Adichie",
+  "showAttribution": false,
+  "year": 2012,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Chimamanda Ngozi Adichie's TEDxEuston talk 'We Should All Be Feminists', delivered in London in December 2012.",
+  "source": {
+   "name": "Speakola — Adichie TEDx transcript",
+   "url": "https://speakola.com/ideas/chimamanda-adichie-tedx-we-should-all-be-feminists-2012"
+  }
+ },
+ {
+  "id": "qt-080",
+  "type": "quote",
+  "prompt": "\"One child, one teacher, one pen and one book can change the world.\"",
+  "attribution": "— Malala Yousafzai",
+  "showAttribution": true,
+  "year": 2013,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Malala Yousafzai's address to the United Nations Youth Assembly on 12 July 2013, her sixteenth birthday, less than a year after she was shot by the Taliban.",
+  "source": {
+   "name": "American Rhetoric — Malala Yousafzai UN speech transcript",
+   "url": "https://www.americanrhetoric.com/speeches/malalayousafzaiunitednations.htm"
+  }
+ }
+]

@@ -1,0 +1,180 @@
+{
+  "items": [
+    {
+      "blurb": "Caesar was stabbed 23 times at a meeting of the Senate in Rome, an act meant to save the Republic that instead hastened its end.",
+      "difficulty": 2,
+      "era": "Ancient",
+      "id": "fixture-caesar-assassination",
+      "prompt": "Julius Caesar is assassinated by a group of senators on the Ides of March.",
+      "source": {
+        "name": "Wikipedia — Assassination of Julius Caesar",
+        "url": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar"
+      },
+      "type": "event",
+      "year": -44
+    },
+    {
+      "blurb": "Gutenberg's press made books cheap enough to spread beyond monasteries and courts, and within decades printing shops dotted Europe.",
+      "difficulty": 3,
+      "era": "Medieval",
+      "id": "fixture-gutenberg-press",
+      "prompt": "Johannes Gutenberg completes his movable-type printing press in Mainz, Germany.",
+      "source": {
+        "name": "Wikipedia — Printing press",
+        "url": "https://en.wikipedia.org/wiki/Printing_press"
+      },
+      "type": "event",
+      "year": 1440
+    },
+    {
+      "blurb": "Armstrong and Buzz Aldrin spent about two hours on the lunar surface while Michael Collins waited in orbit aboard Columbia.",
+      "difficulty": 1,
+      "era": "Contemporary",
+      "id": "fixture-moon-landing",
+      "prompt": "Apollo 11 lands on the Moon and Neil Armstrong becomes the first person to walk on its surface.",
+      "source": {
+        "name": "Wikipedia — Apollo 11",
+        "url": "https://en.wikipedia.org/wiki/Apollo_11"
+      },
+      "type": "event",
+      "year": 1969
+    },
+    {
+      "blurb": "A garbled press conference announcement sent thousands to the checkpoints that night; within a year Germany was reunified.",
+      "difficulty": 1,
+      "era": "Contemporary",
+      "id": "fixture-berlin-wall",
+      "prompt": "Crowds gather at the Berlin Wall as East Germany opens its border crossings, and the wall begins to fall.",
+      "source": {
+        "name": "Wikipedia — Fall of the Berlin Wall",
+        "url": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
+      },
+      "type": "event",
+      "year": 1989
+    },
+    {
+      "blurb": "Orville Wright's first flight lasted 12 seconds and covered 120 feet — shorter than the wingspan of a modern airliner.",
+      "credit": "Library of Congress",
+      "difficulty": 2,
+      "era": "Modern",
+      "id": "fixture-wright-flight",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wright_First_Flight.jpg",
+      "license": "Public domain",
+      "prompt": "The Wright brothers' Flyer lifts off at Kitty Hawk, North Carolina, in the first powered, controlled airplane flight.",
+      "source": {
+        "name": "Wikipedia — Wright brothers",
+        "url": "https://en.wikipedia.org/wiki/Wright_brothers"
+      },
+      "type": "photo",
+      "year": 1903
+    },
+    {
+      "blurb": "The 'Migrant Mother' portrait became the defining image of the Depression and prompted the government to rush food aid to the camp.",
+      "credit": "Dorothea Lange / Farm Security Administration",
+      "difficulty": 3,
+      "era": "Modern",
+      "id": "fixture-migrant-mother",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lange-MigrantMother02.jpg",
+      "license": "Public domain",
+      "prompt": "Dorothea Lange photographs Florence Owens Thompson and her children in a California pea-pickers' camp during the Great Depression.",
+      "source": {
+        "name": "Wikipedia — Migrant Mother",
+        "url": "https://en.wikipedia.org/wiki/Migrant_Mother"
+      },
+      "type": "photo",
+      "year": 1936
+    },
+    {
+      "blurb": "Armstrong, holding the camera for most of the moonwalk, appears in very few Apollo 11 surface photographs — this reflection is the famous exception.",
+      "credit": "NASA",
+      "difficulty": 1,
+      "era": "Contemporary",
+      "id": "fixture-aldrin-moon",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aldrin_Apollo_11_original.jpg",
+      "license": "Public domain",
+      "prompt": "Buzz Aldrin stands on the lunar surface, photographed by Neil Armstrong, with the Eagle lander reflected in his visor.",
+      "source": {
+        "name": "Wikipedia — Buzz Aldrin",
+        "url": "https://en.wikipedia.org/wiki/Buzz_Aldrin"
+      },
+      "type": "photo",
+      "year": 1969
+    },
+    {
+      "blurb": "Taken from about 6 billion kilometres away at Carl Sagan's urging, the image shows Earth occupying less than a single pixel.",
+      "credit": "NASA / JPL-Caltech",
+      "difficulty": 3,
+      "era": "Contemporary",
+      "id": "fixture-pale-blue-dot",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pale_Blue_Dot.png",
+      "license": "Public domain",
+      "prompt": "Voyager 1, looking back from beyond Neptune, photographs Earth as a pale blue dot in a scattered ray of sunlight.",
+      "source": {
+        "name": "Wikipedia — Pale Blue Dot",
+        "url": "https://en.wikipedia.org/wiki/Pale_Blue_Dot"
+      },
+      "type": "photo",
+      "year": 1990
+    },
+    {
+      "attribution": "Julius Caesar",
+      "blurb": "Julius Caesar's terse report to the Senate after defeating Pharnaces II of Pontus at the Battle of Zela.",
+      "difficulty": 2,
+      "era": "Ancient",
+      "id": "fixture-veni-vidi-vici",
+      "prompt": "I came, I saw, I conquered.",
+      "showAttribution": false,
+      "source": {
+        "name": "Wikipedia — Veni, vidi, vici",
+        "url": "https://en.wikipedia.org/wiki/Veni,_vidi,_vici"
+      },
+      "type": "quote",
+      "year": -47
+    },
+    {
+      "attribution": "René Descartes",
+      "blurb": "René Descartes published the line in his Discourse on the Method, making it the foundation of his philosophy.",
+      "difficulty": 3,
+      "era": "Early Modern",
+      "id": "fixture-descartes",
+      "prompt": "I think, therefore I am.",
+      "showAttribution": false,
+      "source": {
+        "name": "Wikipedia — Cogito, ergo sum",
+        "url": "https://en.wikipedia.org/wiki/Cogito,_ergo_sum"
+      },
+      "type": "quote",
+      "year": 1637
+    },
+    {
+      "attribution": "Patrick Henry",
+      "blurb": "Patrick Henry's speech to the Second Virginia Convention helped persuade Virginia to raise a militia against British rule.",
+      "difficulty": 2,
+      "era": "Early Modern",
+      "id": "fixture-patrick-henry",
+      "prompt": "Give me liberty, or give me death!",
+      "showAttribution": true,
+      "source": {
+        "name": "Wikipedia — Give me liberty, or give me death!",
+        "url": "https://en.wikipedia.org/wiki/Give_me_liberty,_or_give_me_death!"
+      },
+      "type": "quote",
+      "year": 1775
+    },
+    {
+      "attribution": "Franklin D. Roosevelt",
+      "blurb": "Franklin D. Roosevelt spoke the line in his first inaugural address, at the depth of the Great Depression.",
+      "difficulty": 2,
+      "era": "Modern",
+      "id": "fixture-fdr-fear",
+      "prompt": "The only thing we have to fear is fear itself.",
+      "showAttribution": true,
+      "source": {
+        "name": "Wikipedia — First inauguration of Franklin D. Roosevelt",
+        "url": "https://en.wikipedia.org/wiki/First_inauguration_of_Franklin_D._Roosevelt"
+      },
+      "type": "quote",
+      "year": 1933
+    }
+  ]
+}

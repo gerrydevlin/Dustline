@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dustline — a daily history game</title>
+<meta name="description" content="Five cards from the archive each day. Guess the year of each event, photograph, and quotation.">
+<meta name="theme-color" content="#efe6cf">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%23efe6cf'/%3E%3Crect x='6' y='6' width='52' height='52' fill='none' stroke='%231a1710' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%237a2e22'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=IBM+Plex+Mono:wght@500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <p class="masthead-rule"><span>Daily history</span><span>Five cards</span><span>One guess each</span></p>
+    <h1 class="title">Dustline</h1>
+    <p class="subtitle">From the archive: an event, a photograph, a voice from the past. Name the year.</p>
+    <p class="masthead-meta">
+      <span id="meta-daily">Daily</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span id="meta-date"></span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span id="meta-streak">Streak 0</span>
+    </p>
+  </header>
+
+  <main id="main">
+    <div id="banner" class="banner" role="alert" hidden>
+      <p id="banner-text"></p>
+      <button id="banner-retry" type="button" class="btn btn-quiet" hidden>Try again</button>
+    </div>
+    <p id="loading" class="loading">Opening the archive…</p>
+
+    <!-- HOME -->
+    <section id="screen-home" class="screen" aria-labelledby="home-heading" hidden>
+      <h2 id="home-heading" class="sr-only" tabindex="-1">Home</h2>
+
+      <div class="card catalogue-card">
+        <p class="card-kicker">Today&rsquo;s set</p>
+        <p class="card-lede">Five cards, the same five for everyone, until midnight Eastern.</p>
+        <button id="btn-play-daily" type="button" class="btn btn-primary btn-large">Play today&rsquo;s five</button>
+        <p id="daily-state-note" class="note"></p>
+        <p id="stats-line" class="stats-line"></p>
+      </div>
+
+      <div class="card">
+        <h3 class="card-heading">Practice</h3>
+        <p class="note">Unlimited sets from the archive. Practice never touches your daily streak.</p>
+        <div class="practice-controls">
+          <div class="field">
+            <label for="practice-era">Era</label>
+            <select id="practice-era">
+              <option value="all">All eras</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="practice-type">Card type</label>
+            <select id="practice-type">
+              <option value="all">All types</option>
+              <option value="event">Events</option>
+              <option value="photo">Photographs</option>
+              <option value="quote">Quotations</option>
+            </select>
+          </div>
+        </div>
+        <button id="btn-play-practice" type="button" class="btn btn-secondary">Deal a practice set</button>
+        <p id="practice-note" class="note" aria-live="polite"></p>
+      </div>
+
+      <div class="card">
+        <h3 class="card-heading">How to play</h3>
+        <ol class="howto">
+          <li>Read the card — an event described, a photograph shown, or words quoted.</li>
+          <li>Slide along the timeline, or type a year, then confirm. One guess per card; it locks when you confirm.</li>
+          <li>Closer years earn more, up to 1,000 points a card and 5,000 for the set.</li>
+          <li>A new set arrives at midnight Eastern. Finish today&rsquo;s to keep your streak.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- GAME -->
+    <section id="screen-game" class="screen" aria-labelledby="game-heading" hidden>
+      <h2 id="game-heading" class="sr-only" tabindex="-1">Game</h2>
+
+      <div class="progress">
+        <p id="progress-label" class="progress-label">Card 1 of 5</p>
+        <ol id="progress-track" class="progress-track" aria-hidden="true"></ol>
+        <p id="progress-score" class="progress-score"></p>
+      </div>
+
+      <article class="card catalogue-card item-card" aria-labelledby="item-prompt">
+        <p class="item-meta">
+          <span id="item-type" class="stamp">Event</span>
+          <span id="item-era" class="item-era" hidden></span>
+        </p>
+        <figure id="item-media" class="item-media" hidden>
+          <img id="item-image" alt="">
+          <figcaption id="item-credit" class="note"></figcaption>
+          <p id="item-image-fallback" class="note" hidden>The photograph could not be loaded. Guess from the caption below.</p>
+        </figure>
+        <blockquote id="item-quote" class="item-quote" hidden>
+          <p id="item-quote-text"></p>
+        </blockquote>
+        <p id="item-prompt" class="item-prompt"></p>
+        <p id="item-attribution" class="item-attribution" hidden></p>
+      </article>
+
+      <div id="guess-panel" class="card guess-panel">
+        <p class="guess-label" id="guess-label">Your guess</p>
+        <p id="guess-display" class="guess-display" aria-hidden="true">1000 CE</p>
+
+        <div class="timeline">
+          <input id="guess-slider" type="range" min="0" max="1000" step="1" value="533"
+                 aria-labelledby="guess-label" aria-valuetext="1000 CE">
+          <div class="timeline-ticks" aria-hidden="true">
+            <span style="left:0%">3000 BCE</span>
+            <span style="left:40%">1 CE</span>
+            <span style="left:60%">1500</span>
+            <span style="left:100%">2026</span>
+          </div>
+        </div>
+
+        <div class="guess-inputs">
+          <div class="field">
+            <label for="guess-year">Year</label>
+            <input id="guess-year" type="number" inputmode="numeric" min="1" max="2026" step="1" value="1000">
+          </div>
+          <div class="field">
+            <label for="guess-era">Era</label>
+            <select id="guess-era">
+              <option value="BCE">BCE</option>
+              <option value="CE" selected>CE</option>
+            </select>
+          </div>
+        </div>
+
+        <button id="btn-confirm" type="button" class="btn btn-primary btn-large">Confirm guess</button>
+        <p class="note">Confirming locks this card. There is no second guess.</p>
+      </div>
+
+      <div id="reveal-panel" class="card reveal-panel" hidden>
+        <p class="reveal-stamp" id="reveal-points">+0</p>
+        <h3 id="reveal-heading" class="reveal-heading" tabindex="-1"></h3>
+        <p id="reveal-offby" class="reveal-offby"></p>
+        <p id="reveal-blurb" class="reveal-blurb"></p>
+        <p id="reveal-attribution" class="note" hidden></p>
+        <p id="reveal-credit" class="note" hidden></p>
+        <p id="reveal-source" class="note" hidden></p>
+        <button id="btn-next" type="button" class="btn btn-primary btn-large">Next card</button>
+      </div>
+
+      <button id="btn-quit-game" type="button" class="btn btn-quiet">Leave this set</button>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="screen-results" class="screen" aria-labelledby="results-heading" hidden>
+      <h2 id="results-heading" class="sr-only" tabindex="-1">Results</h2>
+      <div class="card catalogue-card results-card">
+        <p class="card-kicker" id="results-kicker">Today&rsquo;s set</p>
+        <p class="results-total"><span id="results-total">0</span><span class="results-max"> / 5,000</span></p>
+        <p id="results-verdict" class="verdict-stamp" hidden></p>
+        <ol id="results-rows" class="results-rows"></ol>
+        <div class="results-actions">
+          <button id="btn-share" type="button" class="btn btn-primary">Copy result to share</button>
+          <p id="share-note" class="note" aria-live="polite"></p>
+        </div>
+        <p id="results-countdown" class="note"></p>
+        <div class="results-actions">
+          <button id="btn-results-practice" type="button" class="btn btn-secondary">Practice another set</button>
+          <button id="btn-results-home" type="button" class="btn btn-quiet">Back to the front desk</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <p>Every card carries its source. Photographs keep their credit and licence on the reveal.</p>
+    <p>Progress and streaks live in this browser only.</p>
+  </footer>
+
+  <p id="announcer" class="sr-only" aria-live="polite"></p>
+</div>
+
+<script src="js/game-logic.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

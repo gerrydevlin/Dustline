@@ -1,0 +1,2082 @@
+[
+ {
+  "id": "ev-001",
+  "type": "event",
+  "prompt": "On Salisbury Plain in Britain, Neolithic builders dig a circular ditch and bank that will grow into Stonehenge.",
+  "year": -3000,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Construction began around 3000 BCE; the famous sarsen stone circle was raised centuries later, around 2500 BCE.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stonehenge"
+  }
+ },
+ {
+  "id": "ev-002",
+  "type": "event",
+  "prompt": "Egyptian workers complete the Great Pyramid of Giza for Pharaoh Khufu, the tallest human-made structure on Earth for millennia.",
+  "year": -2560,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Completed around 2560 BCE, Khufu's pyramid stood about 146 metres tall and remained the world's tallest structure for more than 3,800 years.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+  }
+ },
+ {
+  "id": "ev-003",
+  "type": "event",
+  "prompt": "A planned Indus Valley city rises at Mohenjo-daro, with grid streets, covered drains and a Great Bath.",
+  "year": -2500,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Mohenjo-daro was built around 2500 BCE in present-day Pakistan, one of the largest cities of the Indus Valley Civilisation.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+  }
+ },
+ {
+  "id": "ev-004",
+  "type": "event",
+  "prompt": "Babylon's King Hammurabi has hundreds of laws carved on a tall stone stele, including the famous principle of an eye for an eye.",
+  "year": -1750,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "The Code of Hammurabi dates to about 1750 BCE (exact year debated) and is among the earliest and best-preserved written law codes.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
+  }
+ },
+ {
+  "id": "ev-005",
+  "type": "event",
+  "prompt": "Egyptian and Hittite chariot armies clash inconclusively at Kadesh in Syria, a battle both sides claim to have won.",
+  "year": -1274,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Fought about 1274 BCE (Britannica gives 1275 BCE), Kadesh later led to the earliest surviving peace treaty between Egypt and the Hittites.",
+  "source": {
+   "name": "Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/event/Battle-of-Kadesh"
+  }
+ },
+ {
+  "id": "ev-006",
+  "type": "event",
+  "prompt": "At Muye, King Wu of Zhou defeats the Shang, founding a dynasty that will rule China longer than any other.",
+  "year": -1046,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "The Battle of Muye in 1046 BCE ended the Shang dynasty and began the Zhou, whose Mandate of Heaven idea shaped Chinese politics.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Muye"
+  }
+ },
+ {
+  "id": "ev-007",
+  "type": "event",
+  "prompt": "Lapita voyagers reach Fiji, Samoa and Tonga, carrying their distinctive pottery deep into the Pacific.",
+  "year": -900,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Lapita peoples reached Fiji, Samoa and Tonga around 900-800 BCE; 900 BCE is used here as the conventional approximate date.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lapita_culture"
+  }
+ },
+ {
+  "id": "ev-008",
+  "type": "event",
+  "prompt": "Phoenician settlers from Tyre traditionally found Carthage on the North African coast, a city that will rival Rome.",
+  "year": -814,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Ancient writers dated Carthage's founding to 814 BCE, though archaeology suggests settlement somewhat later; the traditional date is used here.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carthage"
+  }
+ },
+ {
+  "id": "ev-009",
+  "type": "event",
+  "prompt": "The first recorded Olympic Games are held at Olympia in Greece, with a single footrace as the only event.",
+  "year": -776,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Traditionally dated to 776 BCE, the first Olympics featured one sprint, the stadion, won by Coroebus of Elis.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games"
+  }
+ },
+ {
+  "id": "ev-010",
+  "type": "event",
+  "prompt": "According to Roman tradition, Romulus founds the city of Rome on the banks of the Tiber.",
+  "year": -753,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Rome's traditional founding date is 753 BCE; it is legendary rather than archaeologically exact, but remains the canonical date.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Founding_of_Rome"
+  }
+ },
+ {
+  "id": "ev-011",
+  "type": "event",
+  "prompt": "Cyrus the Great of Persia takes Babylon, ending the Neo-Babylonian Empire and freeing exiled peoples to return home.",
+  "year": -539,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Cyrus entered Babylon in 539 BCE after defeating its army at Opis, incorporating Mesopotamia into the Achaemenid Empire.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Babylon"
+  }
+ },
+ {
+  "id": "ev-012",
+  "type": "event",
+  "prompt": "Zapotec founders level a mountaintop in Oaxaca to build Monte Alban, one of Mesoamerica's earliest cities.",
+  "year": -500,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Monte Alban was founded around 500 BCE and became the pre-eminent Zapotec centre for nearly a thousand years.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n"
+  }
+ },
+ {
+  "id": "ev-013",
+  "type": "event",
+  "prompt": "Outnumbered Athenians rout a Persian invasion force on the plain of Marathon.",
+  "year": -490,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Athens defeated Persia at Marathon in 490 BCE; legend says a runner carried the news back to the city, inspiring the marathon race.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Marathon"
+  }
+ },
+ {
+  "id": "ev-014",
+  "type": "event",
+  "prompt": "King Leonidas and a small Greek force make their legendary last stand against Xerxes' Persians at Thermopylae.",
+  "year": -480,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "The stand at Thermopylae in 480 BCE delayed the Persian advance before the Greek naval victory at Salamis the same year.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae"
+  }
+ },
+ {
+  "id": "ev-015",
+  "type": "event",
+  "prompt": "Alexander the Great crushes Darius III at Gaugamela, effectively destroying the Persian Empire.",
+  "year": -331,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Gaugamela was fought on 1 October 331 BCE near modern Erbil; Babylon, Susa and Persepolis soon fell to Alexander.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Gaugamela"
+  }
+ },
+ {
+  "id": "ev-016",
+  "type": "event",
+  "prompt": "Alexander the Great dies in Babylon, and his vast empire begins to split among his generals.",
+  "year": -323,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Alexander died in June 323 BCE aged 32, triggering the Wars of the Diadochi among his successors.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  }
+ },
+ {
+  "id": "ev-017",
+  "type": "event",
+  "prompt": "Emperor Ashoka conquers Kalinga in a slaughter so terrible that he renounces conquest and embraces Buddhism.",
+  "year": -261,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Ashoka's Kalinga campaign of about 261 BCE (sometimes dated 260 BCE) is described in his own rock edicts.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kalinga_War"
+  }
+ },
+ {
+  "id": "ev-018",
+  "type": "event",
+  "prompt": "Qin Shi Huang conquers the last rival state and becomes the first emperor of a unified China.",
+  "year": -221,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "In 221 BCE the king of Qin completed unification and took the title Shi Huangdi, standardising script, coinage and measures.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Qin_Shi_Huang"
+  }
+ },
+ {
+  "id": "ev-019",
+  "type": "event",
+  "prompt": "Hannibal leads Carthaginian troops and war elephants over the Alps to invade Italy.",
+  "year": -218,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Hannibal crossed the Alps in 218 BCE at the start of the Second Punic War, then won famous victories at Trebia, Trasimene and Cannae.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hannibal%27s_crossing_of_the_Alps"
+  }
+ },
+ {
+  "id": "ev-020",
+  "type": "event",
+  "prompt": "Liu Bang, a former village official, is proclaimed emperor and founds China's Han dynasty.",
+  "year": -202,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Liu Bang became emperor in 202 BCE after defeating Xiang Yu; the Han dynasty endured for about four centuries.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Emperor_Gaozu_of_Han"
+  }
+ },
+ {
+  "id": "ev-021",
+  "type": "event",
+  "prompt": "Roman forces storm and destroy Carthage after a long siege, ending the Punic Wars.",
+  "year": -146,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Carthage fell in 146 BCE at the end of the Third Punic War; its territory became the Roman province of Africa.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Third_Punic_War"
+  }
+ },
+ {
+  "id": "ev-022",
+  "type": "event",
+  "prompt": "Han envoy Zhang Qian sets out west from China on a mission that will open the Silk Road.",
+  "year": -138,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Zhang Qian departed in 138 BCE (some sources give 139 BCE), was detained by the Xiongnu for a decade, and returned with reports of Central Asia.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zhang_Qian"
+  }
+ },
+ {
+  "id": "ev-023",
+  "type": "event",
+  "prompt": "Julius Caesar is stabbed to death by senators on the Ides of March in Rome.",
+  "year": -44,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "Caesar was assassinated on 15 March 44 BCE by a conspiracy including Brutus and Cassius, hastening the Republic's collapse.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar"
+  }
+ },
+ {
+  "id": "ev-024",
+  "type": "event",
+  "prompt": "Octavian's fleet defeats Mark Antony and Cleopatra at Actium, leaving him master of the Roman world.",
+  "year": -31,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Actium was fought on 2 September 31 BCE; Antony and Cleopatra died in Egypt the following year.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Actium"
+  }
+ },
+ {
+  "id": "ev-025",
+  "type": "event",
+  "prompt": "Arminius ambushes and destroys three Roman legions in the Teutoburg Forest, halting Rome's conquest of Germania.",
+  "year": 9,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "The disaster of 9 CE cost Rome the legions of Varus and fixed the Rhine as the empire's frontier.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Teutoburg_Forest"
+  }
+ },
+ {
+  "id": "ev-026",
+  "type": "event",
+  "prompt": "China's first Buddhist temple, the White Horse Temple, is traditionally founded at Luoyang.",
+  "year": 68,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "Tradition dates the White Horse Temple to 68 CE under Emperor Ming of Han, marking Buddhism's official establishment in China.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/White_Horse_Temple"
+  }
+ },
+ {
+  "id": "ev-027",
+  "type": "event",
+  "prompt": "Mount Vesuvius erupts and buries the Roman towns of Pompeii and Herculaneum under ash.",
+  "year": 79,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "The eruption of 79 CE preserved Pompeii in extraordinary detail; Pliny the Younger described it in letters to Tacitus.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
+  }
+ },
+ {
+  "id": "ev-028",
+  "type": "event",
+  "prompt": "Constantine and Licinius issue the Edict of Milan, granting Christians freedom of worship across the Roman Empire.",
+  "year": 313,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Agreed in 313 CE, the edict ended imperial persecution of Christians, though it did not make Christianity the state religion.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edict_of_Milan"
+  }
+ },
+ {
+  "id": "ev-029",
+  "type": "event",
+  "prompt": "Constantine dedicates Constantinople, his new imperial capital on the site of Byzantium.",
+  "year": 330,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Dedicated on 11 May 330 CE, Constantinople remained an imperial capital for more than a thousand years.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Constantinople"
+  }
+ },
+ {
+  "id": "ev-030",
+  "type": "event",
+  "prompt": "Gothic forces destroy an Eastern Roman army at Adrianople and kill Emperor Valens on the field.",
+  "year": 378,
+  "era": "Ancient",
+  "difficulty": 3,
+  "blurb": "The Battle of Adrianople on 9 August 378 CE was one of Rome's worst defeats and reshaped its dealings with Gothic peoples.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Adrianople"
+  }
+ },
+ {
+  "id": "ev-031",
+  "type": "event",
+  "prompt": "Alaric's Visigoths sack Rome, the first time the city has fallen to a foreign enemy in centuries.",
+  "year": 410,
+  "era": "Ancient",
+  "difficulty": 2,
+  "blurb": "Rome was plundered for three days from 24 August 410 CE, shocking contemporaries across the empire.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)"
+  }
+ },
+ {
+  "id": "ev-032",
+  "type": "event",
+  "prompt": "Odoacer deposes Romulus Augustulus, the last Western Roman emperor.",
+  "year": 476,
+  "era": "Ancient",
+  "difficulty": 1,
+  "blurb": "The deposition in 476 CE is the conventional end of the Western Roman Empire; the eastern empire continued from Constantinople.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"
+  }
+ },
+ {
+  "id": "ev-033",
+  "type": "event",
+  "prompt": "Justinian's Hagia Sophia is consecrated in Constantinople, its vast dome unmatched for ages.",
+  "year": 537,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Hagia Sophia was completed in 537 CE after only about five years of construction.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+  }
+ },
+ {
+  "id": "ev-034",
+  "type": "event",
+  "prompt": "Li Yuan founds China's Tang dynasty, beginning a golden age of poetry, trade and cosmopolitan Chang'an.",
+  "year": 618,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "The Tang dynasty was established on 18 June 618 CE and ruled, with an interregnum, until 907.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tang_dynasty"
+  }
+ },
+ {
+  "id": "ev-035",
+  "type": "event",
+  "prompt": "Muhammad and his followers migrate from Mecca to Medina in the Hijra, the event from which the Islamic calendar counts.",
+  "year": 622,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "The Hijra took place in 622 CE and marks year one of the Islamic calendar.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hijra"
+  }
+ },
+ {
+  "id": "ev-036",
+  "type": "event",
+  "prompt": "Muslim armies under Khalid ibn al-Walid shatter Byzantine power in Syria at the Battle of Yarmouk.",
+  "year": 636,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Yarmouk in 636 CE opened Syria and Palestine to the early caliphate.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Yarmouk"
+  }
+ },
+ {
+  "id": "ev-037",
+  "type": "event",
+  "prompt": "Abbasid and Tang armies clash at the Talas River in Central Asia, where papermaking knowledge is said to pass west.",
+  "year": 751,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "The Battle of Talas in 751 CE halted Tang expansion westward; the paper story is traditional and debated.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Talas"
+  }
+ },
+ {
+  "id": "ev-038",
+  "type": "event",
+  "prompt": "Caliph al-Mansur founds Baghdad as a perfectly round city on the Tigris.",
+  "year": 762,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Baghdad was founded in 762 CE and grew into one of the world's largest and most learned cities.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Baghdad"
+  }
+ },
+ {
+  "id": "ev-039",
+  "type": "event",
+  "prompt": "Viking raiders sack the island monastery of Lindisfarne off England's northeast coast, shocking Christendom.",
+  "year": 793,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "The Lindisfarne raid of 793 CE is often taken as the start of the Viking Age.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Viking_raid_on_Lindisfarne"
+  }
+ },
+ {
+  "id": "ev-040",
+  "type": "event",
+  "prompt": "Pope Leo III crowns Charlemagne emperor in St Peter's Basilica on Christmas Day.",
+  "year": 800,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "Charlemagne was crowned on 25 December 800 CE, reviving an imperial title in western Europe.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charlemagne"
+  }
+ },
+ {
+  "id": "ev-041",
+  "type": "event",
+  "prompt": "Jayavarman II proclaims himself universal monarch on Mount Kulen, founding the Khmer Empire.",
+  "year": 802,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Jayavarman II's consecration in 802 CE is the conventional founding of the Khmer Empire, later builder of Angkor.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jayavarman_II"
+  }
+ },
+ {
+  "id": "ev-042",
+  "type": "event",
+  "prompt": "A Chinese printer produces the Diamond Sutra, the world's oldest surviving dated printed book.",
+  "year": 868,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "The Diamond Sutra scroll is dated 11 May 868 CE and was found in the Dunhuang cave library.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Diamond_Sutra"
+  }
+ },
+ {
+  "id": "ev-043",
+  "type": "event",
+  "prompt": "Zhao Kuangyin takes the throne and founds China's Song dynasty, an age of paper money, printing and gunpowder.",
+  "year": 960,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "The Song dynasty was established on 4 February 960 CE and ruled until 1279.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Song_dynasty"
+  }
+ },
+ {
+  "id": "ev-044",
+  "type": "event",
+  "prompt": "William of Normandy defeats and kills King Harold at Hastings and conquers England.",
+  "year": 1066,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "Hastings was fought on 14 October 1066; William was crowned king on Christmas Day.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings"
+  }
+ },
+ {
+  "id": "ev-045",
+  "type": "event",
+  "prompt": "Crusaders storm Jerusalem after a long march from Europe, founding a crusader kingdom.",
+  "year": 1099,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Jerusalem fell on 15 July 1099 at the climax of the First Crusade, with a massacre of many inhabitants.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)"
+  }
+ },
+ {
+  "id": "ev-046",
+  "type": "event",
+  "prompt": "Khmer king Suryavarman II completes Angkor Wat, the largest religious monument ever built.",
+  "year": 1150,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Angkor Wat was built roughly 1113-1150 CE, originally as a Hindu temple to Vishnu; 1150 is used as its completion.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Angkor_Wat"
+  }
+ },
+ {
+  "id": "ev-047",
+  "type": "event",
+  "prompt": "Minamoto no Yoritomo is appointed shogun, establishing Japan's Kamakura shogunate.",
+  "year": 1192,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Yoritomo became shogun in 1192, though historians debate whether the shogunate's effective start was a few years earlier.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kamakura_shogunate"
+  }
+ },
+ {
+  "id": "ev-048",
+  "type": "event",
+  "prompt": "Temujin is proclaimed Genghis Khan, uniting the Mongol tribes and beginning history's largest contiguous land empire.",
+  "year": 1206,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "The proclamation came at a great assembly in 1206, after two decades of steppe warfare.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Genghis_Khan"
+  }
+ },
+ {
+  "id": "ev-049",
+  "type": "event",
+  "prompt": "Rebellious barons force King John to seal Magna Carta at Runnymede, limiting royal power.",
+  "year": 1215,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "Magna Carta was sealed on 15 June 1215; its clauses on due process later gained outsized constitutional fame.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Magna_Carta"
+  }
+ },
+ {
+  "id": "ev-050",
+  "type": "event",
+  "prompt": "Sundiata Keita defeats the Sosso king at Kirina, giving birth to the Mali Empire.",
+  "year": 1235,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Kirina is dated to about 1235 and is retold in the Epic of Sundiata, Mali's national epic.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kirina"
+  }
+ },
+ {
+  "id": "ev-051",
+  "type": "event",
+  "prompt": "Korean carvers complete the Tripitaka Koreana, the Buddhist canon cut onto tens of thousands of wooden printing blocks.",
+  "year": 1251,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Carved from 1236 amid Mongol invasions, the Tripitaka Koreana was completed in 1251 and survives at Haeinsa temple.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tripitaka_Koreana"
+  }
+ },
+ {
+  "id": "ev-052",
+  "type": "event",
+  "prompt": "Mongol forces under Hulagu sack Baghdad, destroying the House of Wisdom and ending the Abbasid Caliphate.",
+  "year": 1258,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Baghdad fell in February 1258 after a short siege; the caliph al-Musta'sim was executed.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1258)"
+  }
+ },
+ {
+  "id": "ev-053",
+  "type": "event",
+  "prompt": "Egyptian Mamluks defeat the Mongols at Ain Jalut in Galilee, checking Mongol expansion westward.",
+  "year": 1260,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Ain Jalut on 3 September 1260 was the Mongols' first major defeat by a settled power.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut"
+  }
+ },
+ {
+  "id": "ev-054",
+  "type": "event",
+  "prompt": "Polynesian voyagers settle Aotearoa, the land that will become New Zealand, bringing Māori culture to its last major landmass.",
+  "year": 1280,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Māori settlement of New Zealand is dated to about 1280 CE (estimates range across the late 1200s).",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/M%C4%81ori_people"
+  }
+ },
+ {
+  "id": "ev-055",
+  "type": "event",
+  "prompt": "Mansa Musa of Mali sets out on pilgrimage to Mecca, spending so much gold in Cairo that its value slumps.",
+  "year": 1324,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Musa's hajj began in 1324 with an enormous retinue and advertised Mali's wealth across the Islamic world.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mansa_Musa"
+  }
+ },
+ {
+  "id": "ev-056",
+  "type": "event",
+  "prompt": "The Mexica found Tenochtitlan on an island in Lake Texcoco, the future capital of the Aztec Empire.",
+  "year": 1325,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Tenochtitlan's traditional founding date is 1325; it grew into one of the world's largest cities.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tenochtitlan"
+  }
+ },
+ {
+  "id": "ev-057",
+  "type": "event",
+  "prompt": "Plague ships from the Black Sea bring the Black Death to Messina in Sicily, and it begins ravaging Europe.",
+  "year": 1347,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "The Black Death reached Sicily in October 1347 and killed perhaps a third to a half of Europe's population within years.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Black_Death"
+  }
+ },
+ {
+  "id": "ev-058",
+  "type": "event",
+  "prompt": "Korean printers produce the Jikji, the oldest surviving book printed with movable metal type.",
+  "year": 1377,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "The Jikji was printed at Heungdeok Temple in Cheongju in 1377, decades before Gutenberg's Bible.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jikji"
+  }
+ },
+ {
+  "id": "ev-059",
+  "type": "event",
+  "prompt": "Pachacuti repels a Chanka invasion of Cusco and begins transforming the Inca into a vast Andean empire.",
+  "year": 1438,
+  "era": "Medieval",
+  "difficulty": 3,
+  "blurb": "Pachacuti's rise in 1438 is the conventional start of Inca imperial expansion.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pachacuti"
+  }
+ },
+ {
+  "id": "ev-060",
+  "type": "event",
+  "prompt": "Joan of Arc rallies French forces and lifts the English siege of Orleans, turning the Hundred Years' War.",
+  "year": 1429,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "Orleans was relieved in May 1429, days after Joan's arrival; she was burned at the stake two years later.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans"
+  }
+ },
+ {
+  "id": "ev-061",
+  "type": "event",
+  "prompt": "Ottoman cannon breach Constantinople's walls and Mehmed the Conqueror ends the Byzantine Empire.",
+  "year": 1453,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "Constantinople fell on 29 May 1453 after a siege of about seven weeks.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople"
+  }
+ },
+ {
+  "id": "ev-062",
+  "type": "event",
+  "prompt": "Johannes Gutenberg completes his Bible in Mainz, Europe's first major book printed with movable type.",
+  "year": 1455,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "The Gutenberg Bible was finished about 1455, launching the European printing revolution.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gutenberg_Bible"
+  }
+ },
+ {
+  "id": "ev-063",
+  "type": "event",
+  "prompt": "Christopher Columbus, sailing for Spain in search of Asia, makes landfall in the Bahamas.",
+  "year": 1492,
+  "era": "Medieval",
+  "difficulty": 1,
+  "blurb": "Columbus reached the Bahamas on 12 October 1492, beginning lasting contact between Europe and the Americas.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus"
+  }
+ },
+ {
+  "id": "ev-064",
+  "type": "event",
+  "prompt": "Vasco da Gama reaches Calicut in India, opening a direct sea route from Europe to Asia.",
+  "year": 1498,
+  "era": "Medieval",
+  "difficulty": 2,
+  "blurb": "Da Gama arrived at Calicut in May 1498 after rounding the Cape of Good Hope with an East African pilot's help.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+  }
+ },
+ {
+  "id": "ev-065",
+  "type": "event",
+  "prompt": "Martin Luther publishes his Ninety-five Theses against indulgences, sparking the Protestant Reformation.",
+  "year": 1517,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "Luther's theses were issued on 31 October 1517 in Wittenberg; whether he nailed them to a church door is debated.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ninety-five_Theses"
+  }
+ },
+ {
+  "id": "ev-066",
+  "type": "event",
+  "prompt": "Spanish forces and their Indigenous allies capture Tenochtitlan after a brutal siege, toppling the Aztec Empire.",
+  "year": 1521,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Tenochtitlan fell on 13 August 1521; Mexico City was built on its ruins.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan"
+  }
+ },
+ {
+  "id": "ev-067",
+  "type": "event",
+  "prompt": "The surviving ship of Magellan's expedition returns to Spain, completing the first circumnavigation of the Earth.",
+  "year": 1522,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "The Victoria reached Seville in September 1522 under Juan Sebastian Elcano; Magellan had died in the Philippines.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Magellan_expedition"
+  }
+ },
+ {
+  "id": "ev-068",
+  "type": "event",
+  "prompt": "Babur's cannon and matchlocks rout Ibrahim Lodi at Panipat, founding the Mughal Empire in India.",
+  "year": 1526,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "The First Battle of Panipat was fought on 21 April 1526.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat"
+  }
+ },
+ {
+  "id": "ev-069",
+  "type": "event",
+  "prompt": "Suleiman the Magnificent destroys the Hungarian army at Mohacs and King Louis drowns fleeing the field.",
+  "year": 1526,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "Mohacs on 29 August 1526 led to Ottoman rule over much of Hungary for more than a century.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs"
+  }
+ },
+ {
+  "id": "ev-070",
+  "type": "event",
+  "prompt": "Francisco Pizarro's small force captures the Inca emperor Atahualpa at Cajamarca.",
+  "year": 1532,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Atahualpa was seized on 16 November 1532 and executed the following year despite a vast ransom of gold and silver.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Cajamarca"
+  }
+ },
+ {
+  "id": "ev-071",
+  "type": "event",
+  "prompt": "Copernicus publishes his heliocentric theory, placing the Sun rather than Earth at the centre of the cosmos.",
+  "year": 1543,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "De revolutionibus was published in 1543, the year of Copernicus's death.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
+  }
+ },
+ {
+  "id": "ev-072",
+  "type": "event",
+  "prompt": "Silver is discovered at Potosi in the Andes, soon one of the richest mining cities on Earth.",
+  "year": 1545,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "Rich silver deposits were found at Potosi in 1545; its output reshaped global trade and Spain's finances.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Potos%C3%AD"
+  }
+ },
+ {
+  "id": "ev-073",
+  "type": "event",
+  "prompt": "England defeats the Spanish Armada, aided by fireships, weather and superior gunnery in the Channel.",
+  "year": 1588,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "The Armada campaign of 1588 ended with the Spanish fleet's disastrous voyage home around Scotland and Ireland.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spanish_Armada"
+  }
+ },
+ {
+  "id": "ev-074",
+  "type": "event",
+  "prompt": "A Moroccan army armed with muskets destroys the Songhai Empire at Tondibi, ending West Africa's great medieval empire.",
+  "year": 1591,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "Tondibi in 1591 gave Morocco control of the Niger bend's gold and salt trade, though Songhai resistance continued.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tondibi"
+  }
+ },
+ {
+  "id": "ev-075",
+  "type": "event",
+  "prompt": "Dutch merchants found the VOC, the first great joint-stock company, to monopolise trade with Asia.",
+  "year": 1602,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "The Dutch East India Company was chartered in 1602 and became a state within a state across Asia.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dutch_East_India_Company"
+  }
+ },
+ {
+  "id": "ev-076",
+  "type": "event",
+  "prompt": "Tokugawa Ieyasu is appointed shogun, beginning more than two centuries of Tokugawa rule over Japan.",
+  "year": 1603,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Ieyasu became shogun in 1603 after victory at Sekigahara; his capital was Edo, modern Tokyo.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_shogunate"
+  }
+ },
+ {
+  "id": "ev-077",
+  "type": "event",
+  "prompt": "English settlers found Jamestown in Virginia, the first permanent English colony in North America.",
+  "year": 1607,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "Jamestown was founded in May 1607 and barely survived famine and conflict in its early years.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jamestown%2C_Virginia"
+  }
+ },
+ {
+  "id": "ev-078",
+  "type": "event",
+  "prompt": "Galileo turns his telescope on Jupiter and discovers four moons orbiting another world.",
+  "year": 1610,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Galileo observed Jupiter's moons in January 1610, evidence against a purely Earth-centred cosmos.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Galilean_moons"
+  }
+ },
+ {
+  "id": "ev-079",
+  "type": "event",
+  "prompt": "Manchu forces take Beijing and the Qing dynasty replaces the fallen Ming as rulers of China.",
+  "year": 1644,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Beijing fell in 1644 as the Ming collapsed amid rebellion; the Qing ruled until 1912.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+  }
+ },
+ {
+  "id": "ev-080",
+  "type": "event",
+  "prompt": "England's King Charles the First is tried by Parliament and beheaded outside Whitehall.",
+  "year": 1649,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Charles I was executed on 30 January 1649, and England became a republic under Oliver Cromwell.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Execution_of_Charles_I"
+  }
+ },
+ {
+  "id": "ev-081",
+  "type": "event",
+  "prompt": "The Taj Mahal is completed at Agra, Shah Jahan's marble mausoleum for his wife Mumtaz Mahal.",
+  "year": 1653,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "The Taj Mahal complex was completed about 1653, after roughly two decades of work.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Taj_Mahal"
+  }
+ },
+ {
+  "id": "ev-082",
+  "type": "event",
+  "prompt": "The Great Fire of London rages for days, destroying much of the medieval city including old St Paul's Cathedral.",
+  "year": 1666,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "The fire began on 2 September 1666 in a Pudding Lane bakery and burned for four days.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Fire_of_London"
+  }
+ },
+ {
+  "id": "ev-083",
+  "type": "event",
+  "prompt": "A relief army under John Sobieski of Poland breaks the Ottoman siege of Vienna.",
+  "year": 1683,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Vienna was relieved on 12 September 1683, a turning point in Ottoman expansion into Europe.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Vienna"
+  }
+ },
+ {
+  "id": "ev-084",
+  "type": "event",
+  "prompt": "Isaac Newton publishes the Principia, setting out universal gravitation and the laws of motion.",
+  "year": 1687,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "Philosophiæ Naturalis Principia Mathematica appeared in 1687 and transformed physics and astronomy.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica"
+  }
+ },
+ {
+  "id": "ev-085",
+  "type": "event",
+  "prompt": "William of Orange lands in England and James the Second flees, in the Glorious Revolution.",
+  "year": 1688,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "The revolution of 1688-89 brought William and Mary to the throne and a Bill of Rights limiting royal power.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Glorious_Revolution"
+  }
+ },
+ {
+  "id": "ev-086",
+  "type": "event",
+  "prompt": "Peter the Great founds St Petersburg on the Baltic marshes as Russia's window on Europe.",
+  "year": 1703,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "St Petersburg was founded in May 1703 during the Great Northern War against Sweden.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Saint_Petersburg"
+  }
+ },
+ {
+  "id": "ev-087",
+  "type": "event",
+  "prompt": "Robert Clive's East India Company force, helped by betrayal, defeats the Nawab of Bengal at Plassey.",
+  "year": 1757,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Plassey on 23 June 1757 began the Company's rise to territorial power in India.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Plassey"
+  }
+ },
+ {
+  "id": "ev-088",
+  "type": "event",
+  "prompt": "Afghan ruler Ahmad Shah Durrani crushes the Maratha Confederacy at the Third Battle of Panipat.",
+  "year": 1761,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "Panipat on 14 January 1761 halted Maratha expansion, though the confederacy later recovered.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"
+  }
+ },
+ {
+  "id": "ev-089",
+  "type": "event",
+  "prompt": "The Treaty of Paris ends the Seven Years' War, with Britain gaining Canada and France ceding Louisiana to Spain.",
+  "year": 1763,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Signed on 10 February 1763, the treaty redrew empires across North America and India.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1763)"
+  }
+ },
+ {
+  "id": "ev-090",
+  "type": "event",
+  "prompt": "James Cook charts Australia's east coast and claims the eastern seaboard for Britain.",
+  "year": 1770,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Cook reached Botany Bay in April 1770 during his first Pacific voyage and formally claimed the east coast at Possession Island that August.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/James_Cook"
+  }
+ },
+ {
+  "id": "ev-091",
+  "type": "event",
+  "prompt": "The American colonies declare independence from Britain in Philadelphia.",
+  "year": 1776,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "The Declaration of Independence was adopted on 4 July 1776.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence"
+  }
+ },
+ {
+  "id": "ev-092",
+  "type": "event",
+  "prompt": "Britain's First Fleet arrives at Sydney Cove and founds a penal colony in New South Wales.",
+  "year": 1788,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "The First Fleet landed in January 1788, beginning British colonisation of Australia and dispossessing Aboriginal peoples.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Fleet"
+  }
+ },
+ {
+  "id": "ev-093",
+  "type": "event",
+  "prompt": "Parisian crowds storm the Bastille fortress-prison, igniting the French Revolution.",
+  "year": 1789,
+  "era": "Early Modern",
+  "difficulty": 1,
+  "blurb": "The Bastille fell on 14 July 1789, now France's national day.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille"
+  }
+ },
+ {
+  "id": "ev-094",
+  "type": "event",
+  "prompt": "Enslaved people in French Saint-Domingue rise in revolt, beginning the Haitian Revolution.",
+  "year": 1791,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "The uprising began in August 1791 and led to Haiti's independence in 1804.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+  }
+ },
+ {
+  "id": "ev-095",
+  "type": "event",
+  "prompt": "Edward Jenner inoculates a boy with cowpox and shows he is protected against smallpox, pioneering vaccination.",
+  "year": 1796,
+  "era": "Early Modern",
+  "difficulty": 2,
+  "blurb": "Jenner's experiment took place in May 1796; he published his findings two years later.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edward_Jenner"
+  }
+ },
+ {
+  "id": "ev-096",
+  "type": "event",
+  "prompt": "Ranjit Singh captures Lahore, laying the foundations of a unified Sikh Empire in the Punjab.",
+  "year": 1799,
+  "era": "Early Modern",
+  "difficulty": 3,
+  "blurb": "Ranjit Singh took Lahore in 1799 and was proclaimed maharaja two years later.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+  }
+ },
+ {
+  "id": "ev-097",
+  "type": "event",
+  "prompt": "Haiti declares independence, becoming the first free Black republic and the second independent nation in the Americas.",
+  "year": 1804,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Haiti declared independence on 1 January 1804 after defeating French forces sent to restore slavery.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Haitian_Declaration_of_Independence"
+  }
+ },
+ {
+  "id": "ev-098",
+  "type": "event",
+  "prompt": "Napoleon is defeated at Waterloo by Wellington and Blucher, ending his Hundred Days return to power.",
+  "year": 1815,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Waterloo was fought on 18 June 1815 in present-day Belgium.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+  }
+ },
+ {
+  "id": "ev-099",
+  "type": "event",
+  "prompt": "Simon Bolivar defeats Spanish forces at Boyaca, securing the independence of New Granada.",
+  "year": 1819,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Boyaca on 7 August 1819 opened the road to Bogota and is Colombia's national day.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Boyac%C3%A1"
+  }
+ },
+ {
+  "id": "ev-100",
+  "type": "event",
+  "prompt": "The Army of the Three Guarantees enters Mexico City, completing Mexico's independence from Spain.",
+  "year": 1821,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Mexican independence was consummated on 27 September 1821 after an eleven-year struggle.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mexican_War_of_Independence"
+  }
+ },
+ {
+  "id": "ev-101",
+  "type": "event",
+  "prompt": "British, French and Russian fleets destroy the Ottoman-Egyptian fleet at Navarino, deciding Greek independence.",
+  "year": 1827,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Navarino was fought on 20 October 1827 during the Greek War of Independence.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Navarino"
+  }
+ },
+ {
+  "id": "ev-102",
+  "type": "event",
+  "prompt": "Britain's Parliament passes the Slavery Abolition Act, freeing enslaved people across most of the British Empire.",
+  "year": 1833,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The act passed in 1833 and took effect in 1834, though apprenticeship and compensation to owners drew criticism.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833"
+  }
+ },
+ {
+  "id": "ev-103",
+  "type": "event",
+  "prompt": "Maori chiefs and the British Crown sign the Treaty of Waitangi, New Zealand's founding document.",
+  "year": 1840,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The treaty was first signed on 6 February 1840; differing Maori and English texts remain contested.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Waitangi"
+  }
+ },
+ {
+  "id": "ev-104",
+  "type": "event",
+  "prompt": "The Treaty of Nanking ends the First Opium War, ceding Hong Kong to Britain and opening Chinese ports.",
+  "year": 1842,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Signed in August 1842, Nanking was the first of China's unequal treaties with Western powers.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Nanking"
+  }
+ },
+ {
+  "id": "ev-105",
+  "type": "event",
+  "prompt": "Gold is discovered at Sutter's Mill in California, triggering a rush that transforms the American West.",
+  "year": 1848,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Gold was found on 24 January 1848; the great rush followed the next year.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/California_gold_rush"
+  }
+ },
+ {
+  "id": "ev-106",
+  "type": "event",
+  "prompt": "Hong Xiuquan launches the Taiping uprising in China, beginning one of history's deadliest civil wars.",
+  "year": 1850,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "The Jintian uprising began in December 1850 (often dated 1851); the Taiping war lasted until 1864.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Taiping_Rebellion"
+  }
+ },
+ {
+  "id": "ev-107",
+  "type": "event",
+  "prompt": "Sepoys mutiny at Meerut and rebellion spreads across northern India against British East India Company rule.",
+  "year": 1857,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The Indian Rebellion of 1857 led Britain to abolish Company rule and govern India directly.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+  }
+ },
+ {
+  "id": "ev-108",
+  "type": "event",
+  "prompt": "Abraham Lincoln issues the Emancipation Proclamation, declaring enslaved people in rebel states free.",
+  "year": 1863,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The proclamation took effect on 1 January 1863 during the American Civil War.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Emancipation_Proclamation"
+  }
+ },
+ {
+  "id": "ev-109",
+  "type": "event",
+  "prompt": "Japan's Meiji Restoration overthrows the Tokugawa shogunate and launches rapid modernisation.",
+  "year": 1868,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The restoration of imperial rule was proclaimed in January 1868.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Meiji_Restoration"
+  }
+ },
+ {
+  "id": "ev-110",
+  "type": "event",
+  "prompt": "The Suez Canal opens in Egypt, linking the Mediterranean and Red Sea and slashing the voyage to Asia.",
+  "year": 1869,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The canal opened on 17 November 1869 under Ferdinand de Lesseps' company.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Suez_Canal"
+  }
+ },
+ {
+  "id": "ev-111",
+  "type": "event",
+  "prompt": "The German Empire is proclaimed in the Hall of Mirrors at Versailles after victory over France.",
+  "year": 1871,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Wilhelm I was proclaimed German emperor on 18 January 1871.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/German_Empire"
+  }
+ },
+ {
+  "id": "ev-112",
+  "type": "event",
+  "prompt": "Zulu warriors under Cetshwayo annihilate a British column at Isandlwana in South Africa.",
+  "year": 1879,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Isandlwana on 22 January 1879 was Britain's worst defeat by an Indigenous African army.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Isandlwana"
+  }
+ },
+ {
+  "id": "ev-113",
+  "type": "event",
+  "prompt": "European powers meet at the Berlin Conference to set rules for colonising Africa.",
+  "year": 1884,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The conference ran from November 1884 to February 1885, accelerating the Scramble for Africa.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Berlin_Conference"
+  }
+ },
+ {
+  "id": "ev-114",
+  "type": "event",
+  "prompt": "The Eiffel Tower opens in Paris as the entrance arch to the World's Fair.",
+  "year": 1889,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The tower was completed in March 1889 and was then the world's tallest structure.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  }
+ },
+ {
+  "id": "ev-115",
+  "type": "event",
+  "prompt": "New Zealand becomes the first self-governing country to grant women the vote in national elections.",
+  "year": 1893,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Governor Lord Glasgow signed the suffrage bill on 19 September 1893.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand"
+  }
+ },
+ {
+  "id": "ev-116",
+  "type": "event",
+  "prompt": "Ethiopian forces under Menelik the Second rout an Italian invasion army at Adwa, preserving Ethiopia's independence.",
+  "year": 1896,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Adwa on 1 March 1896 forced Italy to recognise Ethiopian sovereignty.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Adwa"
+  }
+ },
+ {
+  "id": "ev-117",
+  "type": "event",
+  "prompt": "Athens hosts the first modern Olympic Games, reviving the ancient festival.",
+  "year": 1896,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The Athens games of April 1896 drew athletes from a handful of nations to the restored Panathenaic Stadium.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1896_Summer_Olympics"
+  }
+ },
+ {
+  "id": "ev-118",
+  "type": "event",
+  "prompt": "The Wright brothers make the first powered, controlled aeroplane flights at Kitty Hawk.",
+  "year": 1903,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Orville Wright's first flight on 17 December 1903 lasted twelve seconds.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wright_brothers"
+  }
+ },
+ {
+  "id": "ev-119",
+  "type": "event",
+  "prompt": "Japan's navy destroys Russia's Baltic Fleet at Tsushima, shocking the imperial world.",
+  "year": 1905,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Tsushima in May 1905 decided the Russo-Japanese War, the first major defeat of a European empire by an Asian power in the modern era.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tsushima"
+  }
+ },
+ {
+  "id": "ev-120",
+  "type": "event",
+  "prompt": "Francisco Madero calls Mexicans to rise against dictator Porfirio Diaz, beginning the Mexican Revolution.",
+  "year": 1910,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Madero's Plan of San Luis Potosi set 20 November 1910 for the uprising.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mexican_Revolution"
+  }
+ },
+ {
+  "id": "ev-121",
+  "type": "event",
+  "prompt": "The liner Titanic strikes an iceberg on her maiden voyage and sinks in the North Atlantic.",
+  "year": 1912,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Titanic sank on 15 April 1912 with the loss of more than 1,500 lives.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic"
+  }
+ },
+ {
+  "id": "ev-122",
+  "type": "event",
+  "prompt": "Austria-Hungary declares war on Serbia, and Europe's alliance system drags the continent into the First World War.",
+  "year": 1914,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Austria-Hungary declared war on 28 July 1914, a month after the Sarajevo assassination.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/World_War_I"
+  }
+ },
+ {
+  "id": "ev-123",
+  "type": "event",
+  "prompt": "Bolsheviks seize power in Petrograd in the October Revolution, overthrowing Russia's Provisional Government.",
+  "year": 1917,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The October Revolution took place in November 1917 by the modern calendar, October by the old Russian calendar.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/October_Revolution"
+  }
+ },
+ {
+  "id": "ev-124",
+  "type": "event",
+  "prompt": "Mustafa Kemal proclaims the Republic of Turkey, rising from the ruins of the Ottoman Empire.",
+  "year": 1923,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "The republic was proclaimed on 29 October 1923, with Ankara as capital.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Republic_of_Turkey"
+  }
+ },
+ {
+  "id": "ev-125",
+  "type": "event",
+  "prompt": "Alexander Fleming notices that a mould in a contaminated dish kills bacteria, discovering penicillin.",
+  "year": 1928,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Fleming's observation in September 1928 led, a decade later, to mass-produced antibiotics.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Penicillin"
+  }
+ },
+ {
+  "id": "ev-126",
+  "type": "event",
+  "prompt": "The Wall Street Crash wipes out fortunes and helps plunge the world into the Great Depression.",
+  "year": 1929,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "The crash culminated in late October 1929, including Black Tuesday on 29 October.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wall_Street_Crash_of_1929"
+  }
+ },
+ {
+  "id": "ev-127",
+  "type": "event",
+  "prompt": "Germany invades Poland, and Britain and France declare war, beginning the Second World War.",
+  "year": 1939,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Germany invaded on 1 September 1939; Britain and France declared war two days later.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Invasion_of_Poland"
+  }
+ },
+ {
+  "id": "ev-128",
+  "type": "event",
+  "prompt": "The United States drops an atomic bomb on Hiroshima, the first use of a nuclear weapon in war.",
+  "year": 1945,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Hiroshima was bombed on 6 August 1945; Nagasaki followed three days later.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+  }
+ },
+ {
+  "id": "ev-129",
+  "type": "event",
+  "prompt": "British India is partitioned into India and Pakistan amid mass migration and communal violence.",
+  "year": 1947,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Independence and partition came in August 1947, displacing some ten to fifteen million people.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Partition_of_India"
+  }
+ },
+ {
+  "id": "ev-130",
+  "type": "event",
+  "prompt": "David Ben-Gurion proclaims the State of Israel as the British Mandate over Palestine ends.",
+  "year": 1948,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Israel was proclaimed on 14 May 1948 and was immediately invaded by neighbouring Arab states.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Declaration_of_the_Establishment_of_the_State_of_Israel"
+  }
+ },
+ {
+  "id": "ev-131",
+  "type": "event",
+  "prompt": "Mao Zedong proclaims the People's Republic of China in Beijing after the Communists win the civil war.",
+  "year": 1949,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The People's Republic was founded on 1 October 1949.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/People%27s_Republic_of_China"
+  }
+ },
+ {
+  "id": "ev-132",
+  "type": "event",
+  "prompt": "North Korea invades South Korea, beginning a war that draws in the United States, China and the United Nations.",
+  "year": 1950,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The Korean War began on 25 June 1950 and ended in armistice, not peace, three years later.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Korean_War"
+  }
+ },
+ {
+  "id": "ev-133",
+  "type": "event",
+  "prompt": "Edmund Hillary and Tenzing Norgay become the first climbers confirmed to reach the summit of Everest.",
+  "year": 1953,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "They summited on 29 May 1953 as part of a British expedition.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition"
+  }
+ },
+ {
+  "id": "ev-134",
+  "type": "event",
+  "prompt": "Watson, Crick, Franklin and Wilkins' work reveals DNA's double-helix structure.",
+  "year": 1953,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The double helix was published in April 1953, building crucially on Rosalind Franklin's X-ray data.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/DNA"
+  }
+ },
+ {
+  "id": "ev-135",
+  "type": "event",
+  "prompt": "Asian and African leaders meet at Bandung in Indonesia, asserting a voice independent of the Cold War blocs.",
+  "year": 1955,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The Bandung Conference ran 18-24 April 1955 with twenty-nine participating states.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bandung_Conference"
+  }
+ },
+ {
+  "id": "ev-136",
+  "type": "event",
+  "prompt": "The Soviet Union launches Sputnik, the first artificial satellite, and its beeps are heard around the world.",
+  "year": 1957,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Sputnik 1 was launched on 4 October 1957, triggering the space race.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sputnik_1"
+  }
+ },
+ {
+  "id": "ev-137",
+  "type": "event",
+  "prompt": "Kwame Nkrumah leads Ghana to independence, the first sub-Saharan African colony to break from Britain.",
+  "year": 1957,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Ghana became independent on 6 March 1957.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ghana"
+  }
+ },
+ {
+  "id": "ev-138",
+  "type": "event",
+  "prompt": "Yuri Gagarin becomes the first human in space, orbiting Earth aboard Vostok.",
+  "year": 1961,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Gagarin's flight on 12 April 1961 lasted 108 minutes.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yuri_Gagarin"
+  }
+ },
+ {
+  "id": "ev-139",
+  "type": "event",
+  "prompt": "The discovery of Soviet missiles in Cuba brings the United States and USSR to the brink of nuclear war.",
+  "year": 1962,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The Cuban Missile Crisis of October 1962 ended with Soviet withdrawal in exchange for pledges on Cuba and Turkey.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
+  }
+ },
+ {
+  "id": "ev-140",
+  "type": "event",
+  "prompt": "President Lyndon Johnson signs the Civil Rights Act, outlawing segregation in public places across the United States.",
+  "year": 1964,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The act was signed on 2 July 1964 after a long congressional fight.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1964"
+  }
+ },
+ {
+  "id": "ev-141",
+  "type": "event",
+  "prompt": "Australians vote overwhelmingly in a referendum to count Aboriginal people in the census and let the federal parliament make laws for them.",
+  "year": 1967,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "The referendum of 27 May 1967 passed with about ninety-one percent voting yes.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1967_Australian_referendum_(Aboriginals)"
+  }
+ },
+ {
+  "id": "ev-142",
+  "type": "event",
+  "prompt": "Nigeria's Eastern Region secedes as Biafra, beginning a civil war marked by famine.",
+  "year": 1967,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Biafra declared independence on 30 May 1967; the war ended in January 1970.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Biafra"
+  }
+ },
+ {
+  "id": "ev-143",
+  "type": "event",
+  "prompt": "Apollo astronauts Neil Armstrong and Buzz Aldrin walk on the Moon while Michael Collins orbits above.",
+  "year": 1969,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Apollo 11 landed on 20 July 1969; Armstrong stepped onto the surface early on 21 July UTC.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Apollo_11"
+  }
+ },
+ {
+  "id": "ev-144",
+  "type": "event",
+  "prompt": "Bangladesh wins independence from Pakistan after a liberation war and India's intervention.",
+  "year": 1971,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Bangladesh's independence was secured in December 1971 with the surrender of Pakistani forces in Dhaka.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+  }
+ },
+ {
+  "id": "ev-145",
+  "type": "event",
+  "prompt": "Chile's military overthrows President Salvador Allende in a coup, beginning Augusto Pinochet's dictatorship.",
+  "year": 1973,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The coup of 11 September 1973 bombed the presidential palace; Allende died that day.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1973_Chilean_coup_d%27%C3%A9tat"
+  }
+ },
+ {
+  "id": "ev-146",
+  "type": "event",
+  "prompt": "The Khmer Rouge capture Phnom Penh and begin emptying Cambodia's cities in a murderous drive to remake society.",
+  "year": 1975,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "Phnom Penh fell on 17 April 1975; the regime's policies caused some 1.5 to 2 million deaths.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Khmer_Rouge"
+  }
+ },
+ {
+  "id": "ev-147",
+  "type": "event",
+  "prompt": "Saigon falls to North Vietnamese forces, ending the Vietnam War and reunifying the country.",
+  "year": 1975,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Saigon fell on 30 April 1975, marked by the famous embassy rooftop evacuation.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon"
+  }
+ },
+ {
+  "id": "ev-148",
+  "type": "event",
+  "prompt": "Iran's Shah flees and Ayatollah Khomeini returns, as revolution transforms Iran into an Islamic republic.",
+  "year": 1979,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The Shah left in January 1979 and the Islamic Republic was proclaimed that April.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Iranian_Revolution"
+  }
+ },
+ {
+  "id": "ev-149",
+  "type": "event",
+  "prompt": "East Berliners stream through checkpoints as the Berlin Wall falls, heralding the end of the Cold War in Europe.",
+  "year": 1989,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The Wall opened on the night of 9 November 1989 after a bungled press conference.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
+  }
+ },
+ {
+  "id": "ev-150",
+  "type": "event",
+  "prompt": "The Soviet Union formally dissolves, ending the Cold War and creating fifteen independent states.",
+  "year": 1991,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The USSR ceased to exist on 26 December 1991.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
+  }
+ },
+ {
+  "id": "ev-151",
+  "type": "event",
+  "prompt": "South Africans of all races vote in the country's first democratic election, and Nelson Mandela becomes president.",
+  "year": 1994,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The election of April 1994 ended apartheid rule; Mandela was inaugurated in May.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1994_South_African_general_election"
+  }
+ },
+ {
+  "id": "ev-152",
+  "type": "event",
+  "prompt": "Hutu extremists in Rwanda begin a genocide against Tutsi and moderate Hutu after the president's plane is shot down.",
+  "year": 1994,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The genocide began on 7 April 1994 and killed an estimated 500,000 to 800,000 people in about a hundred days.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rwandan_genocide"
+  }
+ },
+ {
+  "id": "ev-153",
+  "type": "event",
+  "prompt": "Britain hands Hong Kong back to China, ending British colonial rule there.",
+  "year": 1997,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The handover took place at midnight on 1 July 1997 under a one country, two systems arrangement.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Handover_of_Hong_Kong"
+  }
+ },
+ {
+  "id": "ev-154",
+  "type": "event",
+  "prompt": "Northern Ireland's parties sign the Good Friday Agreement, largely ending decades of conflict.",
+  "year": 1998,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "The agreement was signed on 10 April 1998 after marathon negotiations.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Good_Friday_Agreement"
+  }
+ },
+ {
+  "id": "ev-155",
+  "type": "event",
+  "prompt": "East Timorese voters choose independence from Indonesia in a United Nations referendum, despite militia violence.",
+  "year": 1999,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "The referendum of 30 August 1999 voted overwhelmingly for independence; Timor-Leste became fully independent in 2002.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1999_East_Timorese_independence_referendum"
+  }
+ },
+ {
+  "id": "ev-156",
+  "type": "event",
+  "prompt": "Hijacked airliners strike the World Trade Center and the Pentagon in the September the eleventh attacks.",
+  "year": 2001,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The attacks of 11 September 2001 killed nearly three thousand people.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/September_11_attacks"
+  }
+ },
+ {
+  "id": "ev-157",
+  "type": "event",
+  "prompt": "A giant earthquake off Sumatra sends tsunamis across the Indian Ocean, devastating coasts from Indonesia to East Africa.",
+  "year": 2004,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The Boxing Day tsunami of 26 December 2004 killed more than 220,000 people.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami"
+  }
+ },
+ {
+  "id": "ev-158",
+  "type": "event",
+  "prompt": "Apple launches the iPhone, putting a touchscreen computer, phone and internet device in one pocket-sized package.",
+  "year": 2007,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The first iPhone went on sale on 29 June 2007.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+  }
+ },
+ {
+  "id": "ev-159",
+  "type": "event",
+  "prompt": "The World Health Organization declares COVID a pandemic as the new coronavirus spreads worldwide.",
+  "year": 2020,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "COVID-19 was declared a pandemic on 11 March 2020.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic"
+  }
+ },
+ {
+  "id": "ev-160",
+  "type": "event",
+  "prompt": "Russia launches a full-scale invasion of Ukraine, starting Europe's largest war since the Second World War.",
+  "year": 2022,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The invasion began on 24 February 2022.",
+  "source": {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine"
+  }
+ }
+]

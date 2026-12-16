@@ -1,0 +1,1282 @@
+[
+ {
+  "id": "ph-001",
+  "type": "photo",
+  "prompt": "A hazy view of rooftops and a courtyard, barely emerging from darkness",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Untitled_%28point_de_vue%29%2C_Ni%C3%A9pce_1827_%E2%80%94_HRC_2020_%28cropped%29.jpg",
+  "year": 1827,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "View from the Window at Le Gras by Nicéphore Niépce, often dated 1826/27, is the earliest surviving photograph made in a camera obscura; the exposure took hours.",
+  "license": "Public domain",
+  "credit": "Nicéphore Niépce",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Untitled_%28point_de_vue%29%2C_Ni%C3%A9pce_1827_%E2%80%94_HRC_2020_%28cropped%29.jpg"
+  }
+ },
+ {
+  "id": "ph-002",
+  "type": "photo",
+  "prompt": "A latticed window glows as a pale negative image",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/William_Henry_Fox_Talbot%2C_Windows_From_Inside_South_Gallery%2C_Lacock_Abbey%2C_1835_%28cropped%29.jpg",
+  "year": 1835,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "William Henry Fox Talbot's 1835 paper negative of a window at Lacock Abbey is the earliest surviving photographic negative.",
+  "license": "Public domain",
+  "credit": "William Henry Fox Talbot",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:William_Henry_Fox_Talbot%2C_Windows_From_Inside_South_Gallery%2C_Lacock_Abbey%2C_1835_%28cropped%29.jpg"
+  }
+ },
+ {
+  "id": "ph-003",
+  "type": "photo",
+  "prompt": "A still life of plaster casts and studio props on a table",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Daguerreotype_Daguerre_Atelier_1837.jpg",
+  "year": 1837,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Louis Daguerre's 1837 daguerreotype of his artist's studio helped prove his process could capture fine detail.",
+  "license": "Public domain",
+  "credit": "Louis Daguerre",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Daguerreotype_Daguerre_Atelier_1837.jpg"
+  }
+ },
+ {
+  "id": "ph-004",
+  "type": "photo",
+  "prompt": "A Paris boulevard appears empty except for a man having his shoes shined",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Boulevard_du_Temple_by_Daguerre.jpg",
+  "year": 1838,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Louis Daguerre's 1838 Boulevard du Temple is among the first photographs to include people; the long exposure erased the moving traffic.",
+  "license": "Public domain",
+  "credit": "Louis Daguerre",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple_by_Daguerre.jpg"
+  }
+ },
+ {
+  "id": "ph-005",
+  "type": "photo",
+  "prompt": "A shirtless man slumps with eyes closed, posed as a corpse",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Hippolyte_Bayard_-_Drownedman_1840.jpg",
+  "year": 1840,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Hippolyte Bayard staged this 1840 self-portrait as a drowned man to protest being overlooked as a photography pioneer.",
+  "license": "Public domain",
+  "credit": "Hippolyte Bayard",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Hippolyte_Bayard_-_Drownedman_1840.jpg"
+  }
+ },
+ {
+  "id": "ph-006",
+  "type": "photo",
+  "prompt": "Workers and a ladder lean against a huge haystack in a farmyard",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/William_Henry_Fox_Talbot%2C_The_Haystack%2C_1844.jpg",
+  "year": 1844,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "William Henry Fox Talbot's 1844 salted paper print The Haystack appeared in The Pencil of Nature, the first commercially published photo book.",
+  "license": "Public domain",
+  "credit": "William Henry Fox Talbot",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:William_Henry_Fox_Talbot%2C_The_Haystack%2C_1844.jpg"
+  }
+ },
+ {
+  "id": "ph-007",
+  "type": "photo",
+  "prompt": "Cannonballs litter a bare, rutted road between two hillsides",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Valley_of_the_shadow_of_death.jpg",
+  "year": 1855,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Roger Fenton's 1855 Valley of the Shadow of Death, taken during the Crimean War, is a landmark of early war photography.",
+  "license": "Public domain",
+  "credit": "Roger Fenton",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Valley_of_the_shadow_of_death.jpg"
+  }
+ },
+ {
+  "id": "ph-008",
+  "type": "photo",
+  "prompt": "A brig sails on a glittering sea under a cloudy sky",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Gustave_Le_Gray_-_Brig_upon_the_Water_-_Google_Art_Project.jpg",
+  "year": 1856,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Gustave Le Gray's 1856 seascape combined separate negatives for sea and sky, a technical tour de force of early photography.",
+  "license": "Public domain",
+  "credit": "Gustave Le Gray",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Gustave_Le_Gray_-_Brig_upon_the_Water_-_Google_Art_Project.jpg"
+  }
+ },
+ {
+  "id": "ph-009",
+  "type": "photo",
+  "prompt": "A Japanese lord in formal dress sits for a daguerreotype portrait",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Daguerreotype_of_Shimazu_Nariakira.jpg",
+  "year": 1857,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Shiro Ichiki's 1857 daguerreotype of Shimazu Nariakira is the oldest surviving photograph taken in Japan.",
+  "license": "Public domain",
+  "credit": "Shiro Ichiki",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Daguerreotype_of_Shimazu_Nariakira.jpg"
+  }
+ },
+ {
+  "id": "ph-010",
+  "type": "photo",
+  "prompt": "A top-hatted engineer stands before massive ship-launching chains",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Robert_Howlett_%28Isambard_Kingdom_Brunel_Standing_Before_the_Launching_Chains_of_the_Great_Eastern%29%2C_The_Metropolitan_Museum_of_Art_-_restoration1.jpg",
+  "year": 1857,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Robert Howlett photographed Isambard Kingdom Brunel before the Great Eastern's launching chains in 1857, an icon of Victorian engineering.",
+  "license": "Public domain",
+  "credit": "Robert Howlett",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Robert_Howlett_%28Isambard_Kingdom_Brunel_Standing_Before_the_Launching_Chains_of_the_Great_Eastern%29%2C_The_Metropolitan_Museum_of_Art_-_restoration1.jpg"
+  }
+ },
+ {
+  "id": "ph-011",
+  "type": "photo",
+  "prompt": "A clean-shaven, gaunt politician poses in a formal studio portrait",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Abraham_Lincoln_1860.jpg",
+  "year": 1860,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Mathew Brady's studio portrait of Abraham Lincoln dates to 1860, the year Lincoln won the presidency.",
+  "license": "Public domain",
+  "credit": "Mathew Brady",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_1860.jpg"
+  }
+ },
+ {
+  "id": "ph-012",
+  "type": "photo",
+  "prompt": "A city seen from a balloon, streets and rooftops far below",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/1860_aerial_Boston_byJWBlack_BPL_5060829306.jpg",
+  "year": 1860,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "James Wallace Black took this aerial view of Boston from a tethered balloon in 1860, the oldest surviving aerial photograph in the United States.",
+  "license": "Public domain",
+  "credit": "James Wallace Black",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:1860_aerial_Boston_byJWBlack_BPL_5060829306.jpg"
+  }
+ },
+ {
+  "id": "ph-013",
+  "type": "photo",
+  "prompt": "A granite peak towers over a valley floor and river",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Cathedral_Rock_by_Carleton_Watkins%2C_1861.jpg",
+  "year": 1861,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Carleton Watkins photographed Cathedral Rock in Yosemite in 1861; his mammoth-plate views helped persuade Congress to protect the valley.",
+  "license": "Public domain",
+  "credit": "Carleton Watkins",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Cathedral_Rock_by_Carleton_Watkins%2C_1861.jpg"
+  }
+ },
+ {
+  "id": "ph-014",
+  "type": "photo",
+  "prompt": "Fallen soldiers lie in a field after a battle",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Bodies_on_the_battlefield_at_antietam.jpg",
+  "year": 1862,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Alexander Gardner's 1862 photographs of the dead at Antietam brought the reality of the Civil War home to the public.",
+  "license": "Public domain",
+  "credit": "Alexander Gardner",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Bodies_on_the_battlefield_at_antietam.jpg"
+  }
+ },
+ {
+  "id": "ph-015",
+  "type": "photo",
+  "prompt": "A seated man turns his scarred, whip-marked back to the camera",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Scourged_back_by_McPherson_%26_Oliver%2C_1863%2C_retouched.jpg",
+  "year": 1863,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "This 1863 portrait of Gordon, an escaped enslaved man, became a powerful abolitionist image during the Civil War.",
+  "license": "Public domain",
+  "credit": "McPherson & Oliver",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Scourged_back_by_McPherson_%26_Oliver%2C_1863%2C_retouched.jpg"
+  }
+ },
+ {
+  "id": "ph-016",
+  "type": "photo",
+  "prompt": "An elderly astronomer with wild white hair gazes past the camera",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Portrait_of_Sir_John_Herschel_by_Julia_Margaret_Cameron%2C_1867.jpg",
+  "year": 1867,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Julia Margaret Cameron's soft-focus 1867 portrait of Sir John Herschel is a landmark of photographic portraiture.",
+  "license": "Public domain",
+  "credit": "Julia Margaret Cameron",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_John_Herschel_by_Julia_Margaret_Cameron%2C_1867.jpg"
+  }
+ },
+ {
+  "id": "ph-017",
+  "type": "photo",
+  "prompt": "Two locomotive crews shake hands between their engines",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg",
+  "year": 1869,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Andrew J. Russell photographed the meeting of the Union Pacific and Central Pacific railroads at Promontory Summit, Utah, in 1869.",
+  "license": "Public domain",
+  "credit": "Andrew J. Russell",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg"
+  }
+ },
+ {
+  "id": "ph-018",
+  "type": "photo",
+  "prompt": "Ancient cliff dwellings sit in a vast sandstone canyon",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Ancient_Ruins_in_the_Ca%C3%B1on_de_Chelle%2C_N.M._by_Timothy_O%E2%80%99Sullivan%2C_1873.jpg",
+  "year": 1873,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Timothy O'Sullivan photographed the White House Ruin in Canyon de Chelly, Arizona, in 1873 during a government survey (the original survey title said 'N.M.').",
+  "license": "Public domain",
+  "credit": "Timothy O'Sullivan",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Ancient_Ruins_in_the_Ca%C3%B1on_de_Chelle%2C_N.M._by_Timothy_O%E2%80%99Sullivan%2C_1873.jpg"
+  }
+ },
+ {
+  "id": "ph-019",
+  "type": "photo",
+  "prompt": "A sequence of frames shows a galloping horse, all four hooves off the ground",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Eadweard_Muybridge-Sallie_Gardner_1878.jpg",
+  "year": 1878,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Eadweard Muybridge's 1878 motion studies settled the debate over whether a galloping horse ever leaves the ground entirely.",
+  "license": "Public domain",
+  "credit": "Eadweard Muybridge",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Eadweard_Muybridge-Sallie_Gardner_1878.jpg"
+  }
+ },
+ {
+  "id": "ph-020",
+  "type": "photo",
+  "prompt": "Boys splash and play in the water beside a harbour wall",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Water_Rats_by_Frank_Meadow_Sutcliffe%2C_1886%2C_printed_ca._1891.png",
+  "year": 1886,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Frank Meadow Sutcliffe's 1886 Water Rats captured everyday life in Whitby, England, and made his reputation.",
+  "license": "Public domain",
+  "credit": "Frank Meadow Sutcliffe",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Water_Rats_by_Frank_Meadow_Sutcliffe%2C_1886%2C_printed_ca._1891.png"
+  }
+ },
+ {
+  "id": "ph-021",
+  "type": "photo",
+  "prompt": "Men lounge in a narrow, squalid city alley",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bandits_Roost%2C_59_and_a_half_Mulberry_Street.jpg",
+  "year": 1888,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Jacob Riis photographed Bandit's Roost on Mulberry Street, New York, in 1888 for his exposé How the Other Half Lives.",
+  "license": "Public domain",
+  "credit": "Jacob Riis",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Bandits_Roost%2C_59_and_a_half_Mulberry_Street.jpg"
+  }
+ },
+ {
+  "id": "ph-022",
+  "type": "photo",
+  "prompt": "The bones of a hand, with a ring, glow against a dark background",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg",
+  "year": 1895,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Wilhelm Röntgen made this X-ray of his wife Anna Bertha's hand in 1895, days after discovering X-rays.",
+  "license": "Public domain",
+  "credit": "Wilhelm Röntgen",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg"
+  }
+ },
+ {
+  "id": "ph-023",
+  "type": "photo",
+  "prompt": "Street musicians perform for a small crowd on a Paris corner",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Eug%C3%A8ne_Atget%2C_Street_Musicians%2C_1898%E2%80%9399.jpg",
+  "year": 1898,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Eugène Atget documented old Paris street life in this 1898 photograph of street musicians.",
+  "license": "Public domain",
+  "credit": "Eugène Atget",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget%2C_Street_Musicians%2C_1898%E2%80%9399.jpg"
+  }
+ },
+ {
+  "id": "ph-024",
+  "type": "photo",
+  "prompt": "A lightning bolt strikes the top of a great iron tower at night",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg",
+  "year": 1902,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "This 1902 photograph caught lightning hitting the Eiffel Tower in Paris, an early triumph of night photography.",
+  "license": "Public domain",
+  "credit": "Unknown photographer",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg"
+  }
+ },
+ {
+  "id": "ph-025",
+  "type": "photo",
+  "prompt": "A frail biplane lifts off the sand as a man runs alongside",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/First_flight2.jpg",
+  "year": 1903,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "John T. Daniels photographed the Wright brothers' first powered flight at Kitty Hawk on 17 December 1903.",
+  "license": "Public domain",
+  "credit": "John T. Daniels",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+  }
+ },
+ {
+  "id": "ph-026",
+  "type": "photo",
+  "prompt": "A triangular skyscraper looms through mist above bare trees",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Steichen_flatiron.jpg",
+  "year": 1904,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Edward Steichen's 1904 Flatiron Building, printed in gum bichromate, is a masterpiece of Pictorialist photography.",
+  "license": "Public domain",
+  "credit": "Edward Steichen",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Steichen_flatiron.jpg"
+  }
+ },
+ {
+  "id": "ph-027",
+  "type": "photo",
+  "prompt": "Smoke rises over a ruined city street after an earthquake",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/San_francisco.fire.18.April.1906.jpg",
+  "year": 1906,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Arnold Genthe photographed San Francisco burning after the great earthquake of 18 April 1906.",
+  "license": "Public domain",
+  "credit": "Arnold Genthe",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:San_francisco.fire.18.April.1906.jpg"
+  }
+ },
+ {
+  "id": "ph-028",
+  "type": "photo",
+  "prompt": "Passengers crowd the decks of an ocean liner, divided by class",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Alfred_Stieglitz_-_The_Steerage_-_Google_Art_Project%2C_from_Getty.jpg",
+  "year": 1907,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Alfred Stieglitz took The Steerage aboard the Kaiser Wilhelm II in 1907; it became a founding image of modern photography.",
+  "license": "Public domain",
+  "credit": "Alfred Stieglitz",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Alfred_Stieglitz_-_The_Steerage_-_Google_Art_Project%2C_from_Getty.jpg"
+  }
+ },
+ {
+  "id": "ph-029",
+  "type": "photo",
+  "prompt": "A small girl stands among the machines of a cotton mill",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Child_laborer.jpg",
+  "year": 1908,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Lewis Hine photographed a young child laborer in a Carolina cotton mill in 1908 for the National Child Labor Committee.",
+  "license": "Public domain",
+  "credit": "Lewis Hine",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Child_laborer.jpg"
+  }
+ },
+ {
+  "id": "ph-030",
+  "type": "photo",
+  "prompt": "Soot-covered boys sit in rows above a coal breaker",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Breaker_Boys_1.jpg",
+  "year": 1911,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Lewis Hine's 1911 photograph of breaker boys in a Pennsylvania coal mine helped build the case against child labor.",
+  "license": "Public domain",
+  "credit": "Lewis Hine",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Breaker_Boys_1.jpg"
+  }
+ },
+ {
+  "id": "ph-031",
+  "type": "photo",
+  "prompt": "Explorers plant a flag in snow at the bottom of the world",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Taking_hold_of_the_camera_at_the_South_Pole%2C_14th_December%2C_1911_%2826544158928%29.jpg",
+  "year": 1911,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Roald Amundsen's party reached the South Pole on 14 December 1911, the first people to stand there.",
+  "license": "Public domain",
+  "credit": "Roald Amundsen's South Pole expedition",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Taking_hold_of_the_camera_at_the_South_Pole%2C_14th_December%2C_1911_%2826544158928%29.jpg"
+  }
+ },
+ {
+  "id": "ph-032",
+  "type": "photo",
+  "prompt": "Police carry away a struggling suffragette leader outside a palace",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Mrs_Emmeline_Pankhurst%2C_Leader_of_the_Women%27s_Suffragette_movement%2C_is_arrested_outside_Buckingham_Palace_while_trying_to_present_a_petition_to_King_George_V_in_May_1914._Q81486.jpg",
+  "year": 1914,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Emmeline Pankhurst was arrested outside Buckingham Palace in May 1914 while trying to present a petition to King George V.",
+  "license": "Public domain",
+  "credit": "Imperial War Museum",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Mrs_Emmeline_Pankhurst%2C_Leader_of_the_Women%27s_Suffragette_movement%2C_is_arrested_outside_Buckingham_Palace_while_trying_to_present_a_petition_to_King_George_V_in_May_1914._Q81486.jpg"
+  }
+ },
+ {
+  "id": "ph-033",
+  "type": "photo",
+  "prompt": "Soldiers crowd a muddy front-line trench",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Cheshire_Regiment_trench_Somme_1916.jpg",
+  "year": 1916,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "British troops of the Cheshire Regiment in a Somme trench in 1916, during the First World War's bloodiest battle.",
+  "license": "Public domain",
+  "credit": "Unknown official photographer",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg"
+  }
+ },
+ {
+  "id": "ph-034",
+  "type": "photo",
+  "prompt": "A mechanic in overalls wrenches on a huge steam pump",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Lewis_Hine_Power_house_mechanic_working_on_steam_pump.jpg",
+  "year": 1920,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Lewis Hine's 1920 Powerhouse Mechanic celebrated the dignity of industrial labor.",
+  "license": "Public domain",
+  "credit": "Lewis Hine",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Lewis_Hine_Power_house_mechanic_working_on_steam_pump.jpg"
+  }
+ },
+ {
+  "id": "ph-035",
+  "type": "photo",
+  "prompt": "A woman in a white headdress carries a gourd on her head",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Woman_of_Tehuantepec_-_Tina_Modotti%2C_Getty.jpg",
+  "year": 1929,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "Tina Modotti photographed a woman of Tehuantepec, Mexico, in 1929, merging modernist form with social documentary.",
+  "license": "Public domain",
+  "credit": "Tina Modotti",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Woman_of_Tehuantepec_-_Tina_Modotti%2C_Getty.jpg"
+  }
+ },
+ {
+  "id": "ph-036",
+  "type": "photo",
+  "prompt": "Workers eat lunch on a steel beam high above the city",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Lunch_atop_a_Skyscraper_-_Charles_Clyde_Ebbets.jpg",
+  "year": 1932,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Ironworkers lunch on a beam of the RCA Building in New York in 1932, in one of the most famous photographs ever made; attribution is disputed.",
+  "license": "Public domain",
+  "credit": "Attributed to Charles Clyde Ebbets",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Lunch_atop_a_Skyscraper_-_Charles_Clyde_Ebbets.jpg"
+  }
+ },
+ {
+  "id": "ph-037",
+  "type": "photo",
+  "prompt": "A cyclist balances a towering stack of noodle bowls on his shoulder",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Soba-Noodles-Deliveryman-Tokyo-1935.png",
+  "year": 1935,
+  "era": "Modern",
+  "difficulty": 3,
+  "blurb": "A Tokyo soba deliveryman photographed by the Mainichi Shimbun in 1935, when bicycle couriers carried stacks of bowls across the city.",
+  "license": "Public domain",
+  "credit": "Mainichi Shimbun",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Soba-Noodles-Deliveryman-Tokyo-1935.png"
+  }
+ },
+ {
+  "id": "ph-038",
+  "type": "photo",
+  "prompt": "A worried mother gazes into the distance, children leaning on her shoulders",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Lange-MigrantMother02.jpg",
+  "year": 1936,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Dorothea Lange's 1936 Migrant Mother, Florence Owens Thompson at Nipomo, California, became the face of the Great Depression.",
+  "license": "Public domain",
+  "credit": "Dorothea Lange",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg"
+  }
+ },
+ {
+  "id": "ph-039",
+  "type": "photo",
+  "prompt": "A wall of dust rolls over farmland on the plains",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Dust_bowl%2C_Texas_Panhandle%2C_TX_fsa.8b27276_edit.jpg",
+  "year": 1936,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "A Farm Security Administration photograph of a dust storm in the Texas Panhandle in 1936, at the height of the Dust Bowl.",
+  "license": "Public domain",
+  "credit": "Farm Security Administration",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Dust_bowl%2C_Texas_Panhandle%2C_TX_fsa.8b27276_edit.jpg"
+  }
+ },
+ {
+  "id": "ph-040",
+  "type": "photo",
+  "prompt": "A giant airship bursts into flames above a landing field",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Hindenburg_disaster.jpg",
+  "year": 1937,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Sam Shere photographed the Hindenburg disaster at Lakehurst, New Jersey, on 6 May 1937.",
+  "license": "Public domain",
+  "credit": "Sam Shere",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Hindenburg_disaster.jpg"
+  }
+ },
+ {
+  "id": "ph-041",
+  "type": "photo",
+  "prompt": "A baby sits crying amid the ruins of a bombed railway station",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bloody_Saturday%2C_Shanghai.jpg",
+  "year": 1937,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "H. S. Wong's 1937 Bloody Saturday, a baby in the wreckage of Shanghai's South Station, shocked the world during the Second Sino-Japanese War.",
+  "license": "Public domain",
+  "credit": "H. S. Wong",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Bloody_Saturday%2C_Shanghai.jpg"
+  }
+ },
+ {
+  "id": "ph-042",
+  "type": "photo",
+  "prompt": "A bombed bus leans against a terrace of houses in a ruined street",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/London_Blitz_9_September_1940.jpg",
+  "year": 1940,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "H. F. Davis photographed this bus in Mornington Crescent, London, on 9 September 1940, in the first days of the Blitz.",
+  "license": "Public domain",
+  "credit": "H. F. Davis",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:London_Blitz_9_September_1940.jpg"
+  }
+ },
+ {
+  "id": "ph-043",
+  "type": "photo",
+  "prompt": "A scowling wartime leader grips the arms of his chair",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sir_Winston_Churchill_-_19086236948.jpg",
+  "year": 1941,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Yousuf Karsh's 1941 portrait of Winston Churchill, taken after Karsh snatched away his cigar, defined Churchill's public image.",
+  "license": "Public domain",
+  "credit": "Yousuf Karsh",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948.jpg"
+  }
+ },
+ {
+  "id": "ph-044",
+  "type": "photo",
+  "prompt": "A Black cleaning woman stands with mop and broom before a flag",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Gordon_Parks_-_American_Gothic.jpg",
+  "year": 1942,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Gordon Parks made American Gothic in Washington, D.C., in 1942, his first photograph for the Farm Security Administration.",
+  "license": "Public domain",
+  "credit": "Gordon Parks",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Gordon_Parks_-_American_Gothic.jpg"
+  }
+ },
+ {
+  "id": "ph-045",
+  "type": "photo",
+  "prompt": "A small boy raises his hands as armed soldiers look on",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Stroop_Report_-_Warsaw_Ghetto_Uprising_06b.jpg",
+  "year": 1943,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "From the Stroop Report: a Jewish boy surrendering during the destruction of the Warsaw Ghetto in 1943.",
+  "license": "Public domain",
+  "credit": "Unknown photographer, Stroop Report",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Stroop_Report_-_Warsaw_Ghetto_Uprising_06b.jpg"
+  }
+ },
+ {
+  "id": "ph-046",
+  "type": "photo",
+  "prompt": "Troops wade ashore from a landing craft under fire",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+  "year": 1944,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Robert F. Sargent photographed U.S. troops landing at Omaha Beach, Normandy, on D-Day, 6 June 1944.",
+  "license": "Public domain",
+  "credit": "Robert F. Sargent, U.S. Coast Guard",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg"
+  }
+ },
+ {
+  "id": "ph-047",
+  "type": "photo",
+  "prompt": "Marines strain to raise a flagpole on a rocky summit",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Raising_the_Flag_on_Iwo_Jima%2C_larger_-_edit1.jpg",
+  "year": 1945,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Joe Rosenthal photographed the flag raising on Mount Suribachi, Iwo Jima, on 23 February 1945.",
+  "license": "Public domain",
+  "credit": "Joe Rosenthal",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Raising_the_Flag_on_Iwo_Jima%2C_larger_-_edit1.jpg"
+  }
+ },
+ {
+  "id": "ph-048",
+  "type": "photo",
+  "prompt": "A soldier raises a red flag above a ruined parliament building",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Raising_a_flag_over_the_Reichstag_-_Restoration.jpg",
+  "year": 1945,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Yevgeny Khaldei staged this raising of the Soviet flag over the Reichstag in Berlin on 2 May 1945.",
+  "license": "Public domain",
+  "credit": "Yevgeny Khaldei, TASS",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Raising_a_flag_over_the_Reichstag_-_Restoration.jpg"
+  }
+ },
+ {
+  "id": "ph-049",
+  "type": "photo",
+  "prompt": "A mushroom cloud rises over a coastal city",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Nagasakibomb.jpg",
+  "year": 1945,
+  "era": "Modern",
+  "difficulty": 2,
+  "blurb": "Charles Levy photographed the mushroom cloud over Nagasaki from a B-29 on 9 August 1945.",
+  "license": "Public domain",
+  "credit": "Charles Levy, U.S. military",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg"
+  }
+ },
+ {
+  "id": "ph-050",
+  "type": "photo",
+  "prompt": "A sailor dips and kisses a nurse in a crowded square",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Kissing_the_War_Goodbye.jpg",
+  "year": 1945,
+  "era": "Modern",
+  "difficulty": 1,
+  "blurb": "Victor Jorgensen's Navy photograph of the V-J Day kiss in Times Square, 14 August 1945.",
+  "license": "Public domain",
+  "credit": "Victor Jorgensen, U.S. Navy",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Kissing_the_War_Goodbye.jpg"
+  }
+ },
+ {
+  "id": "ph-051",
+  "type": "photo",
+  "prompt": "A towering column of water erupts from a lagoon full of ships",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Operation_Crossroads_Baker_%28wide%29.jpg",
+  "year": 1946,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The Baker underwater atomic test at Bikini Atoll, 25 July 1946, photographed by the U.S. military for Operation Crossroads.",
+  "license": "Public domain",
+  "credit": "U.S. Department of Defense",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Operation_Crossroads_Baker_%28wide%29.jpg"
+  }
+ },
+ {
+  "id": "ph-052",
+  "type": "photo",
+  "prompt": "An elderly physicist sticks his tongue out at the camera",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Albert_Einstein_sticks_his_tongue.jpg",
+  "year": 1951,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Arthur Sasse caught Albert Einstein sticking out his tongue on his 72nd birthday in 1951; Einstein loved the shot.",
+  "license": "Public domain",
+  "credit": "Arthur Sasse, International News Service",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_sticks_his_tongue.jpg"
+  }
+ },
+ {
+  "id": "ph-053",
+  "type": "photo",
+  "prompt": "A woman is fingerprinted by a deputy sheriff",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg",
+  "year": 1956,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Rosa Parks being fingerprinted in Montgomery, Alabama, on 22 February 1956, during the bus boycott.",
+  "license": "Public domain",
+  "credit": "Gene Herrick, Associated Press",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22%2C_1956%2C_during_the_Montgomery_bus_boycott.jpg"
+  }
+ },
+ {
+  "id": "ph-054",
+  "type": "photo",
+  "prompt": "A grainy scanned portrait of a baby, made of pixels",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/NBSFirstScanImageRestored.jpg",
+  "year": 1957,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "Russell Kirsch's team at the National Bureau of Standards made the first digital image scan, of Kirsch's son, in 1957.",
+  "license": "Public domain",
+  "credit": "Russell Kirsch, National Bureau of Standards",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:NBSFirstScanImageRestored.jpg"
+  }
+ },
+ {
+  "id": "ph-055",
+  "type": "photo",
+  "prompt": "A blurry crescent of Earth seen from orbit",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/First_satellite_photo_-_Explorer_VI.jpg",
+  "year": 1959,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "Explorer 6 transmitted the first satellite photograph of Earth in August 1959.",
+  "license": "Public domain",
+  "credit": "NASA",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:First_satellite_photo_-_Explorer_VI.jpg"
+  }
+ },
+ {
+  "id": "ph-056",
+  "type": "photo",
+  "prompt": "A beret-wearing revolutionary gazes into the distance",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg",
+  "year": 1960,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Alberto Korda's 1960 portrait of Che Guevara in Havana became the most reproduced photograph in history.",
+  "license": "Public domain",
+  "credit": "Alberto Korda",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg"
+  }
+ },
+ {
+  "id": "ph-057",
+  "type": "photo",
+  "prompt": "A Buddhist monk sits calmly as flames engulf him in a street",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Th%C3%ADch_Qu%E1%BA%A3ng_%C4%90%E1%BB%A9c_self-immolation.jpg",
+  "year": 1963,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Malcolm Browne photographed Thích Quảng Đức's self-immolation in Saigon on 11 June 1963, protesting the Diem regime.",
+  "license": "Public domain",
+  "credit": "Malcolm Browne, Associated Press",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Th%C3%ADch_Qu%E1%BA%A3ng_%C4%90%E1%BB%A9c_self-immolation.jpg"
+  }
+ },
+ {
+  "id": "ph-058",
+  "type": "photo",
+  "prompt": "A man takes the presidential oath aboard an airplane, widow beside him",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Lyndon_B._Johnson_taking_the_oath_of_office%2C_November_1963.jpg",
+  "year": 1963,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Cecil Stoughton photographed Lyndon B. Johnson taking the oath aboard Air Force One in Dallas on 22 November 1963.",
+  "license": "Public domain",
+  "credit": "Cecil Stoughton, White House",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson_taking_the_oath_of_office%2C_November_1963.jpg"
+  }
+ },
+ {
+  "id": "ph-059",
+  "type": "photo",
+  "prompt": "Earth rises above the grey horizon of the Moon",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg",
+  "year": 1968,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "William Anders photographed Earthrise from Apollo 8 on 24 December 1968, the first crewed mission to orbit the Moon.",
+  "license": "Public domain",
+  "credit": "William Anders, NASA",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg"
+  }
+ },
+ {
+  "id": "ph-060",
+  "type": "photo",
+  "prompt": "An astronaut stands on the lunar surface, reflected in his visor a colleague",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/A_Man_on_the_Moon%2C_AS11-40-5903.jpg",
+  "year": 1969,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "Neil Armstrong photographed Buzz Aldrin on the Moon during Apollo 11, 20 July 1969.",
+  "license": "Public domain",
+  "credit": "Neil Armstrong, NASA",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon%2C_AS11-40-5903.jpg"
+  }
+ },
+ {
+  "id": "ph-061",
+  "type": "photo",
+  "prompt": "A single bootprint pressed into grey lunar soil",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Buzz_Aldrin%27s_bootprint_on_the_Moon%2C_AS11-40-5877.jpg",
+  "year": 1969,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Buzz Aldrin photographed his own bootprint in the lunar soil during Apollo 11 in July 1969.",
+  "license": "Public domain",
+  "credit": "Buzz Aldrin, NASA",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Buzz_Aldrin%27s_bootprint_on_the_Moon%2C_AS11-40-5877.jpg"
+  }
+ },
+ {
+  "id": "ph-062",
+  "type": "photo",
+  "prompt": "A woman stands beside a stack of computer code printouts taller than she is",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Margaret_Hamilton.gif",
+  "year": 1969,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Margaret Hamilton beside the Apollo guidance software listings her MIT team produced, photographed in 1969.",
+  "license": "Public domain",
+  "credit": "Draper Laboratory",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton.gif"
+  }
+ },
+ {
+  "id": "ph-063",
+  "type": "photo",
+  "prompt": "A rock star in a cape shakes hands with a president in the Oval Office",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Elvis-nixon.jpg",
+  "year": 1970,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Oliver F. Atkins photographed Elvis Presley's famous White House meeting with Richard Nixon in December 1970.",
+  "license": "Public domain",
+  "credit": "Oliver F. Atkins, White House",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Elvis-nixon.jpg"
+  }
+ },
+ {
+  "id": "ph-064",
+  "type": "photo",
+  "prompt": "An American president shakes hands with China's chairman",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/President_Richard_Nixon_and_Mao_Zedong.jpg",
+  "year": 1972,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Richard Nixon meets Mao Zedong in Beijing in February 1972, opening relations between the United States and China.",
+  "license": "Public domain",
+  "credit": "White House photographer",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_and_Mao_Zedong.jpg"
+  }
+ },
+ {
+  "id": "ph-065",
+  "type": "photo",
+  "prompt": "The whole Earth, blue and swirling, against black space",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/The_Blue_Marble_%28remastered%29.jpg",
+  "year": 1972,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "The Blue Marble, photographed by the Apollo 17 crew on 7 December 1972 on the way to the Moon.",
+  "license": "Public domain",
+  "credit": "NASA, Apollo 17 crew",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble_%28remastered%29.jpg"
+  }
+ },
+ {
+  "id": "ph-066",
+  "type": "photo",
+  "prompt": "A rusty, rock-strewn plain under a butterscotch sky",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/PIA00563-Viking1-FirstColorImage-19760721.jpg",
+  "year": 1976,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "Viking 1 sent the first color photograph from the surface of Mars in July 1976.",
+  "license": "Public domain",
+  "credit": "NASA",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:PIA00563-Viking1-FirstColorImage-19760721.jpg"
+  }
+ },
+ {
+  "id": "ph-067",
+  "type": "photo",
+  "prompt": "A space shuttle breaks apart in a forked plume of smoke",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Challenger_explosion.jpg",
+  "year": 1986,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The Space Shuttle Challenger broke apart 73 seconds after launch on 28 January 1986, killing all seven crew.",
+  "license": "Public domain",
+  "credit": "NASA, Kennedy Space Center",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Challenger_explosion.jpg"
+  }
+ },
+ {
+  "id": "ph-068",
+  "type": "photo",
+  "prompt": "Crowds stand atop a graffiti-covered wall by a great gate",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Berlin_Wall_Collapse_%28cropped%29.jpg",
+  "year": 1989,
+  "era": "Contemporary",
+  "difficulty": 1,
+  "blurb": "People atop the Berlin Wall near the Brandenburg Gate as it fell in November 1989, photographed by Sue Ream.",
+  "license": "CC BY",
+  "credit": "Sue Ream (cropped)",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_Collapse_%28cropped%29.jpg"
+  }
+ },
+ {
+  "id": "ph-069",
+  "type": "photo",
+  "prompt": "A tiny pale speck hangs in a band of scattered light",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/PaleBlueDot.jpg",
+  "year": 1990,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "Voyager 1's Pale Blue Dot, Earth seen from about 6 billion kilometres away on 14 February 1990.",
+  "license": "Public domain",
+  "credit": "NASA, Voyager 1",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:PaleBlueDot.jpg"
+  }
+ },
+ {
+  "id": "ph-070",
+  "type": "photo",
+  "prompt": "Towering pillars of gas and dust rise in a star-forming nebula",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Eagle_nebula_pillars.jpg",
+  "year": 1995,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The Hubble Space Telescope's Pillars of Creation in the Eagle Nebula, imaged in 1995.",
+  "license": "Public domain",
+  "credit": "NASA, ESA, STScI",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Eagle_nebula_pillars.jpg"
+  }
+ },
+ {
+  "id": "ph-071",
+  "type": "photo",
+  "prompt": "Smoke pours from a damaged wedge of a vast five-sided building",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Aerial_view_of_the_Pentagon_during_rescue_operations_post-September_11_attack.JPEG",
+  "year": 2001,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "An aerial view of the Pentagon during rescue operations after the 11 September 2001 attack.",
+  "license": "Public domain",
+  "credit": "U.S. Department of Defense",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Pentagon_during_rescue_operations_post-September_11_attack.JPEG"
+  }
+ },
+ {
+  "id": "ph-072",
+  "type": "photo",
+  "prompt": "A young boy reaches up to touch the president's hair",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Boy_feeling_Barack_Obama%27s_hair.jpg",
+  "year": 2009,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Pete Souza photographed Jacob Philadelphia touching Barack Obama's hair in the Oval Office in 2009.",
+  "license": "Public domain",
+  "credit": "Pete Souza, White House",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Boy_feeling_Barack_Obama%27s_hair.jpg"
+  }
+ },
+ {
+  "id": "ph-073",
+  "type": "photo",
+  "prompt": "A city skyline glows red under a dust-choked dawn sky",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Red_Storm_Rising_Sydney_Dust_Storm-_23_September_2009.jpg",
+  "year": 2009,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Nico Nelson photographed Sydney under red skies during the great Australian dust storm of 23 September 2009.",
+  "license": "CC BY",
+  "credit": "Nico Nelson",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Red_Storm_Rising_Sydney_Dust_Storm-_23_September_2009.jpg"
+  }
+ },
+ {
+  "id": "ph-074",
+  "type": "photo",
+  "prompt": "Officials watch tensely from a cramped situation room",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Obama_and_Biden_await_updates_on_bin_Laden.jpg",
+  "year": 2011,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Pete Souza's photograph of Barack Obama and his team watching the bin Laden raid unfold in May 2011.",
+  "license": "Public domain",
+  "credit": "Pete Souza, White House",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Obama_and_Biden_await_updates_on_bin_Laden.jpg"
+  }
+ },
+ {
+  "id": "ph-075",
+  "type": "photo",
+  "prompt": "A space station with vast solar arrays floats above Earth's clouds",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/STS-135_final_flyaround_of_ISS_1.jpg",
+  "year": 2011,
+  "era": "Contemporary",
+  "difficulty": 3,
+  "blurb": "The International Space Station photographed from the shuttle Atlantis during the final shuttle mission in July 2011.",
+  "license": "Public domain",
+  "credit": "NASA",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:STS-135_final_flyaround_of_ISS_1.jpg"
+  }
+ },
+ {
+  "id": "ph-076",
+  "type": "photo",
+  "prompt": "A dwarf planet with a bright heart-shaped plain fills the frame",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Pluto_in_True_Color_-_High-Res.jpg",
+  "year": 2015,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "New Horizons imaged Pluto's heart, Sputnik Planitia, during its flyby on 14 July 2015.",
+  "license": "Public domain",
+  "credit": "NASA, Johns Hopkins APL, Southwest Research Institute",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg"
+  }
+ },
+ {
+  "id": "ph-077",
+  "type": "photo",
+  "prompt": "A glowing orange ring surrounds a dark centre in deep space",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Black_hole_-_Messier_87.jpg",
+  "year": 2019,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The Event Horizon Telescope's first image of a black hole, M87*, released in April 2019 from 2017 observations.",
+  "license": "CC BY 4.0",
+  "credit": "Event Horizon Telescope Collaboration",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg"
+  }
+ },
+ {
+  "id": "ph-078",
+  "type": "photo",
+  "prompt": "A lone soldier boards a transport plane at night through green night vision",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Last_American_Soldier_leaves_Afghanistan.jpg",
+  "year": 2021,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Maj. Gen. Chris Donahue, the last American soldier to leave Afghanistan, boards a C-17 in Kabul in August 2021.",
+  "license": "Public domain",
+  "credit": "Alexander Burnett, U.S. Army",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Last_American_Soldier_leaves_Afghanistan.jpg"
+  }
+ },
+ {
+  "id": "ph-079",
+  "type": "photo",
+  "prompt": "Rust-red pillars of gas and dust sparkle with newborn stars",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Webb_Takes_a_Stunning%2C_Star-Filled_Portrait_of_the_Pillars_of_Creation_%28Cropped%29_%28weic2216a%29.jpeg",
+  "year": 2022,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "The James Webb Space Telescope's near-infrared view of the Pillars of Creation, released in October 2022.",
+  "license": "CC BY 4.0",
+  "credit": "NASA, ESA, CSA, STScI, J. DePasquale, A. Koekemoer, A. Pagan (STScI) (cropped)",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Webb_Takes_a_Stunning%2C_Star-Filled_Portrait_of_the_Pillars_of_Creation_%28Cropped%29_%28weic2216a%29.jpeg"
+  }
+ },
+ {
+  "id": "ph-080",
+  "type": "photo",
+  "prompt": "A collapsed bridge span drapes over a container ship in a harbour",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Wreckage_from_Key_Bridge_Collapse_%28240326-A-SE916-9511%29.jpg",
+  "year": 2024,
+  "era": "Contemporary",
+  "difficulty": 2,
+  "blurb": "Wreckage of Baltimore's Francis Scott Key Bridge after a container ship struck it on 26 March 2024.",
+  "license": "Public domain",
+  "credit": "David Adams, U.S. Army Corps of Engineers",
+  "source": {
+   "name": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Wreckage_from_Key_Bridge_Collapse_%28240326-A-SE916-9511%29.jpg"
+  }
+ }
+]
