@@ -329,7 +329,10 @@
     'loading', 'screen-home', 'screen-game', 'screen-results',
     'home-heading', 'game-heading', 'results-heading',
     'btn-play-daily', 'daily-state-note', 'stats-line',
-    'practice-era', 'practice-type', 'btn-play-practice', 'practice-note',
+    'practice-era', 'mode-all', 'mode-photo', 'mode-event', 'mode-quote',
+    'btn-play-practice', 'practice-note',
+    'timeline', 'timeline-ticks', 'btn-zoom-in', 'btn-zoom-out',
+    'btn-zoom-reset', 'zoom-label',
     'progress-label', 'progress-track', 'progress-score',
     'item-type', 'item-era', 'item-media', 'item-image', 'item-image-fallback', 'item-credit',
     'item-quote', 'item-quote-text', 'item-prompt', 'item-attribution',
@@ -350,6 +353,8 @@
     stats: defaultStats(),
     session: null,       /* active or just-finished set */
     guessYear: DEFAULT_GUESS,
+    practiceMode: 'all', /* 'all' | 'photo' | 'event' | 'quote' */
+    zoomWindow: null,    /* null = full overview; else {lo, hi} coords */
     bannerAction: null,
     countdownTimer: null
   };
@@ -559,6 +564,24 @@
     enterGame();
   }
 
+  var PRACTICE_MODES = ['all', 'photo', 'event', 'quote'];
+  var MODE_LABELS = {
+    all: 'Mixed', photo: 'Pictures only', event: 'Events only', quote: 'Quotes only'
+  };
+
+  function setPracticeMode(mode) {
+    if (PRACTICE_MODES.indexOf(mode) === -1) mode = 'all';
+    state.practiceMode = mode;
+    PRACTICE_MODES.forEach(function (m) {
+      var btn = el['mode-' + m];
+      if (!btn) return;
+      var active = m === mode;
+      btn.className = 'mode-btn' + (active ? ' is-active' : '');
+      btn.setAttribute('aria-checked', active ? 'true' : 'false');
+    });
+    lsSet('dustline.v1.practiceMode', mode);
+  }
+
   function startPractice(filter) {
     var existing = storedPractice();
     if (existing && !filter) {
@@ -568,13 +591,16 @@
     }
     filter = filter || {
       era: el['practice-era'].value,
-      type: el['practice-type'].value
+      type: state.practiceMode
     };
     var seed = Math.floor(Math.random() * 2147483647);
     var items = logicDrawPractice(state.library, filter, seed);
     if (!items || items.length < SET_SIZE) {
       el['practice-note'].textContent =
-        'That shelf holds fewer than five cards. Widen the era or type and deal again.';
+        'That shelf holds fewer than five cards (' +
+        (MODE_LABELS[filter.type] || 'Mixed') +
+        (filter.era && filter.era !== 'all' ? ', that era' : '') +
+        '). Widen the era or pick another mode and deal again.';
       el['practice-note'].dataset.keep = '1';
       renderHome();
       return;
@@ -603,7 +629,10 @@
     var item = currentItem();
 
     el['progress-label'].textContent =
-      (s.mode === 'practice' ? 'Practice · ' : '') +
+      (s.mode === 'practice'
+        ? 'Practice' + (s.filter && s.filter.type && s.filter.type !== 'all'
+            ? ' · ' + MODE_LABELS[s.filter.type] : '') + ' · '
+        : '') +
       'Card ' + (s.index + 1) + ' of ' + s.items.length;
     el['progress-score'].textContent =
       s.guesses.length ? formatPoints(sessionTotal(s)) + ' pts' : '';
@@ -664,26 +693,143 @@
     } else {
       el['reveal-panel'].hidden = true;
       el['guess-panel'].hidden = false;
+      state.zoomWindow = null; /* every card starts on the full timeline */
       setGuess(DEFAULT_GUESS);
     }
     announce('Card ' + (s.index + 1) + ' of ' + s.items.length + ': ' + typeLabel(item.type) + '.');
   }
 
-  /* ---------- Guess input ---------- */
+  /* ---------- Guess input & timeline zoom ----------
+     Two levels: overview (non-linear SEGMENTS scale, full range) and a
+     linear zoom window {lo, hi} in astronomical coords, owned by the
+     pure math in game-logic.js. Gestures: pinch (touch), scroll wheel
+     and double-click (desktop), +/- buttons, keyboard +/-, drag the
+     tick strip to pan a zoomed window. The selected year is always
+     kept inside the window. */
+
+  function zoomFns() {
+    if (!Logic || typeof Logic.zoomWindowBy !== 'function') return null;
+    return Logic;
+  }
+
+  function sliderPosForYear(year) {
+    if (state.zoomWindow && zoomFns()) {
+      return Math.round(1000 * Logic.windowFractionForYear(state.zoomWindow, year));
+    }
+    return yearToSlider(year);
+  }
+
+  function yearForSliderPos(pos) {
+    if (state.zoomWindow && zoomFns()) {
+      return Logic.windowYearAt(state.zoomWindow, pos / 1000);
+    }
+    return sliderToYear(pos);
+  }
+
+  function renderZoom() {
+    var w = state.zoomWindow;
+    var zoomed = !!w;
+    el['timeline'].className = 'timeline' + (zoomed ? ' is-zoomed' : '');
+    el['btn-zoom-out'].disabled = !zoomed;
+    el['btn-zoom-in'].disabled =
+      zoomed && (w.hi - w.lo) <= (Logic.TIMELINE_MIN_SPAN || 10) + 0.5;
+    el['btn-zoom-reset'].hidden = !zoomed;
+    if (!zoomed) {
+      el['zoom-label'].textContent = 'Full timeline · pinch or scroll to zoom in';
+    } else {
+      el['zoom-label'].textContent =
+        formatYear(Logic.coordToYear(w.lo)) + ' – ' + formatYear(Logic.coordToYear(w.hi)) +
+        ' · drag labels to pan';
+    }
+    renderTicks();
+  }
+
+  function renderTicks() {
+    var ticks = el['timeline-ticks'];
+    ticks.replaceChildren();
+    var labels = [];
+    if (!state.zoomWindow) {
+      labels = [
+        { left: 0, text: '3000 BCE' },
+        { left: 40, text: '1 CE' },
+        { left: 60, text: '1500' },
+        { left: 100, text: '2026' }
+      ];
+    } else if (zoomFns()) {
+      var w = state.zoomWindow;
+      var step = Logic.tickStepForSpan(w.hi - w.lo);
+      var first = Math.ceil(w.lo / step) * step;
+      for (var c = first; c <= w.hi; c += step) {
+        var year = Logic.coordToYear(c);
+        labels.push({
+          left: 100 * Logic.windowFractionForYear(w, year),
+          text: formatYear(year).replace(' CE', '')
+        });
+      }
+      /* Always label both window bounds. */
+      var loYear = Logic.coordToYear(w.lo);
+      var hiYear = Logic.coordToYear(w.hi);
+      if (!labels.length || labels[0].left > 4) {
+        labels.unshift({ left: 0, text: formatYear(loYear).replace(' CE', '') });
+      }
+      if (labels[labels.length - 1].left < 96) {
+        labels.push({ left: 100, text: formatYear(hiYear).replace(' CE', '') });
+      }
+    }
+    labels.forEach(function (label) {
+      var span = document.createElement('span');
+      span.style.left = label.left + '%';
+      span.textContent = label.text;
+      ticks.appendChild(span);
+    });
+  }
+
+  function setZoomWindow(window) {
+    state.zoomWindow = window;
+    if (window && zoomFns() && !Logic.windowContainsYear(window, state.guessYear)) {
+      state.zoomWindow = Logic.ensureYearVisible(window, state.guessYear);
+    }
+    renderZoom();
+    /* Reposition the thumb for the (unchanged) selected year. */
+    el['guess-slider'].value = sliderPosForYear(state.guessYear);
+  }
+
+  function zoomStep(direction) {
+    if (!zoomFns()) return;
+    var span = state.zoomWindow
+      ? state.zoomWindow.hi - state.zoomWindow.lo
+      : Logic.TIMELINE_FULL_SPAN;
+    var next = Logic.steppedZoomSpan(span, direction);
+    if (next === null) { setZoomWindow(null); return; }
+    setZoomWindow(Logic.zoomWindow(state.guessYear, next));
+  }
+
+  function zoomBy(factor, anchorYear) {
+    if (!zoomFns()) return;
+    var next = Logic.zoomWindowBy(state.zoomWindow, anchorYear, factor);
+    if (next.hi - next.lo >= Logic.TIMELINE_FULL_SPAN - 0.5) next = null;
+    setZoomWindow(next);
+  }
 
   function setGuess(year, source) {
     state.guessYear = clampYear(year);
     var y = state.guessYear;
+    /* Typing a year outside the zoom window slides the window to it. */
+    if (state.zoomWindow && zoomFns() &&
+        !Logic.windowContainsYear(state.zoomWindow, y)) {
+      state.zoomWindow = Logic.ensureYearVisible(state.zoomWindow, y);
+    }
     el['guess-display'].textContent = formatYear(y);
-    el['guess-slider'].value = yearToSlider(y);
+    el['guess-slider'].value = sliderPosForYear(y);
     el['guess-slider'].setAttribute('aria-valuetext', formatYear(y));
     if (source !== 'number') el['guess-year'].value = Math.abs(y);
     el['guess-era'].value = y < 0 ? 'BCE' : 'CE';
     el['guess-year'].max = y < 0 ? -MIN_YEAR : MAX_YEAR;
+    renderZoom();
   }
 
   function onSlider() {
-    setGuess(sliderToYear(Number(el['guess-slider'].value)), 'slider');
+    setGuess(yearForSliderPos(Number(el['guess-slider'].value)), 'slider');
   }
 
   function onYearInput() {
@@ -940,6 +1086,117 @@
     } catch (e) { return false; }
   }
 
+  /* ---------- Timeline gestures ----------
+     Pointer events on the timeline container. One pointer on the
+     slider itself is the native range drag (untouched). Two pointers
+     = pinch zoom around the midpoint year. One pointer dragging the
+     tick strip (below the slider) pans a zoomed window. Wheel zooms
+     around the year under the cursor. All handlers preventDefault
+     only on the timeline, so the rest of the page scrolls normally. */
+
+  function timelineFraction(event) {
+    var rect = el['timeline'].getBoundingClientRect
+      ? el['timeline'].getBoundingClientRect() : null;
+    if (!rect || !rect.width) return 0.5;
+    var f = (event.clientX - rect.left) / rect.width;
+    return Math.max(0, Math.min(1, f));
+  }
+
+  function yearAtFraction(fraction) {
+    return yearForSliderPos(fraction * 1000);
+  }
+
+  function wireTimelineGestures() {
+    var timeline = el['timeline'];
+    var pointers = {}; /* pointerId -> {x, y} */
+    var pinch = null;  /* {startDist, startWindow, anchorYear, startMidX} */
+    var pan = null;    /* {startX, startWindow} */
+
+    function pointerList() {
+      return Object.keys(pointers).map(function (k) { return pointers[k]; });
+    }
+
+    timeline.addEventListener('pointerdown', function (event) {
+      pointers[event.pointerId] = { x: event.clientX, y: event.clientY };
+      var list = pointerList();
+      if (list.length === 2) {
+        var dx = list[0].x - list[1].x;
+        var dy = list[0].y - list[1].y;
+        pinch = {
+          startDist: Math.max(1, Math.sqrt(dx * dx + dy * dy)),
+          startWindow: state.zoomWindow,
+          anchorYear: yearAtFraction(timelineFraction(event)),
+          startGuess: state.guessYear
+        };
+        pan = null;
+        if (event.preventDefault) event.preventDefault();
+      } else if (list.length === 1 && state.zoomWindow &&
+                 event.target === el['timeline-ticks']) {
+        pan = { startX: event.clientX, startWindow: state.zoomWindow };
+      }
+    });
+
+    timeline.addEventListener('pointermove', function (event) {
+      if (!pointers[event.pointerId]) return;
+      pointers[event.pointerId] = { x: event.clientX, y: event.clientY };
+      var list = pointerList();
+      if (pinch && list.length === 2) {
+        if (event.preventDefault) event.preventDefault();
+        var dx = list[0].x - list[1].x;
+        var dy = list[0].y - list[1].y;
+        var dist = Math.max(1, Math.sqrt(dx * dx + dy * dy));
+        /* Zoom from the pinch-start window each move: no accumulation
+           error, no jumpiness. Selected year itself does not move. */
+        var next = Logic.zoomWindowBy(
+          pinch.startWindow, pinch.anchorYear, dist / pinch.startDist);
+        if (next.hi - next.lo >= Logic.TIMELINE_FULL_SPAN - 0.5) next = null;
+        state.guessYear = pinch.startGuess;
+        setZoomWindow(next);
+        el['guess-display'].textContent = formatYear(state.guessYear);
+        el['guess-year'].value = Math.abs(state.guessYear);
+        el['guess-era'].value = state.guessYear < 0 ? 'BCE' : 'CE';
+      } else if (pan && list.length === 1) {
+        if (event.preventDefault) event.preventDefault();
+        var rect = timeline.getBoundingClientRect
+          ? timeline.getBoundingClientRect() : null;
+        if (!rect || !rect.width) return;
+        var span = pan.startWindow.hi - pan.startWindow.lo;
+        var deltaYears = -(event.clientX - pan.startX) / rect.width * span;
+        setZoomWindow(Logic.panWindow(pan.startWindow, deltaYears));
+      }
+    });
+
+    function endPointer(event) {
+      delete pointers[event.pointerId];
+      if (pointerList().length < 2) pinch = null;
+      if (pointerList().length === 0) pan = null;
+    }
+    timeline.addEventListener('pointerup', endPointer);
+    timeline.addEventListener('pointercancel', endPointer);
+
+    timeline.addEventListener('wheel', function (event) {
+      if (!zoomFns()) return;
+      if (event.preventDefault) event.preventDefault();
+      var factor = Math.exp(-(event.deltaY || 0) * 0.0016);
+      zoomBy(factor, yearAtFraction(timelineFraction(event)));
+    }, { passive: false });
+
+    timeline.addEventListener('dblclick', function (event) {
+      if (event.preventDefault) event.preventDefault();
+      zoomStep(1);
+    });
+
+    el['guess-slider'].addEventListener('keydown', function (event) {
+      if (event.key === '+' || event.key === '=') {
+        event.preventDefault(); zoomStep(1);
+      } else if (event.key === '-' || event.key === '_') {
+        event.preventDefault(); zoomStep(-1);
+      } else if (event.key === '0') {
+        event.preventDefault(); setZoomWindow(null);
+      }
+    });
+  }
+
   /* ---------- Wiring & boot ---------- */
 
   function wire() {
@@ -947,7 +1204,16 @@
       if (state.bannerAction) state.bannerAction();
     });
     el['btn-play-daily'].addEventListener('click', startDaily);
+    PRACTICE_MODES.forEach(function (mode) {
+      el['mode-' + mode].addEventListener('click', function () {
+        setPracticeMode(mode);
+      });
+    });
     el['btn-play-practice'].addEventListener('click', function () { startPractice(null); });
+    el['btn-zoom-in'].addEventListener('click', function () { zoomStep(1); });
+    el['btn-zoom-out'].addEventListener('click', function () { zoomStep(-1); });
+    el['btn-zoom-reset'].addEventListener('click', function () { setZoomWindow(null); });
+    wireTimelineGestures();
     el['guess-slider'].addEventListener('input', onSlider);
     el['guess-year'].addEventListener('input', onYearInput);
     el['guess-year'].addEventListener('change', onYearCommit);
@@ -999,6 +1265,7 @@
   function boot() {
     IDS.forEach(function (id) { el[id] = document.getElementById(id); });
     if (!wired) { wire(); wired = true; }
+    setPracticeMode(lsGet('dustline.v1.practiceMode') || 'all');
 
     if (!Logic) {
       el['loading'].hidden = true;
@@ -1053,6 +1320,10 @@
     yearToSlider: yearToSlider,
     clampYear: clampYear,
     msUntilMidnightET: msUntilMidnightET,
+    setPracticeMode: setPracticeMode,
+    setGuess: setGuess,
+    zoomStep: zoomStep,
+    setZoomWindow: setZoomWindow,
     _state: state
   };
 

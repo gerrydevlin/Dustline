@@ -9,12 +9,17 @@ Plain HTML/CSS/JS, no build step. Hosted on GitHub Pages.
 
 - Each day brings the same five cards for everyone, until midnight Eastern.
 - Read the card, then slide along the timeline or type a year (BCE or CE)
-  and confirm. One guess per card; confirming locks it.
+  and confirm. One guess per card; confirming locks it. Pinch the
+  timeline (or scroll over it, double-click, or use the + button) to
+  zoom into a stretch of years — down to a single decade — for fine
+  tuning; drag the year labels to pan a zoomed window, Reset to zoom out.
 - Closer years earn more — up to 1,000 points a card, 5,000 for the set.
   The reveal tells you the correct year, how far off you were, and the
   story behind the card, with its source.
-- Finish the daily to keep your streak. Practice sets are unlimited,
-  can be filtered by era and card type, and never affect your streak.
+- Finish the daily to keep your streak. Practice sets are unlimited
+  and never affect your streak: pick a play mode (Mixed, Pictures,
+  Events, or Quotes) and optionally an era. Practice always leaves
+  out today's five daily cards. The daily itself always stays mixed.
 
 Daily #1 is **December 16, 2026**; the set rolls over at midnight
 America/New_York. Each daily mixes events, photographs, and quotations
@@ -26,8 +31,8 @@ America/New_York. Each daily mixes events, photographs, and quotations
 
 Exact year = 1,000. Points decay exponentially with years missed, but
 the decay scale grows with the card's age — being 50 years off on a
-1200 BCE card (593 points) is a much better guess than 50 years off on
-a year-2000 card (21 points). Harder cards decay slightly slower.
+1200 BCE card (681 points) is a much better guess than 50 years off on
+a year-2000 card (85 points). Harder cards decay slightly slower.
 Formula and worked examples: [docs/scoring.md](docs/scoring.md).
 
 ## The archive

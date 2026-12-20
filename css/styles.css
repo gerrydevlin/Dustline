@@ -211,7 +211,8 @@ body {
 .btn-large { width: 100%; font-size: 1.15rem; padding: 0.85rem 1.3rem; }
 
 .field { display: flex; flex-direction: column; gap: 0.3rem; }
-.field label {
+.field label,
+.field-label {
   font-family: var(--font-mono);
   font-size: 0.72rem;
   font-weight: 700;
@@ -234,9 +235,38 @@ body {
 
 .practice-controls {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 0.8rem;
   margin: 0.9rem 0 1rem;
+}
+
+/* Practice play-mode picker: Mixed / Pictures / Events / Quotes. */
+.mode-picker {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.45rem;
+  margin-top: 0.15rem;
+}
+.mode-btn {
+  appearance: none;
+  font-family: var(--font-body);
+  font-size: 0.98rem;
+  font-weight: 600;
+  min-height: 48px;
+  padding: 0.55rem 0.25rem;
+  border-radius: var(--radius);
+  border: 1.5px solid var(--ink-soft);
+  background: #fdf9ec;
+  color: var(--ink);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.mode-btn:active { transform: translateY(1px); }
+.mode-btn.is-active {
+  background: var(--oxblood);
+  border-color: var(--oxblood-deep);
+  color: #fdf6e3;
+  box-shadow: 0 2px 0 var(--oxblood-deep);
 }
 
 /* ---------- Home ---------- */
@@ -374,7 +404,13 @@ body {
   color: var(--oxblood-deep);
 }
 
-.timeline { margin: 0.4rem 0 0.2rem; }
+.timeline {
+  margin: 0.4rem 0 0.2rem;
+  /* Pinch/drag gestures on the timeline belong to the timeline, not
+     page scroll or browser zoom. Scrolling still works everywhere
+     else on the page. */
+  touch-action: none;
+}
 .timeline input[type="range"] {
   -webkit-appearance: none;
   appearance: none;
@@ -431,6 +467,38 @@ body {
 .timeline-ticks span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
 .timeline-ticks span:first-child { transform: none; }
 .timeline-ticks span:last-child { transform: translateX(-100%); }
+.timeline.is-zoomed .timeline-ticks { cursor: grab; }
+.timeline.is-zoomed .timeline-ticks:active { cursor: grabbing; }
+
+/* Timeline zoom controls */
+.zoom-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0.35rem 0 0.1rem;
+}
+.btn-zoom {
+  flex: 0 0 auto;
+  width: 48px;
+  min-height: 48px;
+  padding: 0;
+  font-size: 1.35rem;
+  line-height: 1;
+  background: var(--vellum-deep);
+}
+.btn-zoom:hover:not([disabled]) { background: var(--rule); }
+.zoom-label {
+  flex: 1;
+  margin: 0;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+.btn-zoom-reset {
+  flex: 0 0 auto;
+  min-height: 48px;
+}
 
 .guess-inputs {
   display: grid;

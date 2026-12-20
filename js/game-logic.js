@@ -67,10 +67,10 @@
  * SCORING (summary; full rationale + worked examples in docs/scoring.md):
  *   err   = |coord(guess) - coord(actual)|   (coord handles BCE / no year 0)
  *   age   = max(25, 2026 - coord(actual))
- *   T     = min(150, 4 + 1.8 * sqrt(age)) * difficultyFactor
- *   score = min(1000, round(950 * exp(-err / T) + 50 * exp(-err / 2)))
+ *   T     = min(170, 8 + 2.5 * sqrt(age)) * difficultyFactor
+ *   score = min(1000, round(950 * exp(-err / T) + 50 * exp(-err / 5)))
  *   The second term is the bullseye bonus: up to +50 for an exact year,
- *   decaying over a 2-year scale. Exact = 1000, per-item max 1000,
+ *   decaying over a 5-year scale. Exact = 1000, per-item max 1000,
  *   daily max 5000.
  */
 (function (global) {
@@ -755,6 +755,125 @@
   }
 
   /* ------------------------------------------------------------------ */
+  /* Timeline zoom windows (pure math for the guess slider)              */
+  /*                                                                     */
+  /* The slider has two levels. Overview: the full -3000..2026 range    */
+  /* on a non-linear scale (frontend-owned). Zoomed: a linear window    */
+  /* of years [lo, hi] in astronomical coordinates (see yearCoord),     */
+  /* so 1 BCE = 0 and there is no year-0 gap inside a window. Windows   */
+  /* are plain {lo, hi} objects; every function returns a fresh,        */
+  /* clamped window and never mutates its input.                        */
+  /* ------------------------------------------------------------------ */
+
+  var TIMELINE_MIN_YEAR = -3000;
+  var TIMELINE_MAX_YEAR = 2026;
+  var TIMELINE_MIN_COORD = -2999; // yearCoord(-3000)
+  var TIMELINE_MAX_COORD = 2026;
+  var TIMELINE_FULL_SPAN = TIMELINE_MAX_COORD - TIMELINE_MIN_COORD; // 5025
+  var TIMELINE_MIN_SPAN = 10; // tightest zoom: a decade on screen
+  // Button/keyboard zoom steps, widest to tightest. Pinch/wheel zoom
+  // is continuous between these; the steps are just resting places.
+  var TIMELINE_ZOOM_SPANS = [2000, 1000, 500, 200, 100, 50, 20, 10];
+
+  function coordToYear(coord) {
+    var c = Math.round(coord);
+    c = Math.max(TIMELINE_MIN_COORD, Math.min(TIMELINE_MAX_COORD, c));
+    return c >= 1 ? c : c - 1; // coord 0 -> 1 BCE (-1); never year 0
+  }
+
+  // Clamp a window into the timeline, preserving its span by shifting
+  // (not squashing) where possible, so panning/zooming at the edges
+  // slides along the boundary instead of distorting the scale.
+  function clampWindow(lo, hi) {
+    var span = hi - lo;
+    if (!(span > 0)) span = TIMELINE_MIN_SPAN;
+    span = Math.max(TIMELINE_MIN_SPAN, Math.min(TIMELINE_FULL_SPAN, span));
+    lo = Math.max(TIMELINE_MIN_COORD, Math.min(TIMELINE_MAX_COORD - span, lo));
+    return { lo: lo, hi: lo + span };
+  }
+
+  // A window of `span` years centered on a signed historical year.
+  function zoomWindow(centerYear, span) {
+    var c = yearCoord(centerYear);
+    return clampWindow(c - span / 2, c + span / 2);
+  }
+
+  // Zoom an existing window by `factor` (>1 zooms in) keeping the
+  // anchor year's position within the window fixed, so the year under
+  // the player's fingers/cursor stays under them. A null window means
+  // the full overview.
+  function zoomWindowBy(window, anchorYear, factor) {
+    var w = window || { lo: TIMELINE_MIN_COORD, hi: TIMELINE_MAX_COORD };
+    var span = w.hi - w.lo;
+    var anchorCoord = Math.max(w.lo, Math.min(w.hi, yearCoord(anchorYear)));
+    var fraction = span > 0 ? (anchorCoord - w.lo) / span : 0.5;
+    var newSpan = Math.max(
+      TIMELINE_MIN_SPAN,
+      Math.min(TIMELINE_FULL_SPAN, span / factor)
+    );
+    var lo = anchorCoord - fraction * newSpan;
+    return clampWindow(lo, lo + newSpan);
+  }
+
+  // Next resting span when stepping zoom in (direction 1) or out (-1)
+  // from a current span. Returns null when stepping out past the
+  // widest step, meaning "back to the full overview".
+  function steppedZoomSpan(span, direction) {
+    if (direction > 0) {
+      for (var i = 0; i < TIMELINE_ZOOM_SPANS.length; i++) {
+        if (TIMELINE_ZOOM_SPANS[i] < span - 0.5) return TIMELINE_ZOOM_SPANS[i];
+      }
+      return TIMELINE_MIN_SPAN;
+    }
+    for (var j = TIMELINE_ZOOM_SPANS.length - 1; j >= 0; j--) {
+      if (TIMELINE_ZOOM_SPANS[j] > span + 0.5) return TIMELINE_ZOOM_SPANS[j];
+    }
+    return null;
+  }
+
+  function panWindow(window, deltaYears) {
+    return clampWindow(window.lo + deltaYears, window.hi + deltaYears);
+  }
+
+  // Signed year at a 0..1 fraction across a window (slider position).
+  function windowYearAt(window, fraction) {
+    var f = Math.max(0, Math.min(1, fraction));
+    return coordToYear(window.lo + f * (window.hi - window.lo));
+  }
+
+  // 0..1 fraction of a signed year across a window (thumb position).
+  // Years outside the window clamp to the nearest edge.
+  function windowFractionForYear(window, year) {
+    var span = window.hi - window.lo;
+    if (span <= 0) return 0.5;
+    var f = (yearCoord(year) - window.lo) / span;
+    return Math.max(0, Math.min(1, f));
+  }
+
+  function windowContainsYear(window, year) {
+    var c = yearCoord(year);
+    return c >= window.lo && c <= window.hi;
+  }
+
+  // Shift a window the minimum amount so a year is visible inside it
+  // (used when the player types a year outside the current zoom).
+  function ensureYearVisible(window, year) {
+    var c = yearCoord(year);
+    if (c < window.lo) return clampWindow(c, c + (window.hi - window.lo));
+    if (c > window.hi) return clampWindow(c - (window.hi - window.lo), c);
+    return { lo: window.lo, hi: window.hi };
+  }
+
+  // Human tick interval for a window span: roughly 4-6 labeled ticks.
+  function tickStepForSpan(span) {
+    var steps = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000];
+    for (var i = 0; i < steps.length; i++) {
+      if (span / steps[i] <= 6) return steps[i];
+    }
+    return 1000;
+  }
+
+  /* ------------------------------------------------------------------ */
   /* Scoring                                                             */
   /* ------------------------------------------------------------------ */
 
@@ -762,7 +881,7 @@
   // a wider tolerance, growing with sqrt(age): doubling the age widens
   // T by ~41%, so 50 years off in 1200 BCE is a good guess while 50
   // years off in 1960 is not. Age is floored at 25 years so very recent
-  // items are not impossibly strict, and T is capped at 150 years for
+  // items are not impossibly strict, and T is capped at 170 years for
   // the deepest antiquity. See docs/scoring.md.
   function toleranceYears(actualYear, difficulty) {
     if (!Number.isInteger(actualYear) || actualYear === 0) {
@@ -773,7 +892,7 @@
       throw new RangeError('difficulty must be 1|2|3, got: ' + difficulty);
     }
     var age = Math.max(25, REFERENCE_YEAR - yearCoord(actualYear));
-    var base = Math.min(150, 4 + 1.8 * Math.sqrt(age));
+    var base = Math.min(170, 8 + 2.5 * Math.sqrt(age));
     return base * DIFFICULTY_TOLERANCE_FACTOR[d];
   }
 
@@ -792,7 +911,7 @@
     var errorYears = Math.abs(yearCoord(guessYear) - yearCoord(actualYear));
     var raw =
       950 * Math.exp(-errorYears / tolerance) + // era-aware base, max 950
-      50 * Math.exp(-errorYears / 2); // bullseye bonus, max +50
+      50 * Math.exp(-errorYears / 5); // bullseye bonus, max +50
     var score = Math.min(MAX_ITEM_SCORE, Math.round(raw));
     return {
       score: score,
@@ -976,6 +1095,22 @@
     todaysDraw: todaysDraw,
     practiceDraw: practiceDraw,
     guaranteedMinRepeatGapDays: guaranteedMinRepeatGapDays,
+    // timeline zoom
+    TIMELINE_MIN_YEAR: TIMELINE_MIN_YEAR,
+    TIMELINE_MAX_YEAR: TIMELINE_MAX_YEAR,
+    TIMELINE_FULL_SPAN: TIMELINE_FULL_SPAN,
+    TIMELINE_MIN_SPAN: TIMELINE_MIN_SPAN,
+    TIMELINE_ZOOM_SPANS: TIMELINE_ZOOM_SPANS,
+    coordToYear: coordToYear,
+    zoomWindow: zoomWindow,
+    zoomWindowBy: zoomWindowBy,
+    steppedZoomSpan: steppedZoomSpan,
+    panWindow: panWindow,
+    windowYearAt: windowYearAt,
+    windowFractionForYear: windowFractionForYear,
+    windowContainsYear: windowContainsYear,
+    ensureYearVisible: ensureYearVisible,
+    tickStepForSpan: tickStepForSpan,
     // scoring
     toleranceYears: toleranceYears,
     scoreGuess: scoreGuess,

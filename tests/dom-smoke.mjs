@@ -40,7 +40,12 @@ class El {
   setAttribute(k, v) { this.attrs[k] = String(v); }
   getAttribute(k) { return this.attrs[k]; }
   addEventListener(type, fn) { (this.listeners[type] ||= []).push(fn); }
-  fire(type) { (this.listeners[type] || []).forEach((fn) => fn({ target: this })); }
+  fire(type, event = {}) {
+    const e = { target: this, preventDefault() { this.defaultPrevented = true; }, ...event };
+    (this.listeners[type] || []).forEach((fn) => fn(e));
+    return e;
+  }
+  getBoundingClientRect() { return { left: 0, top: 0, width: 360, height: 60 }; }
   click() { this.fire('click'); }
   focus() { this.focused = true; }
   select() {}
@@ -48,7 +53,7 @@ class El {
 
 /* Defaults mirroring index.html form values. */
 const DEFAULTS = {
-  'practice-era': 'all', 'practice-type': 'all',
+  'practice-era': 'all',
   'guess-era': 'CE', 'guess-year': '1000', 'guess-slider': '533',
 };
 const HIDDEN_INITIALLY = new Set([
@@ -334,6 +339,86 @@ check('real logic: exact practice set scores 5,000 with real verdict', () => {
   assert.equal(w7.byId['results-total'].textContent, '5,000');
   assert.equal(w7.byId['results-verdict'].textContent, 'Master Chronologist');
   assert.equal(w7.byId['btn-share'].hidden, true, 'no share for practice');
+});
+
+/* --- practice mode picker + timeline zoom (real logic) --- */
+const w8 = makeWorld({ storage: makeStorage(), loadLogic: 'real' });
+await tick(); await tick();
+const app8 = w8.sandbox.DustlineApp;
+check('mode picker: Pictures selects, aria + persistence, too-few message', () => {
+  w8.byId['mode-photo'].click();
+  assert.equal(app8._state.practiceMode, 'photo');
+  assert.equal(w8.byId['mode-photo'].getAttribute('aria-checked'), 'true');
+  assert.equal(w8.byId['mode-all'].getAttribute('aria-checked'), 'false');
+  assert.match(w8.byId['mode-photo'].className, /is-active/);
+  /* Fixture has only 4 photos: a Pictures set cannot be dealt. */
+  w8.byId['btn-play-practice'].click();
+  assert.equal(w8.byId['screen-home'].hidden, false);
+  assert.match(w8.byId['practice-note'].textContent, /Pictures only/);
+  assert.match(w8.byId['practice-note'].textContent, /fewer than five/);
+  w8.byId['mode-all'].click();
+  assert.equal(app8._state.practiceMode, 'all');
+});
+w8.byId['btn-play-practice'].click();
+check('zoom buttons: step in around guess, label + ticks, reset', () => {
+  assert.equal(app8._state.zoomWindow, null);
+  assert.match(w8.byId['zoom-label'].textContent, /Full timeline/);
+  assert.equal(w8.byId['btn-zoom-out'].disabled, true);
+  app8.setGuess(1969);
+  w8.byId['btn-zoom-in'].click(); /* full -> 2000y */
+  w8.byId['btn-zoom-in'].click(); /* -> 1000y */
+  w8.byId['btn-zoom-in'].click(); /* -> 500y */
+  w8.byId['btn-zoom-in'].click(); /* -> 200y */
+  w8.byId['btn-zoom-in'].click(); /* -> 100y century */
+  const w = app8._state.zoomWindow;
+  assert.ok(w && Math.abs((w.hi - w.lo) - 100) < 1e-9, 'century window');
+  assert.equal(app8._state.guessYear, 1969, 'guess unchanged by zoom');
+  assert.match(w8.byId['zoom-label'].textContent, /1919 CE – 2019 CE/);
+  assert.equal(w8.byId['btn-zoom-reset'].hidden, false);
+  assert.ok(w8.byId['timeline-ticks'].children.length >= 4, 'window ticks labeled');
+  /* Fine slider inside the window: position 510/1000 -> ~1970. */
+  const slider = w8.byId['guess-slider'];
+  slider.value = '510'; slider.fire('input');
+  assert.ok(Math.abs(app8._state.guessYear - 1970) <= 1,
+    `fine year ${app8._state.guessYear}`);
+  /* Typing a year outside the window slides it into view. */
+  w8.byId['guess-era'].value = 'BCE';
+  w8.byId['guess-year'].value = '44'; w8.byId['guess-year'].fire('input');
+  assert.equal(app8._state.guessYear, -44);
+  assert.ok(app8._state.zoomWindow.lo <= -43 && app8._state.zoomWindow.hi >= -43,
+    'window slid to typed year');
+  w8.byId['btn-zoom-reset'].click();
+  assert.equal(app8._state.zoomWindow, null);
+  assert.match(w8.byId['zoom-label'].textContent, /Full timeline/);
+});
+check('wheel zoom, pinch zoom, tick-strip pan (stub events)', () => {
+  app8.setGuess(1969);
+  const tl = w8.byId['timeline'];
+  const wheel = tl.fire('wheel', { deltaY: -240, clientX: 180, clientY: 10 });
+  assert.equal(wheel.defaultPrevented, true, 'wheel preventDefault on timeline');
+  assert.ok(app8._state.zoomWindow, 'wheel zoomed in');
+  const spanAfterWheel = app8._state.zoomWindow.hi - app8._state.zoomWindow.lo;
+  assert.ok(spanAfterWheel < 5025);
+  /* Pinch out: two pointers move apart -> zoom further in, guess fixed. */
+  tl.fire('pointerdown', { pointerId: 1, clientX: 140, clientY: 10 });
+  tl.fire('pointerdown', { pointerId: 2, clientX: 220, clientY: 10 });
+  tl.fire('pointermove', { pointerId: 1, clientX: 80, clientY: 10 });
+  tl.fire('pointermove', { pointerId: 2, clientX: 280, clientY: 10 });
+  const spanAfterPinch = app8._state.zoomWindow.hi - app8._state.zoomWindow.lo;
+  assert.ok(spanAfterPinch < spanAfterWheel, `pinch zoomed ${spanAfterWheel} -> ${spanAfterPinch}`);
+  assert.equal(app8._state.guessYear, 1969, 'pinch does not move the guess');
+  tl.fire('pointerup', { pointerId: 1 });
+  tl.fire('pointerup', { pointerId: 2 });
+  /* Drag the tick strip to pan. */
+  const loBefore = app8._state.zoomWindow.lo;
+  const ticks = w8.byId['timeline-ticks'];
+  tl.fire('pointerdown', { pointerId: 3, clientX: 200, clientY: 50, target: ticks });
+  tl.fire('pointermove', { pointerId: 3, clientX: 120, clientY: 50, target: ticks });
+  tl.fire('pointerup', { pointerId: 3 });
+  assert.ok(app8._state.zoomWindow.lo > loBefore, 'pan moved window later');
+  /* Keyboard zoom on the slider. */
+  w8.byId['guess-slider'].fire('keydown', { key: '0' });
+  assert.equal(app8._state.zoomWindow, null, '0 resets zoom');
 });
 
 console.log(`\nAll ${passed} checks passed.`);

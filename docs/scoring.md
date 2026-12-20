@@ -18,10 +18,10 @@ coord(y)  = y        if y > 0        (CE)
 
 err       = |coord(guess) − coord(actual)|          (error in years)
 age       = max(25, 2026 − coord(actual))           (item age, floored)
-T         = min(150, 4 + 1.8 × √age) × factor(d)    (tolerance, in years)
+T         = min(170, 8 + 2.5 × √age) × factor(d)    (tolerance, in years)
 factor(d) = 0.85 (difficulty 1) · 1.00 (difficulty 2) · 1.20 (difficulty 3)
 
-score     = min(1000, round( 950 × e^(−err/T)  +  50 × e^(−err/2) ))
+score     = min(1000, round( 950 × e^(−err/T)  +  50 × e^(−err/5) ))
 ```
 
 Implemented as `scoreGuess(actualYear, guessYear, difficulty)` /
@@ -39,18 +39,25 @@ moves — a Daily #1 score means the same thing forever.
   actually works: we date recent events to the year, medieval ones to
   the decade, ancient ones to the century. `T` is the error at which
   the base term falls to ~37% of its maximum.
-- **Age floor (25 years) and tolerance cap (150 years).** Very recent
+- **Age floor (25 years) and tolerance cap (170 years).** Very recent
   items aren't impossibly strict (a 2024 item is scored like a 2001
   item), and deep-antiquity items don't become free points.
 - **Difficulty factor.** An easy item should be pinpointed, so its
   tolerance narrows by 15%; a hard item gets 20% more slack. Example:
-  guessing 1925 for a 1900 item scores **282 / 338 / 402** at
+  guessing 1925 for a 1900 item scores **421 / 475 / 533** at
   difficulty 1 / 2 / 3.
 - **Bullseye bonus.** The second term is worth up to +50 points,
-  decaying over a 2-year scale (+50 exact, +30 off by one, +18 off by
-  two, +4 off by five). It makes the exact year — and near-exact
+  decaying over a 5-year scale (+50 exact, +41 off by one, +34 off by
+  two, +18 off by five). It makes the exact year — and near-exact
   guesses — feel special without creating a cliff: exact is always
   1,000, and off-by-one on a modern item still scores in the low 900s.
+
+Playtesting found modern near-misses too harsh, so the curve was
+softened twice: tolerance went from `4 + 1.8√age` (cap 150, bullseye
+scale 2 years) to `8 + 2.5√age` (cap 170, bullseye scale 5 years).
+Off by 10 on a 2000 item went 445 → 593; off by 25 went 143 → 285
+(right-era credit). Exact remains 1,000 and a wild guess still
+scores ~0 (off by 500 on a 1000 BCE item: 31).
 
 ## Worked examples
 
@@ -60,21 +67,21 @@ These values are generated from the code and locked in by
 
 | Item year | Tolerance T | Off by 1 | 5 | 10 | 25 | 50 | 100 | 500 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1200 BCE | 106.2 | 971 | 910 | 865 | 751 | 593 | 371 | 9 |
-| 800 CE | 67.0 | 966 | 886 | 819 | 654 | 451 | 214 | 1 |
-| 1500 CE | 45.3 | 960 | 855 | 762 | 547 | 315 | 104 | 0 |
-| 1900 CE | 24.2 | 942 | 777 | 629 | 338 | 120 | 15 | 0 |
-| 2000 CE | 13.2 | 911 | 654 | 445 | 143 | 21 | 0 | 0 |
+| 1200 BCE | 150.0 | 985 | 937 | 895 | 804 | 681 | 488 | 34 |
+| 800 CE | 95.5 | 981 | 920 | 862 | 732 | 563 | 334 | 5 |
+| 1500 CE | 65.3 | 977 | 898 | 822 | 648 | 442 | 206 | 0 |
+| 1900 CE | 36.1 | 965 | 845 | 727 | 475 | 237 | 59 | 0 |
+| 2000 CE | 20.7 | 946 | 765 | 593 | 285 | 85 | 8 | 0 |
 
-Reading the table: off by 50 earns 593 for a 1200 BCE item but only 21
-for a 2000 item. Off by 10 is a strong guess in any era (445–865).
-Pinpointing an ancient item within a century (371) beats missing a
-modern one by 25 years (143) — which is the point.
+Reading the table: off by 50 earns 681 for a 1200 BCE item but only 85
+for a 2000 item. Off by 10 is a strong guess in any era (593–895).
+Pinpointing an ancient item within a century (488) beats missing a
+modern one by 25 years (285) — which is the point.
 
 ## Emoji bands (per item)
 
 Used in the spoiler-free share text. 🎯 is era-aware like everything
-else: off by 1 in 2000 (911) and off by 5 in 1200 BCE (910) both earn
+else: off by 1 in 2000 (946) and off by 5 in 1200 BCE (937) both earn
 it; an exact year always does.
 
 | Score | Emoji | Meaning |

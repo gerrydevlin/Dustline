@@ -49,21 +49,21 @@
 
       <div class="card">
         <h3 class="card-heading">Practice</h3>
-        <p class="note">Unlimited sets from the archive. Practice never touches your daily streak.</p>
+        <p class="note">Unlimited sets from the archive. Practice never touches your daily streak, and today&rsquo;s five are always left out.</p>
+        <div class="field">
+          <span class="field-label" id="practice-mode-label">Play mode</span>
+          <div class="mode-picker" role="radiogroup" aria-labelledby="practice-mode-label">
+            <button type="button" class="mode-btn is-active" id="mode-all" data-mode="all" role="radio" aria-checked="true">Mixed</button>
+            <button type="button" class="mode-btn" id="mode-photo" data-mode="photo" role="radio" aria-checked="false">Pictures</button>
+            <button type="button" class="mode-btn" id="mode-event" data-mode="event" role="radio" aria-checked="false">Events</button>
+            <button type="button" class="mode-btn" id="mode-quote" data-mode="quote" role="radio" aria-checked="false">Quotes</button>
+          </div>
+        </div>
         <div class="practice-controls">
           <div class="field">
             <label for="practice-era">Era</label>
             <select id="practice-era">
               <option value="all">All eras</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="practice-type">Card type</label>
-            <select id="practice-type">
-              <option value="all">All types</option>
-              <option value="event">Events</option>
-              <option value="photo">Photographs</option>
-              <option value="quote">Quotations</option>
             </select>
           </div>
         </div>
@@ -75,7 +75,7 @@
         <h3 class="card-heading">How to play</h3>
         <ol class="howto">
           <li>Read the card — an event described, a photograph shown, or words quoted.</li>
-          <li>Slide along the timeline, or type a year, then confirm. One guess per card; it locks when you confirm.</li>
+          <li>Slide along the timeline, or type a year, then confirm. Pinch the timeline (or scroll over it, or use the + button) to zoom into a stretch of years for fine tuning. One guess per card; it locks when you confirm.</li>
           <li>Closer years earn more, up to 1,000 points a card and 5,000 for the set.</li>
           <li>A new set arrives at midnight Eastern. Finish today&rsquo;s to keep your streak.</li>
         </ol>
@@ -113,15 +113,22 @@
         <p class="guess-label" id="guess-label">Your guess</p>
         <p id="guess-display" class="guess-display" aria-hidden="true">1000 CE</p>
 
-        <div class="timeline">
+        <div class="timeline" id="timeline">
           <input id="guess-slider" type="range" min="0" max="1000" step="1" value="533"
                  aria-labelledby="guess-label" aria-valuetext="1000 CE">
-          <div class="timeline-ticks" aria-hidden="true">
+          <div class="timeline-ticks" id="timeline-ticks" aria-hidden="true">
             <span style="left:0%">3000 BCE</span>
             <span style="left:40%">1 CE</span>
             <span style="left:60%">1500</span>
             <span style="left:100%">2026</span>
           </div>
+        </div>
+
+        <div class="zoom-controls">
+          <button id="btn-zoom-out" type="button" class="btn btn-zoom" aria-label="Zoom timeline out" disabled>&minus;</button>
+          <p id="zoom-label" class="zoom-label" aria-live="polite">Full timeline &middot; pinch or scroll to zoom in</p>
+          <button id="btn-zoom-in" type="button" class="btn btn-zoom" aria-label="Zoom timeline in">+</button>
+          <button id="btn-zoom-reset" type="button" class="btn btn-quiet btn-zoom-reset" hidden>Reset</button>
         </div>
 
         <div class="guess-inputs">

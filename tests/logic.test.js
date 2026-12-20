@@ -313,6 +313,104 @@ test('practice draw: era/type filters, seeded reproducibility', () => {
   a.throws(() => L.practiceDraw(library, { type: 'song', seed: 's' }), RangeError);
 });
 
+test('practice modes on the real library: type-only, excludes today, no dupes', () => {
+  const real = require('../data/library.json');
+  const items = Array.isArray(real) ? real : real.items;
+  a.equal(items.length, 320);
+  // Daily #1 is frozen: practice modes must never reshuffle the daily.
+  const daily1 = L.dailyDraw(items, 1);
+  a.deepEqual(daily1.map((i) => i.id), ['ph-030', 'ev-098', 'qt-015', 'ev-037', 'ev-147']);
+  a.deepEqual(daily1.map((i) => i.type), ['photo', 'event', 'quote', 'event', 'event']);
+  const todayIds = new Set(daily1.map((i) => i.id));
+  for (const type of ['photo', 'event', 'quote']) {
+    for (let seed = 0; seed < 40; seed++) {
+      const set = L.practiceDraw(items, {
+        type, seed: 'mode-' + type + '-' + seed, excludeIds: [...todayIds]
+      });
+      a.equal(set.length, 5, type + ' set size');
+      a.ok(set.every((i) => i.type === type), type + '-only');
+      a.equal(new Set(set.map((i) => i.id)).size, 5, 'no duplicates');
+      a.ok(set.every((i) => !todayIds.has(i.id)), 'excludes today\'s daily');
+    }
+  }
+  // Mode + era combine; photos exist only in Modern/Contemporary.
+  const modernPhotos = L.practiceDraw(items, { type: 'photo', era: 'modern', seed: 'mp' });
+  a.equal(modernPhotos.length, 5);
+  a.ok(modernPhotos.every((i) => i.type === 'photo' && i.year >= 1801 && i.year <= 1945));
+  a.deepEqual(L.practiceDraw(items, { type: 'photo', era: 'ancient', seed: 'ap' }), []);
+  // Mixed practice still excludes today and has no duplicates.
+  for (let seed = 0; seed < 20; seed++) {
+    const set = L.practiceDraw(items, { seed: 'mixed-' + seed, excludeIds: [...todayIds] });
+    a.equal(new Set(set.map((i) => i.id)).size, 5);
+    a.ok(set.every((i) => !todayIds.has(i.id)));
+  }
+});
+
+test('timeline zoom: windows, mapping round-trip, edge clamping', () => {
+  // Centered windows and bounds.
+  const century = L.zoomWindow(1969, 100);
+  a.equal(century.hi - century.lo, 100);
+  a.ok(L.windowContainsYear(century, 1969));
+  a.equal(L.windowYearAt(century, 0.5), 1969);
+  // Round-trip year -> fraction -> year at several zoom levels.
+  for (const span of L.TIMELINE_ZOOM_SPANS) {
+    for (const year of [-2999, -1200, -44, -1, 1, 800, 1500, 1969, 2026]) {
+      const w = L.zoomWindow(year, span);
+      a.ok(w.lo >= -2999 && w.hi <= 2026, 'window in bounds');
+      a.ok(Math.abs((w.hi - w.lo) - span) < 1e-9, 'span preserved');
+      const back = L.windowYearAt(w, L.windowFractionForYear(w, year));
+      a.equal(back, year, `round-trip ${year} at span ${span}`);
+    }
+  }
+  // Clamping at both ends: windows shift, never squash or overflow.
+  const start = L.zoomWindow(-3000, 100);
+  a.equal(start.lo, -2999);
+  a.equal(L.windowYearAt(start, 0), -3000);
+  const end = L.zoomWindow(2026, 100);
+  a.equal(end.hi, 2026);
+  a.equal(L.windowYearAt(end, 1), 2026);
+  // No year 0 inside a window crossing the boundary.
+  const boundary = L.zoomWindow(1, 10);
+  const years = [];
+  for (let f = 0; f <= 1.0001; f += 0.1) years.push(L.windowYearAt(boundary, f));
+  a.ok(!years.includes(0), 'never year 0: ' + years.join(','));
+  a.equal(L.coordToYear(0), -1);
+  a.equal(L.coordToYear(1), 1);
+  // Zoom by factor keeps the anchor at the same fraction.
+  const w0 = L.zoomWindow(1900, 500);
+  const anchorFrac = L.windowFractionForYear(w0, 1969);
+  const w1 = L.zoomWindowBy(w0, 1969, 5);
+  a.ok(Math.abs((w1.hi - w1.lo) - 100) < 1e-9);
+  a.ok(Math.abs(L.windowFractionForYear(w1, 1969) - anchorFrac) < 0.02);
+  // Zooming out from overview / in past the floor clamps.
+  const maxIn = L.zoomWindowBy(null, 1969, 100000);
+  a.equal(maxIn.hi - maxIn.lo, L.TIMELINE_MIN_SPAN);
+  const maxOut = L.zoomWindowBy(century, 1969, 0.00001);
+  a.equal(maxOut.hi - maxOut.lo, L.TIMELINE_FULL_SPAN);
+  // Stepped spans walk down to a decade and back out to overview.
+  a.equal(L.steppedZoomSpan(L.TIMELINE_FULL_SPAN, 1), 2000);
+  a.equal(L.steppedZoomSpan(2000, 1), 1000);
+  a.equal(L.steppedZoomSpan(15, 1), 10);
+  a.equal(L.steppedZoomSpan(10, 1), 10);
+  a.equal(L.steppedZoomSpan(10, -1), 20);
+  a.equal(L.steppedZoomSpan(2000, -1), null);
+  // Pan clamps at edges, span preserved.
+  const panned = L.panWindow(century, 100000);
+  a.equal(panned.hi, 2026);
+  a.equal(panned.hi - panned.lo, 100);
+  const pannedBack = L.panWindow(century, -100000);
+  a.equal(pannedBack.lo, -2999);
+  // ensureYearVisible slides minimally; inside years are untouched.
+  const slid = L.ensureYearVisible(century, 1500);
+  a.ok(L.windowContainsYear(slid, 1500));
+  a.equal(slid.hi - slid.lo, 100);
+  a.deepEqual(L.ensureYearVisible(century, 1969), century);
+  // Tick steps stay human.
+  a.equal(L.tickStepForSpan(10), 2);
+  a.equal(L.tickStepForSpan(100), 20);
+  a.equal(L.tickStepForSpan(5025), 1000);
+});
+
 /* ------------------------------------------------------------------ */
 /* Scoring                                                             */
 /* ------------------------------------------------------------------ */
@@ -342,7 +440,7 @@ test('scoring: era fairness — same error scores more for older items', () => {
   // The headline property: off by 50 in 1200 BCE >> off by 50 in 1960-ish.
   a.ok(L.scoreGuess(-1200, -1150) > L.scoreGuess(1900, 1950) + 300);
   a.ok(L.scoreGuess(-1200, -1150) > 550, 'off-by-50 in 1200 BCE is a good guess');
-  a.ok(L.scoreGuess(2000, 2050) < 50, 'off-by-50 in 2000 is a poor guess');
+  a.ok(L.scoreGuess(2000, 2050) < 100, 'off-by-50 in 2000 is a poor guess');
   // Tolerance strictly widens with age (until the cap).
   a.ok(L.toleranceYears(-1200) > L.toleranceYears(800));
   a.ok(L.toleranceYears(800) > L.toleranceYears(1500));
@@ -361,11 +459,11 @@ test('scoring: era fairness — same error scores more for older items', () => {
 test('scoring: worked-example values (locked to docs/scoring.md)', () => {
   // Difficulty 2 (baseline). Rows: item year; errors 1/5/10/25/50/100/500.
   const table = {
-    '-1200': [971, 910, 865, 751, 593, 371, 9],
-    800: [966, 886, 819, 654, 451, 214, 1],
-    1500: [960, 855, 762, 547, 315, 104, 0],
-    1900: [942, 777, 629, 338, 120, 15, 0],
-    2000: [911, 654, 445, 143, 21, 0, 0]
+    '-1200': [985, 937, 895, 804, 681, 488, 34],
+    800: [981, 920, 862, 732, 563, 334, 5],
+    1500: [977, 898, 822, 648, 442, 206, 0],
+    1900: [965, 845, 727, 475, 237, 59, 0],
+    2000: [946, 765, 593, 285, 85, 8, 0]
   };
   const errors = [1, 5, 10, 25, 50, 100, 500];
   for (const [yearStr, expected] of Object.entries(table)) {
